@@ -18,7 +18,7 @@ Gemini meeting notes are left out on purpose, because they contain attendee name
 | File | What it is |
 |---|---|
 | [`Session 2 Participant Slides.pptx`](<session-02/Session 2 Participant Slides.pptx>) | Session slides |
-| [`Session 2 Participant Workbook.pdf`](<session-02/Session 2 Participant Workbook.pdf>) / [`.docx`](<session-02/Session 2 Participant Workbook.docx>) | Participant workbook |
+| [`Session 2 Participant Workbook.pdf`](<session-02/Session 2 Participant Workbook.pdf>) | Participant workbook |
 | [`Session 2 Reference.html`](<session-02/Session 2 Reference.html>) | Reference page; open it in a browser |
 | [`PracticeData/`](session-02/PracticeData/) | Fictional grants CSV and the tracker brief |
 
@@ -26,7 +26,7 @@ Gemini meeting notes are left out on purpose, because they contain attendee name
 
 | File | What it is |
 |---|---|
-| [`01_Participant/`](session-03/01_Participant/) | Slides (`.pptx`, `.pdf`) and participant workbook (`.docx`, `.pdf`) |
+| [`01_Participant/`](session-03/01_Participant/) | Slides (`.pptx`) and participant workbook (`.pdf`) |
 | [`02_Data/`](session-03/02_Data/) | Bright Futures program impact data and a mock list of 25 donors |
 | [`03_Practice_Datasets/`](session-03/03_Practice_Datasets/) | NGO practice datasets: email campaigns, grant pipeline, service delivery, volunteer engagement |
 
@@ -36,11 +36,7 @@ Gemini meeting notes are left out on purpose, because they contain attendee name
 |---|---|
 | [`GenAI_Bootcamp_Session_04_Agentic_AI_n8n_20261114.pdf`](session-04/GenAI_Bootcamp_Session_04_Agentic_AI_n8n_20261114.pdf) | Session slides |
 | [`Session4_Build_It_At_Home_Reserve_Steward_20261114.pdf`](session-04/Session4_Build_It_At_Home_Reserve_Steward_20261114.pdf) | Guide to building the demo yourself |
-| [`README.md`](session-04/README.md) | The demo's own README (setup order and goal) |
+| [`Session 4 Overview.md`](<session-04/Session 4 Overview.md>) | Overview of the demo: its files, setup order and goal |
 | [`BF_Reserve_Steward.json`](session-04/BF_Reserve_Steward.json) | The n8n workflow; import it into n8n |
 | [`agent_prompt.txt`](session-04/agent_prompt.txt) | Prompt for the AI Agent node |
-| [`canvas_BF_Reserve_Steward.png`](session-04/canvas_BF_Reserve_Steward.png) | Screenshot of the workflow canvas |
-| [`Reserve.csv`](session-04/Reserve.csv), [`Needs_and_Policy.csv`](session-04/Needs_and_Policy.csv) | Starting data for the demo |
-| [`BF_Reserve_Portfolio_Demo_b2b_20261114/`](session-04/BF_Reserve_Portfolio_Demo_b2b_20261114/) | The live-demo Google Sheet exported as CSV, one file per tab. Its values include computed totals, so they differ from the starting CSVs. |
-
-The Session 4 README mentions `BF_Reserve_Portfolio.xlsx` and `Session_4_Demo_Steps_Reserve_Steward_20261110.docx/.pdf`. Neither file is in the shared drive, so neither is in this archive.
+| [`BF_Reserve_Portfolio_Demo_b2b_20261114/`](session-04/BF_Reserve_Portfolio_Demo_b2b_20261114/) | The demo Google Sheet exported as CSV, one file per tab (`Reserve.csv`, `Needs_and_Policy.csv`) |
