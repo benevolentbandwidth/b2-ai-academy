@@ -1,0 +1,39 @@
+# B2 GenAI Academy for Nonprofits: Session Archive
+
+This archive holds the session materials for Benevolent Bandwidth's GenAI Academy for Nonprofits (Fall 2026).
+
+## Session 1: 2026-10-24
+
+| File | What it is |
+|---|---|
+| [`GenAI_Bootcamp_Session_01_20261024.pdf`](session-01/GenAI_Bootcamp_Session_01_20261024.pdf) | Session slides |
+| [`Session_1_Hands_on_Lab_Guide_V2_20261024.pdf`](session-01/Session_1_Hands_on_Lab_Guide_V2_20261024.pdf) | Hands-on lab guide |
+| [`BrightFutures_Lab/`](session-01/BrightFutures_Lab/) | Lab data: `donor_records.csv`, `past_letters.md` |
+| [`Students_Lab_20261024/`](session-01/Students_Lab_20261024/) | Take-home practice prompts (PDF), `survey_comments.csv`, `digest_format.md` |
+
+## Session 2: 2026-10-31
+
+| File | What it is |
+|---|---|
+| [`Session 2 Participant Slides.pptx`](<session-02/Session 2 Participant Slides.pptx>) | Session slides |
+| [`Session 2 Participant Workbook.pdf`](<session-02/Session 2 Participant Workbook.pdf>) | Participant workbook |
+| [`Session 2 Reference.html`](<session-02/Session 2 Reference.html>) | Reference page; open it in a browser |
+| [`PracticeData/`](session-02/PracticeData/) | Fictional grants CSV and the tracker brief |
+
+## Session 3: 2026-11-07, Build an Impact Dashboard
+
+| File | What it is |
+|---|---|
+| [`01_Participant/`](session-03/01_Participant/) | Slides (`.pptx`) and participant workbook (`.pdf`) |
+| [`02_Data/`](session-03/02_Data/) | Bright Futures program impact data and a mock list of 25 donors |
+| [`03_Practice_Datasets/`](session-03/03_Practice_Datasets/) | NGO practice datasets: email campaigns, grant pipeline, service delivery, volunteer engagement |
+
+## Session 4: 2026-11-14, Agentic AI with n8n
+
+| File | What it is |
+|---|---|
+| [`GenAI_Bootcamp_Session_04_Agentic_AI_n8n_20261114.pdf`](session-04/GenAI_Bootcamp_Session_04_Agentic_AI_n8n_20261114.pdf) | Session slides |
+| [`Session4_Build_It_At_Home_Reserve_Steward_20261114.pdf`](session-04/Session4_Build_It_At_Home_Reserve_Steward_20261114.pdf) | Guide to building the demo yourself |
+| [`Session 4 Overview.md`](<session-04/Session 4 Overview.md>) | Overview of the demo: its files, setup order and goal |
+| [`BF_Reserve_Steward.json`](session-04/BF_Reserve_Steward.json) | The n8n workflow; import it into n8n |
+| [`BF_Reserve_Portfolio_Demo_b2b_20261114/`](session-04/BF_Reserve_Portfolio_Demo_b2b_20261114/) | Starting data for the demo, one CSV per sheet tab (`Reserve.csv`, `Needs_and_Policy.csv`) |

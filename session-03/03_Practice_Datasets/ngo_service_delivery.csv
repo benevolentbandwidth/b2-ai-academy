@@ -1,0 +1,1750 @@
+visit_id,client_id,visit_date,site,service_type,household_size,first_visit,referral_source
+VS00805,C0256,2026-03-31,Southgate,Benefits check,3,N,GP / clinic
+VS01589,C0513,2026-11-21,North Library,Clothing bank,3,N,School
+VS00698,C0216,2026-08-02,West End,Advice session,1,Y,Partner charity
+VS00303,C0095,2026-04-24,Central,Benefits check,1,N,Word of mouth
+VS00954,C0302,2026-05-05,Central,Food parcel,6,N,Self
+VS01455,C0467,2026-04-28,West End,Clothing bank,3,Y,Word of mouth
+VS01318,C0416,2026-05-08,West End,Food parcel,4,N,School
+VS00412,C0128,2026-06-11,North Library,Advice session,4,N,Self
+VS01041,C0332,2026-09-11,West End,Benefits check,4,N,Self
+VS00198,C0060,2026-08-04,North Library,Benefits check,3,N,Self
+VS01594,C0516,2026-10-23,Central,Advice session,4,Y,Partner charity
+VS00504,C0154,2026-09-26,Eastside,Food parcel,2,N,Council
+VS00891,C0279,2026-09-19,Eastside,Benefits check,5,N,Self
+VS00151,C0043,2026-05-21,Central,Advice session,2,N,GP / clinic
+VS01046,C0334,2026-10-09,North Library,Clothing bank,2,Y,Self
+VS00393,C0118,2026-12-08,Southgate,Food parcel,2,N,School
+VS01314,C0415,2026-03-30,West End,Benefits check,1,Y,Self
+VS01247,C0396,2026-01-14,Southgate,Food parcel,2,Y,Partner charity
+VS00342,C0102,2026-03-20,West End,Clothing bank,1,N,GP / clinic
+VS01433,C0460,2026-11-17,Central,Food parcel,3,N,Self
+VS00466,C0140,2026-02-16,West End,Clothing bank,6,Y,Self
+VS00804,C0256,2026-02-25,Southgate,Benefits check,3,N,GP / clinic
+VS01403,C0452,2026-07-24,North Library,Advice session,1,N,School
+VS01266,C0400,2026-07-03,Eastside,Clothing bank,3,Y,GP / clinic
+VS00965,C0305,2026-08-14,Central,Drop-in,2,N,Word of mouth
+VS00592,C0183,2026-06-05,North Library,Food parcel,1,N,Partner charity
+VS00177,C0051,2026-09-25,West End,Benefits check,4,Y,School
+VS01560,C0503,2026-04-04,Southgate,Advice session,2,N,Council
+VS00424,C0130,2026-02-26,North Library,Food parcel,1,Y,Self
+VS00608,C0189,2026-05-12,Central,Drop-in,1,N,School
+VS00416,C0129,2026-03-06,Southgate,Drop-in,1,Y,Word of mouth
+VS00011,C0003,2026-05-07,West End,Drop-in,6,Y,Self
+VS00410,C0128,2026-04-10,North Library,Food parcel,4,Y,Self
+VS01390,C0447,2026-03-20,Central,Advice session,3,Y,GP / clinic
+VS00652,C0200,2026-11-13,Central,Drop-in,1,N,School
+VS00731,C0232,2026-11-18,North Library,Benefits check,2,N,Partner charity
+VS00484,C0146,2026-04-17,North Library,Drop-in,3,Y,Self
+VS01529,C0492,2026-08-20,North Library,Drop-in,1,N,Word of mouth
+VS00755,C0239,2026-12-10,Central,Benefits check,1,N,GP / clinic
+VS01183,C0378,2026-08-07,Central,Food parcel,5,N,GP / clinic
+VS00623,C0190,2026-10-13,West End,Food parcel,4,N,Partner charity
+VS00268,C0087,2026-07-13,West End,Food parcel,5,Y,GP / clinic
+VS01384,C0444,2026-07-17,North Library,Advice session,1,Y,Self
+VS00935,C0291,2026-10-08,Central,Clothing bank,2,N,School
+VS01291,C0409,2026-08-19,West End,Advice session,4,N,Partner charity
+VS00531,C0163,2026-08-22,Southgate,Advice session,2,N,School
+VS00267,C0086,2026-11-15,West End,Clothing bank,1,N,Partner charity
+VS00842,C0266,2026-06-24,Central,Benefits check,3,N,School
+VS01633,C0532,2026-10-22,Eastside,Advice session,2,Y,Self
+VS00637,C0197,2026-07-26,Central,Drop-in,1,Y,Council
+VS01663,C0538,2026-09-20,Central,Advice session,4,N,Partner charity
+VS00245,C0080,2026-12-05,Central,Drop-in,1,N,Word of mouth
+VS00982,C0309,2026-03-24,North Library,Clothing bank,6,Y,Word of mouth
+VS00942,C0295,2026-09-25,Eastside,Food parcel,1,Y,Self
+VS00764,C0245,2026-05-13,Southgate,Drop-in,2,Y,Council
+VS00129,C0035,2026-05-22,Eastside,Clothing bank,5,N,GP / clinic
+VS00800,C0255,2026-01-11,Central,Drop-in,2,Y,School
+VS00803,C0256,2026-02-12,Southgate,Drop-in,3,Y,GP / clinic
+VS00876,C0277,2026-03-26,West End,Food parcel,2,N,Council
+VS00718,C0226,2026-08-25,Southgate,Benefits check,2,Y,Self
+VS00758,C0240,2026-10-01,North Library,Clothing bank,5,N,Word of mouth
+VS01269,C0400,2026-09-20,Eastside,Food parcel,3,N,GP / clinic
+VS01142,C0368,2026-05-09,North Library,Benefits check,3,N,GP / clinic
+VS00450,C0136,2026-06-19,Central,Food parcel,3,N,Self
+VS01064,C0340,2026-07-05,West End,Drop-in,2,Y,Self
+VS01567,C0505,2026-05-29,Eastside,Benefits check,1,Y,Council
+VS00988,C0313,2026-03-19,Eastside,Benefits check,2,Y,School
+VS01091,C0352,2026-02-15,Southgate,Drop-in,4,Y,Partner charity
+VS01490,C0481,2026-08-28,Central,Drop-in,4,N,School
+VS00853,C0270,2026-07-22,Eastside,Drop-in,2,Y,GP / clinic
+VS00157,C0043,2026-09-02,Central,Food parcel,2,N,GP / clinic
+VS01020,C0325,2026-11-22,West End,Benefits check,6,N,Council
+VS01487,C0479,2026-05-29,West End,Drop-in,2,N,School
+VS01141,C0368,2026-04-20,North Library,Drop-in,3,Y,GP / clinic
+VS01382,C0443,2026-02-16,Eastside,Advice session,1,Y,Partner charity
+VS00345,C0104,2026-03-23,Eastside,Advice session,3,N,Self
+VS01309,C0414,2026-08-21,Central,Benefits check,1,Y,Self
+VS00028,C0007,2026-11-04,Southgate,Benefits check,2,N,GP / clinic
+VS01561,C0503,2026-04-13,Southgate,Clothing bank,2,N,Council
+VS00835,C0265,2026-11-26,Central,Food parcel,1,N,Council
+VS00429,C0132,2026-10-15,Southgate,Advice session,1,N,School
+VS01624,C0528,2026-02-10,Southgate,Benefits check,6,Y,School
+VS01387,C0445,2026-08-13,North Library,Advice session,2,N,GP / clinic
+VS00825,C0265,2026-03-18,Central,Drop-in,1,Y,Council
+VS01188,C0378,2026-12-02,Central,Benefits check,5,N,GP / clinic
+VS01120,C0360,2026-12-11,Southgate,Advice session,2,N,Council
+VS01556,C0503,2026-01-12,Southgate,Clothing bank,2,Y,Council
+VS01517,C0490,2026-08-10,West End,Benefits check,1,N,Self
+VS00970,C0306,2026-06-16,Southgate,Clothing bank,1,Y,GP / clinic
+VS01424,C0458,2026-07-16,Southgate,Drop-in,6,N,School
+VS00105,C0031,2026-04-18,Southgate,Advice session,3,Y,GP / clinic
+VS01235,C0390,2026-10-16,Central,Food parcel,2,N,Word of mouth
+VS00051,C0018,2026-07-27,Southgate,Advice session,3,N,Word of mouth
+VS01418,C0457,2026-09-28,West End,Clothing bank,3,N,Partner charity
+VS01618,C0527,2026-08-29,North Library,Benefits check,3,N,Partner charity
+VS01114,C0358,2026-02-05,Central,Advice session,3,Y,School
+VS01170,C0377,2026-08-05,Southgate,Clothing bank,3,N,School
+VS01123,C0361,2026-06-17,North Library,Benefits check,3,N,Council
+VS01548,C0501,2026-03-11,Southgate,Clothing bank,1,N,Council
+VS00430,C0133,2026-06-22,Eastside,Drop-in,1,Y,School
+VS01060,C0339,2026-07-10,Central,Food parcel,3,N,Partner charity
+VS01177,C0378,2026-03-09,Central,Drop-in,5,N,GP / clinic
+VS01582,C0510,2026-09-24,West End,Drop-in,2,N,Council
+VS01313,C0414,2026-11-24,Central,Advice session,1,N,Self
+VS01430,C0459,2026-08-17,West End,Drop-in,2,Y,Council
+VS01308,C0413,2026-10-20,North Library,Clothing bank,4,N,Word of mouth
+VS01504,C0488,2026-11-27,Eastside,Drop-in,3,N,Partner charity
+VS00422,C0129,2026-07-31,Southgate,Advice session,1,N,Word of mouth
+VS00997,C0315,2026-06-17,Central,Advice session,5,N,GP / clinic
+VS01063,C0339,2026-09-02,Central,Clothing bank,3,N,Partner charity
+VS00670,C0206,2026-07-26,Central,Advice session,5,Y,Council
+VS00064,C0021,2026-11-17,Central,Advice session,4,N,GP / clinic
+VS00219,C0071,2026-08-04,Eastside,Clothing bank,3,N,Partner charity
+VS00774,C0247,2026-10-20,Eastside,Advice session,6,N,Council
+VS00259,C0084,2026-08-06,Eastside,Drop-in,5,Y,Partner charity
+VS00508,C0154,2026-12-31,Eastside,Clothing bank,2,N,Council
+VS00605,C0187,2026-02-16,West End,Benefits check,2,Y,Partner charity
+VS01329,C0423,2026-01-16,Central,Food parcel,1,Y,Council
+VS00960,C0305,2026-03-10,Central,Food parcel,2,N,Word of mouth
+VS01588,C0513,2026-11-10,North Library,Food parcel,3,N,School
+VS01217,C0382,2026-06-07,West End,Benefits check,1,N,GP / clinic
+VS00980,C0308,2026-09-02,West End,Advice session,4,Y,Council
+VS01082,C0347,2026-01-22,Eastside,Advice session,2,Y,Council
+VS01719,C0551,2026-10-07,North Library,Drop-in,3,N,School
+VS01285,C0408,2026-01-26,Central,Advice session,3,N,Partner charity
+VS00489,C0148,2026-12-23,West End,Drop-in,3,N,Self
+VS00636,C0196,2026-06-02,Central,Drop-in,6,Y,Council
+VS00044,C0016,2026-11-15,Southgate,Advice session,1,N,Council
+VS00807,C0257,2026-03-17,North Library,Food parcel,1,N,Council
+VS00640,C0198,2026-05-31,Central,Drop-in,2,Y,Council
+VS00218,C0071,2026-07-25,Eastside,Clothing bank,3,N,Partner charity
+VS00928,C0291,2026-05-11,Central,Advice session,2,N,School
+VS01153,C0373,2026-10-19,Eastside,Advice session,3,N,Word of mouth
+VS00695,C0215,2026-10-06,Central,Benefits check,1,N,Partner charity
+VS00831,C0265,2026-09-09,Central,Food parcel,1,N,Council
+VS00238,C0080,2026-06-27,Central,Drop-in,1,Y,Word of mouth
+VS01422,C0458,2026-06-03,Southgate,Advice session,6,N,School
+VS01432,C0460,2026-10-07,Central,Drop-in,3,N,Self
+VS01169,C0377,2026-07-07,Southgate,Drop-in,3,Y,School
+VS01166,C0376,2026-10-30,Southgate,Benefits check,3,N,Self
+VS00565,C0173,2026-12-09,Eastside,Food parcel,3,N,GP / clinic
+VS01088,C0350,2026-02-24,North Library,Benefits check,4,N,Partner charity
+VS00034,C0010,2026-05-05,North Library,Clothing bank,5,Y,School
+VS00321,C0097,2026-08-08,Southgate,Drop-in,1,Y,Partner charity
+VS00081,C0024,2026-06-25,Southgate,Clothing bank,2,Y,Word of mouth
+VS00242,C0080,2026-09-23,Central,Food parcel,1,N,Word of mouth
+VS01591,C0514,2026-02-06,Southgate,Clothing bank,2,N,GP / clinic
+VS00467,C0140,2026-03-13,West End,Clothing bank,6,N,Self
+VS00214,C0068,2026-07-12,Eastside,Benefits check,1,N,Partner charity
+VS01055,C0339,2026-02-27,Central,Benefits check,3,N,Partner charity
+VS00049,C0018,2026-05-19,Southgate,Clothing bank,3,N,Word of mouth
+VS01209,C0381,2026-06-09,Southgate,Drop-in,2,N,GP / clinic
+VS01411,C0454,2026-08-20,Central,Benefits check,1,N,Council
+VS01586,C0512,2026-08-30,North Library,Food parcel,6,Y,GP / clinic
+VS00615,C0189,2026-10-03,Central,Clothing bank,1,N,School
+VS00559,C0173,2026-07-14,Eastside,Clothing bank,3,N,GP / clinic
+VS00549,C0167,2026-03-19,Central,Food parcel,6,N,School
+VS01077,C0344,2026-12-30,Eastside,Drop-in,6,N,Council
+VS01509,C0489,2026-05-04,North Library,Drop-in,5,N,Council
+VS00550,C0168,2026-02-05,Central,Drop-in,3,Y,Partner charity
+VS00136,C0038,2026-06-03,North Library,Drop-in,6,Y,Partner charity
+VS00591,C0183,2026-05-03,North Library,Drop-in,1,N,Partner charity
+VS00111,C0033,2026-01-21,West End,Clothing bank,6,Y,School
+VS01500,C0486,2026-03-31,Central,Drop-in,1,N,Partner charity
+VS01068,C0342,2026-06-04,Eastside,Drop-in,1,N,GP / clinic
+VS00607,C0189,2026-04-13,Central,Clothing bank,1,Y,School
+VS00206,C0064,2026-10-23,Central,Food parcel,2,N,Partner charity
+VS01584,C0511,2026-09-12,West End,Food parcel,2,N,Self
+VS01513,C0489,2026-08-27,North Library,Food parcel,5,N,Council
+VS00255,C0082,2026-11-23,Southgate,Advice session,1,N,School
+VS00905,C0283,2026-05-21,West End,Clothing bank,2,Y,Word of mouth
+VS01239,C0393,2026-10-22,Eastside,Advice session,3,Y,School
+VS01691,C0542,2026-07-27,Southgate,Advice session,2,N,Partner charity
+VS00598,C0183,2026-11-10,North Library,Clothing bank,1,N,Partner charity
+VS00781,C0250,2026-06-07,North Library,Benefits check,3,N,GP / clinic
+VS01652,C0535,2026-12-29,Eastside,Food parcel,3,N,Council
+VS00250,C0082,2026-06-19,Southgate,Food parcel,1,N,School
+VS00760,C0242,2026-06-15,Eastside,Clothing bank,6,Y,Council
+VS00650,C0199,2026-07-05,Southgate,Food parcel,1,N,Partner charity
+VS00622,C0190,2026-09-27,West End,Clothing bank,4,N,Partner charity
+VS00322,C0097,2026-09-14,Southgate,Advice session,1,N,Partner charity
+VS00215,C0069,2026-04-09,Central,Food parcel,2,Y,Partner charity
+VS01057,C0339,2026-04-27,Central,Benefits check,3,N,Partner charity
+VS00138,C0039,2026-04-23,Southgate,Drop-in,1,N,Word of mouth
+VS00378,C0114,2026-11-06,West End,Clothing bank,5,N,Council
+VS00310,C0095,2026-10-01,Central,Drop-in,1,N,Word of mouth
+VS01379,C0441,2026-06-25,Eastside,Advice session,1,N,Word of mouth
+VS01544,C0500,2026-09-23,Eastside,Drop-in,2,Y,Council
+VS01001,C0319,2026-05-05,West End,Benefits check,3,Y,GP / clinic
+VS00743,C0235,2026-03-24,Southgate,Advice session,3,N,Self
+VS01452,C0466,2026-07-13,North Library,Advice session,1,N,GP / clinic
+VS00253,C0082,2026-09-23,Southgate,Advice session,1,N,School
+VS00725,C0229,2026-03-26,Eastside,Drop-in,2,Y,Council
+VS00822,C0264,2026-04-14,Eastside,Benefits check,2,N,School
+VS01320,C0418,2026-05-26,West End,Clothing bank,2,Y,GP / clinic
+VS01302,C0413,2026-05-13,North Library,Drop-in,4,N,Word of mouth
+VS01172,C0377,2026-09-17,Southgate,Advice session,3,N,School
+VS00555,C0171,2026-08-10,North Library,Food parcel,4,Y,Council
+VS00435,C0134,2026-03-31,Central,Clothing bank,2,N,GP / clinic
+VS00692,C0213,2026-03-15,Eastside,Clothing bank,4,N,Self
+VS01012,C0322,2026-11-20,Central,Drop-in,3,N,GP / clinic
+VS01595,C0517,2026-09-15,West End,Advice session,2,Y,Word of mouth
+VS01288,C0409,2026-05-02,West End,Advice session,4,Y,Partner charity
+VS00232,C0078,2026-08-06,West End,Benefits check,6,Y,Word of mouth
+VS01213,C0381,2026-09-20,Southgate,Clothing bank,2,N,GP / clinic
+VS00706,C0218,2026-08-26,West End,Benefits check,1,N,Self
+VS00667,C0205,2026-02-19,Southgate,Drop-in,6,N,Partner charity
+VS01065,C0340,2026-08-15,West End,Advice session,2,N,Self
+VS00186,C0054,2026-05-17,West End,Drop-in,2,N,GP / clinic
+VS00518,C0157,2026-09-28,West End,Advice session,3,N,GP / clinic
+VS00337,C0101,2026-07-03,West End,Benefits check,6,N,School
+VS00712,C0223,2026-02-24,Southgate,Food parcel,2,Y,Word of mouth
+VS00426,C0131,2026-03-15,West End,Food parcel,3,N,School
+VS00251,C0082,2026-07-21,Southgate,Advice session,1,N,School
+VS00454,C0138,2026-02-10,Central,Food parcel,2,N,Self
+VS01541,C0498,2026-07-12,North Library,Advice session,1,Y,School
+VS00140,C0039,2026-05-25,Southgate,Advice session,1,N,Word of mouth
+VS00156,C0043,2026-08-20,Central,Food parcel,2,N,GP / clinic
+VS00375,C0114,2026-08-21,West End,Drop-in,5,N,Council
+VS00029,C0007,2026-11-15,Southgate,Drop-in,2,N,GP / clinic
+VS01368,C0436,2026-11-10,Southgate,Clothing bank,2,N,School
+VS01545,C0500,2026-10-30,Eastside,Food parcel,2,N,Council
+VS00525,C0160,2026-02-04,Southgate,Advice session,2,N,Word of mouth
+VS01502,C0487,2026-02-16,Central,Food parcel,2,Y,Council
+VS01642,C0535,2026-04-18,Eastside,Benefits check,3,N,Council
+VS00384,C0117,2026-06-11,West End,Benefits check,5,N,Council
+VS00486,C0147,2026-03-26,West End,Drop-in,1,N,Council
+VS00734,C0233,2026-06-04,North Library,Drop-in,2,N,School
+VS00391,C0117,2026-12-28,West End,Advice session,5,N,Council
+VS00770,C0247,2026-06-20,Eastside,Drop-in,6,N,Council
+VS00777,C0248,2026-06-25,Eastside,Clothing bank,5,N,GP / clinic
+VS00841,C0266,2026-05-28,Central,Clothing bank,3,N,School
+VS00257,C0083,2026-06-04,West End,Drop-in,1,N,Self
+VS00376,C0114,2026-09-24,West End,Benefits check,5,N,Council
+VS00306,C0095,2026-06-28,Central,Advice session,1,N,Word of mouth
+VS00530,C0163,2026-07-31,Southgate,Clothing bank,2,N,School
+VS00326,C0098,2026-08-26,Eastside,Drop-in,3,N,School
+VS01208,C0381,2026-05-26,Southgate,Clothing bank,2,N,GP / clinic
+VS00144,C0040,2026-05-14,Southgate,Drop-in,5,N,School
+VS00263,C0086,2026-08-20,West End,Drop-in,1,N,Partner charity
+VS00047,C0018,2026-03-13,Southgate,Advice session,3,Y,Word of mouth
+VS01435,C0461,2026-10-08,Southgate,Drop-in,5,Y,School
+VS01574,C0507,2026-05-05,Central,Drop-in,5,N,Self
+VS00943,C0296,2026-07-30,Eastside,Clothing bank,2,Y,School
+VS01218,C0383,2026-04-05,Eastside,Food parcel,2,Y,School
+VS01002,C0319,2026-06-11,West End,Clothing bank,3,N,GP / clinic
+VS00380,C0115,2026-04-23,West End,Food parcel,5,Y,Self
+VS00089,C0025,2026-09-05,Eastside,Advice session,5,Y,GP / clinic
+VS00739,C0234,2026-04-27,North Library,Clothing bank,4,N,Partner charity
+VS00372,C0114,2026-06-03,West End,Benefits check,5,Y,Council
+VS01634,C0532,2026-11-21,Eastside,Clothing bank,2,N,Self
+VS00830,C0265,2026-08-20,Central,Food parcel,1,N,Council
+VS01682,C0541,2026-03-31,Southgate,Clothing bank,4,N,Council
+VS00383,C0117,2026-05-06,West End,Clothing bank,5,N,Council
+VS00729,C0231,2026-05-18,Southgate,Benefits check,5,Y,Self
+VS01327,C0422,2026-05-25,Southgate,Benefits check,4,N,School
+VS01048,C0336,2026-10-28,West End,Drop-in,1,Y,GP / clinic
+VS01465,C0471,2026-08-19,Southgate,Advice session,2,Y,Council
+VS00556,C0172,2026-10-20,Central,Food parcel,4,Y,Council
+VS01037,C0330,2026-04-15,Southgate,Clothing bank,6,Y,Partner charity
+VS00957,C0304,2026-08-31,Southgate,Drop-in,6,N,School
+VS00748,C0236,2026-12-08,Southgate,Drop-in,1,N,Partner charity
+VS00548,C0167,2026-02-23,Central,Clothing bank,6,N,School
+VS00308,C0095,2026-08-18,Central,Drop-in,1,N,Word of mouth
+VS01462,C0470,2026-10-21,Central,Clothing bank,3,N,Word of mouth
+VS01361,C0434,2026-09-23,Southgate,Advice session,3,Y,Self
+VS00343,C0103,2026-01-21,Central,Benefits check,3,Y,Word of mouth
+VS01219,C0384,2026-10-14,Eastside,Drop-in,4,Y,School
+VS00004,C0001,2026-09-09,West End,Drop-in,2,N,Self
+VS00475,C0142,2026-08-15,Southgate,Clothing bank,3,N,Partner charity
+VS00631,C0194,2026-07-25,Southgate,Food parcel,2,N,Council
+VS01726,C0554,2026-01-10,Central,Advice session,2,Y,Council
+VS00612,C0189,2026-07-23,Central,Clothing bank,1,N,School
+VS01023,C0327,2026-01-29,Southgate,Food parcel,4,Y,Self
+VS01705,C0545,2026-09-10,Eastside,Advice session,3,Y,Self
+VS00773,C0247,2026-09-20,Eastside,Benefits check,6,N,Council
+VS01549,C0501,2026-03-22,Southgate,Food parcel,1,N,Council
+VS00108,C0032,2026-11-07,Eastside,Clothing bank,1,N,Word of mouth
+VS01145,C0368,2026-07-24,North Library,Clothing bank,3,N,GP / clinic
+VS00950,C0300,2026-04-29,Central,Clothing bank,2,N,Partner charity
+VS01537,C0496,2026-04-10,West End,Clothing bank,2,N,Self
+VS01173,C0377,2026-10-17,Southgate,Advice session,3,N,School
+VS01744,C0557,2026-03-08,Eastside,Drop-in,2,N,GP / clinic
+VS00618,C0190,2026-05-19,West End,Drop-in,4,Y,Partner charity
+VS01018,C0325,2026-10-12,West End,Clothing bank,6,Y,Council
+VS00915,C0287,2026-09-27,Central,Clothing bank,6,Y,Word of mouth
+VS01097,C0353,2026-07-01,Central,Benefits check,1,N,GP / clinic
+VS00235,C0079,2026-07-31,Central,Advice session,1,Y,Partner charity
+VS00844,C0266,2026-08-14,Central,Advice session,3,N,School
+VS01616,C0527,2026-07-03,North Library,Food parcel,3,N,Partner charity
+VS00234,C0078,2026-10-03,West End,Clothing bank,6,N,Word of mouth
+VS00281,C0092,2026-10-14,Southgate,Drop-in,5,Y,School
+VS01724,C0553,2026-04-13,Central,Benefits check,1,N,School
+VS01739,C0555,2026-11-11,Central,Advice session,1,N,Partner charity
+VS00521,C0158,2026-05-24,Southgate,Drop-in,2,Y,Council
+VS01151,C0372,2026-07-11,West End,Benefits check,3,Y,School
+VS00744,C0235,2026-04-17,Southgate,Clothing bank,3,N,Self
+VS01286,C0408,2026-02-19,Central,Clothing bank,3,N,Partner charity
+VS00465,C0139,2026-10-22,Eastside,Advice session,2,Y,Council
+VS01650,C0535,2026-10-23,Eastside,Advice session,3,N,Council
+VS00135,C0037,2026-08-18,North Library,Drop-in,2,Y,Partner charity
+VS00998,C0316,2026-03-23,Central,Benefits check,4,Y,School
+VS01575,C0507,2026-05-18,Central,Drop-in,5,N,Self
+VS00962,C0305,2026-05-06,Central,Drop-in,2,N,Word of mouth
+VS00674,C0209,2026-01-03,Southgate,Food parcel,6,Y,Council
+VS01729,C0554,2026-03-05,Central,Clothing bank,2,N,Council
+VS01119,C0360,2026-11-14,Southgate,Food parcel,2,N,Council
+VS01407,C0452,2026-11-18,North Library,Clothing bank,1,N,School
+VS00749,C0237,2026-05-16,Central,Food parcel,4,Y,Self
+VS01224,C0387,2026-05-09,Eastside,Advice session,2,Y,Self
+VS01305,C0413,2026-07-11,North Library,Benefits check,4,N,Word of mouth
+VS01323,C0420,2026-09-15,Southgate,Clothing bank,6,Y,Self
+VS01381,C0442,2026-05-30,North Library,Drop-in,5,Y,Self
+VS01355,C0431,2026-03-19,Southgate,Benefits check,3,N,GP / clinic
+VS00062,C0021,2026-09-17,Central,Drop-in,4,N,GP / clinic
+VS00080,C0023,2026-12-11,Southgate,Drop-in,3,N,School
+VS00244,C0080,2026-11-05,Central,Food parcel,1,N,Word of mouth
+VS00816,C0262,2026-06-12,West End,Benefits check,3,N,Self
+VS01220,C0385,2026-01-18,North Library,Drop-in,2,Y,GP / clinic
+VS00750,C0238,2026-06-10,Eastside,Drop-in,3,Y,GP / clinic
+VS01409,C0453,2026-03-24,North Library,Drop-in,1,Y,Partner charity
+VS00616,C0189,2026-11-01,Central,Clothing bank,1,N,School
+VS00911,C0286,2026-08-21,North Library,Benefits check,3,N,GP / clinic
+VS01276,C0402,2026-05-22,North Library,Food parcel,2,N,Self
+VS00924,C0290,2026-11-15,West End,Clothing bank,5,N,GP / clinic
+VS01295,C0409,2026-11-13,West End,Drop-in,4,N,Partner charity
+VS00449,C0136,2026-06-03,Central,Food parcel,3,Y,Self
+VS00167,C0046,2026-09-03,North Library,Advice session,6,N,Word of mouth
+VS00951,C0300,2026-06-03,Central,Advice session,2,N,Partner charity
+VS00204,C0063,2026-11-08,Southgate,Advice session,5,N,Council
+VS00711,C0222,2026-08-16,Central,Food parcel,1,Y,Self
+VS01564,C0503,2026-06-26,Southgate,Clothing bank,2,N,Council
+VS01154,C0373,2026-11-01,Eastside,Drop-in,3,N,Word of mouth
+VS00727,C0229,2026-05-14,Eastside,Advice session,2,N,Council
+VS01010,C0321,2026-09-06,West End,Benefits check,1,N,Word of mouth
+VS01162,C0376,2026-07-24,Southgate,Benefits check,3,N,Self
+VS00013,C0003,2026-06-21,West End,Clothing bank,6,N,Self
+VS00261,C0085,2026-01-02,Southgate,Advice session,1,Y,GP / clinic
+VS00511,C0156,2026-08-06,Southgate,Food parcel,1,Y,Partner charity
+VS01007,C0320,2026-10-14,Eastside,Food parcel,1,N,Self
+VS01215,C0382,2026-04-08,West End,Advice session,1,N,GP / clinic
+VS01331,C0423,2026-02-24,Central,Advice session,1,N,Council
+VS00801,C0255,2026-02-19,Central,Clothing bank,2,N,School
+VS00143,C0040,2026-04-29,Southgate,Clothing bank,5,N,School
+VS01748,C0559,2026-03-01,Central,Benefits check,1,Y,School
+VS01061,C0339,2026-07-29,Central,Advice session,3,N,Partner charity
+VS01062,C0339,2026-08-22,Central,Benefits check,3,N,Partner charity
+VS01017,C0324,2026-09-24,Southgate,Benefits check,6,Y,Self
+VS01148,C0370,2026-05-21,Eastside,Food parcel,3,Y,Council
+VS00701,C0216,2026-10-23,West End,Benefits check,1,N,Partner charity
+VS00520,C0157,2026-11-04,West End,Food parcel,3,N,GP / clinic
+VS00490,C0149,2026-07-28,Southgate,Drop-in,3,Y,School
+VS00061,C0021,2026-09-07,Central,Advice session,4,Y,GP / clinic
+VS01022,C0326,2026-07-18,Eastside,Benefits check,3,Y,School
+VS00386,C0117,2026-08-02,West End,Benefits check,5,N,Council
+VS01620,C0527,2026-09-21,North Library,Clothing bank,3,N,Partner charity
+VS01644,C0535,2026-05-19,Eastside,Advice session,3,N,Council
+VS00868,C0275,2026-08-22,Eastside,Benefits check,1,N,Council
+VS01179,C0378,2026-05-08,Central,Clothing bank,5,N,GP / clinic
+VS01281,C0405,2026-06-22,North Library,Drop-in,6,N,Partner charity
+VS01535,C0495,2026-02-12,West End,Advice session,3,Y,Partner charity
+VS00689,C0212,2026-04-09,Southgate,Food parcel,5,N,Word of mouth
+VS00864,C0275,2026-04-26,Eastside,Benefits check,1,N,Council
+VS01514,C0490,2026-05-29,West End,Drop-in,1,Y,Self
+VS00657,C0201,2026-11-26,Southgate,Drop-in,2,N,Council
+VS01413,C0455,2026-06-12,Central,Food parcel,6,Y,Self
+VS00655,C0201,2026-10-14,Southgate,Food parcel,2,N,Council
+VS01160,C0375,2026-04-18,Central,Benefits check,1,N,Word of mouth
+VS01214,C0382,2026-03-08,West End,Drop-in,1,Y,GP / clinic
+VS00494,C0151,2026-01-02,West End,Clothing bank,3,Y,GP / clinic
+VS00723,C0228,2026-06-23,West End,Food parcel,5,N,Self
+VS01742,C0557,2026-01-05,Eastside,Benefits check,2,Y,GP / clinic
+VS00999,C0317,2026-03-11,North Library,Clothing bank,3,Y,Word of mouth
+VS00663,C0204,2026-11-14,Southgate,Advice session,2,N,Council
+VS01608,C0523,2026-07-21,Southgate,Drop-in,1,N,Word of mouth
+VS00063,C0021,2026-10-30,Central,Clothing bank,4,N,GP / clinic
+VS01254,C0396,2026-05-31,Southgate,Advice session,2,N,Partner charity
+VS01028,C0327,2026-07-22,Southgate,Food parcel,4,N,Self
+VS01000,C0318,2026-04-21,Southgate,Clothing bank,6,Y,Word of mouth
+VS01646,C0535,2026-07-13,Eastside,Food parcel,3,N,Council
+VS01607,C0523,2026-06-29,Southgate,Clothing bank,1,N,Word of mouth
+VS01304,C0413,2026-06-27,North Library,Drop-in,4,N,Word of mouth
+VS00983,C0310,2026-03-11,Eastside,Food parcel,5,Y,Council
+VS01056,C0339,2026-04-09,Central,Food parcel,3,N,Partner charity
+VS00056,C0019,2026-05-17,West End,Drop-in,3,Y,Word of mouth
+VS00855,C0272,2026-06-10,West End,Clothing bank,4,Y,School
+VS01257,C0397,2026-05-08,Southgate,Clothing bank,2,N,School
+VS00091,C0026,2026-09-12,North Library,Clothing bank,5,N,Partner charity
+VS00090,C0026,2026-08-07,North Library,Benefits check,5,Y,Partner charity
+VS01204,C0380,2026-11-30,West End,Benefits check,3,N,School
+VS01072,C0344,2026-08-20,Eastside,Food parcel,6,N,Council
+VS01373,C0439,2026-10-22,Central,Advice session,1,Y,GP / clinic
+VS00751,C0238,2026-07-15,Eastside,Drop-in,3,N,GP / clinic
+VS00460,C0138,2026-08-24,Central,Benefits check,2,N,Self
+VS00249,C0082,2026-06-11,Southgate,Food parcel,1,N,School
+VS00609,C0189,2026-06-06,Central,Benefits check,1,N,School
+VS00993,C0313,2026-06-27,Eastside,Advice session,2,N,School
+VS01448,C0466,2026-04-21,North Library,Clothing bank,1,N,GP / clinic
+VS00771,C0247,2026-07-14,Eastside,Clothing bank,6,N,Council
+VS00414,C0128,2026-08-01,North Library,Advice session,4,N,Self
+VS00117,C0033,2026-06-19,West End,Clothing bank,6,N,School
+VS01562,C0503,2026-04-25,Southgate,Advice session,2,N,Council
+VS00586,C0182,2026-03-30,Eastside,Clothing bank,2,N,GP / clinic
+VS00827,C0265,2026-05-18,Central,Food parcel,1,N,Council
+VS01210,C0381,2026-07-24,Southgate,Clothing bank,2,N,GP / clinic
+VS00811,C0260,2026-07-02,West End,Advice session,1,N,Partner charity
+VS00127,C0035,2026-03-16,Eastside,Benefits check,5,N,GP / clinic
+VS01296,C0409,2026-12-08,West End,Drop-in,4,N,Partner charity
+VS00808,C0258,2026-08-13,West End,Benefits check,4,Y,Council
+VS00944,C0297,2026-07-08,Eastside,Benefits check,1,Y,Partner charity
+VS00580,C0180,2026-11-01,Eastside,Food parcel,1,N,School
+VS00128,C0035,2026-04-21,Eastside,Clothing bank,5,N,GP / clinic
+VS00221,C0071,2026-09-23,Eastside,Clothing bank,3,N,Partner charity
+VS00730,C0232,2026-10-16,North Library,Drop-in,2,Y,Partner charity
+VS00356,C0108,2026-05-09,Eastside,Food parcel,3,N,Word of mouth
+VS00180,C0052,2026-02-24,West End,Clothing bank,1,Y,School
+VS01736,C0555,2026-09-11,Central,Food parcel,1,N,Partner charity
+VS01032,C0327,2026-11-27,Southgate,Drop-in,4,N,Self
+VS01043,C0333,2026-04-23,Central,Food parcel,2,N,Self
+VS00060,C0020,2026-09-05,North Library,Clothing bank,2,Y,Self
+VS01132,C0363,2026-07-05,Eastside,Clothing bank,4,Y,GP / clinic
+VS00483,C0145,2026-10-13,Central,Drop-in,6,N,GP / clinic
+VS00613,C0189,2026-08-15,Central,Clothing bank,1,N,School
+VS00068,C0022,2026-10-12,Eastside,Clothing bank,1,N,Word of mouth
+VS01516,C0490,2026-07-24,West End,Clothing bank,1,N,Self
+VS00628,C0193,2026-08-07,West End,Food parcel,6,Y,Partner charity
+VS00769,C0247,2026-06-03,Eastside,Food parcel,6,N,Council
+VS01440,C0463,2026-03-17,Central,Food parcel,3,N,Partner charity
+VS00644,C0198,2026-09-03,Central,Benefits check,2,N,Council
+VS01098,C0353,2026-07-14,Central,Advice session,1,N,GP / clinic
+VS01031,C0327,2026-11-07,Southgate,Drop-in,4,N,Self
+VS00212,C0068,2026-05-02,Eastside,Clothing bank,1,Y,Partner charity
+VS01743,C0557,2026-01-23,Eastside,Drop-in,2,N,GP / clinic
+VS00543,C0165,2026-09-04,West End,Benefits check,6,N,Council
+VS00395,C0119,2026-03-14,Southgate,Advice session,2,N,Self
+VS01458,C0468,2026-02-21,Southgate,Benefits check,2,Y,Word of mouth
+VS00787,C0251,2026-08-01,Southgate,Benefits check,1,N,Word of mouth
+VS00243,C0080,2026-10-26,Central,Advice session,1,N,Word of mouth
+VS01479,C0478,2026-08-24,West End,Advice session,2,N,School
+VS01073,C0344,2026-09-16,Eastside,Benefits check,6,N,Council
+VS00572,C0178,2026-06-24,Central,Drop-in,2,N,Partner charity
+VS01471,C0475,2026-06-18,West End,Advice session,1,Y,School
+VS00168,C0046,2026-09-27,North Library,Clothing bank,6,N,Word of mouth
+VS00015,C0003,2026-07-17,West End,Benefits check,6,N,Self
+VS00210,C0067,2026-06-20,Central,Clothing bank,6,N,School
+VS00971,C0306,2026-07-16,Southgate,Benefits check,1,N,GP / clinic
+VS00673,C0208,2026-02-10,Central,Benefits check,1,N,GP / clinic
+VS01299,C0412,2026-04-08,Southgate,Food parcel,3,Y,Partner charity
+VS00966,C0305,2026-09-04,Central,Food parcel,2,N,Word of mouth
+VS00887,C0278,2026-04-06,North Library,Clothing bank,5,Y,GP / clinic
+VS00654,C0201,2026-09-18,Southgate,Benefits check,2,N,Council
+VS00709,C0221,2026-01-11,Southgate,Clothing bank,2,Y,GP / clinic
+VS01150,C0371,2026-09-04,North Library,Drop-in,5,N,Partner charity
+VS00283,C0092,2026-12-01,Southgate,Drop-in,5,N,School
+VS01297,C0410,2026-06-12,Southgate,Food parcel,3,Y,School
+VS00005,C0001,2026-10-21,West End,Advice session,2,N,Self
+VS01040,C0332,2026-08-29,West End,Food parcel,4,N,Self
+VS00019,C0003,2026-09-12,West End,Advice session,6,N,Self
+VS00503,C0154,2026-09-13,Eastside,Food parcel,2,Y,Council
+VS01167,C0376,2026-11-18,Southgate,Food parcel,3,N,Self
+VS01585,C0511,2026-10-01,West End,Clothing bank,2,N,Self
+VS00606,C0188,2026-05-16,North Library,Food parcel,3,Y,School
+VS00066,C0022,2026-07-30,Eastside,Benefits check,1,Y,Word of mouth
+VS00092,C0026,2026-09-23,North Library,Benefits check,5,N,Partner charity
+VS00166,C0046,2026-08-21,North Library,Food parcel,6,Y,Word of mouth
+VS01084,C0348,2026-10-07,West End,Food parcel,5,Y,Self
+VS01262,C0398,2026-04-30,Southgate,Advice session,1,Y,Word of mouth
+VS00097,C0028,2026-03-27,Eastside,Drop-in,3,Y,GP / clinic
+VS01655,C0537,2026-07-05,West End,Food parcel,3,N,Council
+VS01049,C0336,2026-11-07,West End,Food parcel,1,N,GP / clinic
+VS01747,C0558,2026-07-18,Central,Benefits check,2,N,Partner charity
+VS01415,C0456,2026-01-15,Central,Food parcel,5,Y,Partner charity
+VS01195,C0380,2026-04-18,West End,Food parcel,3,N,School
+VS01697,C0544,2026-08-25,North Library,Clothing bank,2,N,Self
+VS00994,C0314,2026-06-19,North Library,Drop-in,1,Y,Council
+VS01399,C0450,2026-09-30,Eastside,Food parcel,5,N,Word of mouth
+VS00335,C0100,2026-05-22,Eastside,Food parcel,6,N,Council
+VS01147,C0369,2026-09-13,North Library,Advice session,4,N,Word of mouth
+VS01621,C0527,2026-10-12,North Library,Benefits check,3,N,Partner charity
+VS00042,C0016,2026-09-07,Southgate,Food parcel,1,Y,Council
+VS00418,C0129,2026-05-09,Southgate,Advice session,1,N,Word of mouth
+VS01506,C0489,2026-03-04,North Library,Clothing bank,5,Y,Council
+VS01019,C0325,2026-11-15,West End,Clothing bank,6,N,Council
+VS00819,C0263,2026-08-13,Southgate,Clothing bank,2,Y,GP / clinic
+VS01102,C0353,2026-10-16,Central,Benefits check,1,N,GP / clinic
+VS01617,C0527,2026-08-13,North Library,Food parcel,3,N,Partner charity
+VS01059,C0339,2026-07-01,Central,Advice session,3,N,Partner charity
+VS00540,C0165,2026-06-19,West End,Clothing bank,6,N,Council
+VS00898,C0280,2026-09-23,Southgate,Food parcel,2,N,Council
+VS00502,C0153,2026-03-25,Southgate,Benefits check,3,Y,School
+VS00026,C0006,2026-06-28,West End,Food parcel,6,N,Self
+VS00048,C0018,2026-04-09,Southgate,Advice session,3,N,Word of mouth
+VS01168,C0376,2026-12-11,Southgate,Benefits check,3,N,Self
+VS00010,C0002,2026-10-06,Central,Advice session,4,N,School
+VS01519,C0490,2026-09-21,West End,Clothing bank,1,N,Self
+VS01410,C0454,2026-07-26,Central,Advice session,1,Y,Council
+VS00095,C0026,2026-12-27,North Library,Advice session,5,N,Partner charity
+VS00806,C0257,2026-03-06,North Library,Benefits check,1,Y,Council
+VS00532,C0163,2026-09-27,Southgate,Food parcel,2,N,School
+VS01619,C0527,2026-09-13,North Library,Clothing bank,3,N,Partner charity
+VS00975,C0306,2026-10-26,Southgate,Food parcel,1,N,GP / clinic
+VS01140,C0367,2026-10-14,Southgate,Advice session,4,N,School
+VS00300,C0095,2026-03-17,Central,Advice session,1,Y,Word of mouth
+VS00009,C0002,2026-09-26,Central,Food parcel,4,N,School
+VS00352,C0108,2026-03-18,Eastside,Clothing bank,3,Y,Word of mouth
+VS01116,C0360,2026-08-15,Southgate,Food parcel,2,Y,Council
+VS01152,C0373,2026-09-23,Eastside,Clothing bank,3,Y,Word of mouth
+VS00150,C0043,2026-05-01,Central,Benefits check,2,Y,GP / clinic
+VS00569,C0176,2026-06-24,West End,Drop-in,2,N,GP / clinic
+VS01416,C0456,2026-02-09,Central,Food parcel,5,N,Partner charity
+VS01104,C0354,2026-08-23,Central,Clothing bank,3,Y,Partner charity
+VS00862,C0274,2026-01-14,Central,Drop-in,3,Y,GP / clinic
+VS01066,C0341,2026-08-06,Central,Clothing bank,2,Y,Partner charity
+VS00577,C0180,2026-08-05,Eastside,Advice session,1,Y,School
+VS00545,C0166,2026-11-01,North Library,Food parcel,4,N,GP / clinic
+VS01243,C0394,2026-07-26,West End,Benefits check,2,N,GP / clinic
+VS00407,C0126,2026-09-24,Central,Advice session,2,N,Word of mouth
+VS00986,C0311,2026-07-10,West End,Advice session,6,N,Self
+VS01461,C0470,2026-09-24,Central,Clothing bank,3,Y,Word of mouth
+VS01337,C0424,2026-10-14,Eastside,Food parcel,2,N,School
+VS01322,C0419,2026-06-11,North Library,Drop-in,5,N,Self
+VS01157,C0375,2026-01-15,Central,Food parcel,1,Y,Word of mouth
+VS00836,C0266,2026-01-25,Central,Food parcel,3,Y,School
+VS00877,C0277,2026-05-10,West End,Clothing bank,2,N,Council
+VS00084,C0024,2026-08-18,Southgate,Drop-in,2,N,Word of mouth
+VS00926,C0291,2026-03-16,Central,Food parcel,2,Y,School
+VS00852,C0269,2026-12-18,West End,Food parcel,1,N,Word of mouth
+VS00632,C0194,2026-08-24,Southgate,Food parcel,2,N,Council
+VS01593,C0515,2026-02-05,West End,Benefits check,2,Y,Council
+VS01426,C0458,2026-09-11,Southgate,Food parcel,6,N,School
+VS01083,C0347,2026-03-08,Eastside,Clothing bank,2,N,Council
+VS00588,C0182,2026-05-05,Eastside,Drop-in,2,N,GP / clinic
+VS01408,C0452,2026-12-20,North Library,Benefits check,1,N,School
+VS01457,C0467,2026-05-26,West End,Clothing bank,3,N,Word of mouth
+VS00351,C0107,2026-10-01,West End,Advice session,1,N,GP / clinic
+VS00660,C0203,2026-04-03,North Library,Advice session,1,Y,School
+VS00294,C0094,2026-05-07,North Library,Benefits check,1,N,School
+VS01315,C0415,2026-05-04,West End,Food parcel,1,N,Self
+VS01520,C0490,2026-10-01,West End,Food parcel,1,N,Self
+VS01227,C0388,2026-03-14,Southgate,Clothing bank,3,Y,Word of mouth
+VS00517,C0157,2026-09-06,West End,Advice session,3,N,GP / clinic
+VS00715,C0224,2026-08-29,West End,Drop-in,3,N,School
+VS01481,C0479,2026-01-16,West End,Food parcel,2,Y,School
+VS00677,C0209,2026-02-25,Southgate,Food parcel,6,N,Council
+VS01273,C0401,2026-07-07,Southgate,Food parcel,3,Y,Word of mouth
+VS01261,C0397,2026-10-02,Southgate,Food parcel,2,N,School
+VS00077,C0023,2026-10-09,Southgate,Benefits check,3,N,School
+VS01639,C0534,2026-05-10,Southgate,Food parcel,3,N,GP / clinic
+VS00040,C0014,2026-04-22,North Library,Benefits check,6,Y,School
+VS01283,C0407,2026-02-14,West End,Drop-in,3,Y,Self
+VS01498,C0485,2026-05-09,Eastside,Advice session,1,N,Partner charity
+VS01198,C0380,2026-07-03,West End,Advice session,3,N,School
+VS01602,C0521,2026-10-18,North Library,Advice session,5,Y,GP / clinic
+VS00575,C0178,2026-10-23,Central,Drop-in,2,N,Partner charity
+VS00035,C0011,2026-08-14,Eastside,Drop-in,2,Y,Word of mouth
+VS01745,C0557,2026-04-12,Eastside,Benefits check,2,N,GP / clinic
+VS01200,C0380,2026-09-04,West End,Advice session,3,N,School
+VS01042,C0333,2026-03-29,Central,Food parcel,2,Y,Self
+VS00324,C0098,2026-06-14,Eastside,Clothing bank,3,N,School
+VS00524,C0160,2026-01-21,Southgate,Advice session,2,Y,Word of mouth
+VS00788,C0251,2026-08-30,Southgate,Drop-in,1,N,Word of mouth
+VS00317,C0096,2026-08-07,West End,Food parcel,1,N,School
+VS00953,C0302,2026-03-25,Central,Benefits check,6,Y,Self
+VS00190,C0057,2026-08-17,North Library,Drop-in,1,Y,GP / clinic
+VS01335,C0424,2026-08-02,Eastside,Drop-in,2,N,School
+VS00700,C0216,2026-09-11,West End,Advice session,1,N,Partner charity
+VS01450,C0466,2026-06-19,North Library,Benefits check,1,N,GP / clinic
+VS00423,C0129,2026-09-07,Southgate,Advice session,1,N,Word of mouth
+VS00023,C0005,2026-06-25,Central,Clothing bank,1,N,Self
+VS01716,C0551,2026-08-02,North Library,Drop-in,3,N,School
+VS00909,C0286,2026-07-02,North Library,Food parcel,3,N,GP / clinic
+VS00703,C0217,2026-09-04,Eastside,Advice session,3,N,Word of mouth
+VS01197,C0380,2026-06-11,West End,Drop-in,3,N,School
+VS01359,C0432,2026-05-26,Central,Benefits check,1,N,GP / clinic
+VS01605,C0523,2026-05-15,Southgate,Advice session,1,N,Word of mouth
+VS01475,C0477,2026-08-23,Southgate,Food parcel,1,Y,Self
+VS01115,C0359,2026-09-20,Central,Benefits check,5,Y,School
+VS01372,C0438,2026-08-14,Southgate,Clothing bank,3,Y,Council
+VS00624,C0191,2026-01-04,Central,Benefits check,4,Y,GP / clinic
+VS01109,C0354,2026-12-07,Central,Benefits check,3,N,Partner charity
+VS00786,C0251,2026-07-14,Southgate,Drop-in,1,N,Word of mouth
+VS00669,C0205,2026-04-15,Southgate,Drop-in,6,N,Partner charity
+VS01369,C0436,2026-12-24,Southgate,Benefits check,2,N,School
+VS00441,C0134,2026-09-17,Central,Food parcel,2,N,GP / clinic
+VS00336,C0101,2026-06-12,West End,Food parcel,6,Y,School
+VS01423,C0458,2026-06-16,Southgate,Advice session,6,N,School
+VS01486,C0479,2026-05-11,West End,Benefits check,2,N,School
+VS00938,C0293,2026-10-20,West End,Benefits check,2,Y,Council
+VS00996,C0315,2026-06-08,Central,Food parcel,5,N,GP / clinic
+VS00865,C0275,2026-05-26,Eastside,Food parcel,1,N,Council
+VS00126,C0035,2026-03-05,Eastside,Food parcel,5,N,GP / clinic
+VS00366,C0112,2026-08-13,Eastside,Benefits check,2,Y,GP / clinic
+VS00293,C0094,2026-04-28,North Library,Clothing bank,1,N,School
+VS00246,C0081,2026-01-31,Central,Food parcel,3,Y,School
+VS01599,C0518,2026-10-23,North Library,Advice session,2,Y,Self
+VS01478,C0478,2026-07-13,West End,Benefits check,2,N,School
+VS00699,C0216,2026-08-22,West End,Advice session,1,N,Partner charity
+VS00704,C0218,2026-06-30,West End,Clothing bank,1,Y,Self
+VS01334,C0424,2026-07-20,Eastside,Clothing bank,2,Y,School
+VS00854,C0271,2026-02-09,North Library,Drop-in,3,Y,School
+VS01260,C0397,2026-09-05,Southgate,Food parcel,2,N,School
+VS00776,C0248,2026-06-16,Eastside,Advice session,5,Y,GP / clinic
+VS01092,C0353,2026-04-04,Central,Advice session,1,Y,GP / clinic
+VS01178,C0378,2026-04-05,Central,Benefits check,5,N,GP / clinic
+VS01134,C0364,2026-09-16,West End,Clothing bank,6,Y,Council
+VS01240,C0393,2026-12-04,Eastside,Drop-in,3,N,School
+VS00906,C0284,2026-10-13,Southgate,Food parcel,5,Y,Word of mouth
+VS00178,C0051,2026-10-08,West End,Benefits check,4,N,School
+VS01615,C0527,2026-05-27,North Library,Drop-in,3,N,Partner charity
+VS00119,C0033,2026-07-29,West End,Clothing bank,6,N,School
+VS01460,C0469,2026-07-16,Southgate,Clothing bank,6,N,Partner charity
+VS00784,C0251,2026-06-10,Southgate,Benefits check,1,Y,Word of mouth
+VS00445,C0134,2026-12-07,Central,Drop-in,2,N,GP / clinic
+VS01009,C0321,2026-08-25,West End,Drop-in,1,N,Word of mouth
+VS00059,C0019,2026-09-08,West End,Drop-in,3,N,Word of mouth
+VS01131,C0362,2026-10-25,North Library,Clothing bank,2,Y,Council
+VS00109,C0032,2026-12-06,Eastside,Food parcel,1,N,Word of mouth
+VS01640,C0534,2026-06-05,Southgate,Advice session,3,N,GP / clinic
+VS00201,C0063,2026-07-28,Southgate,Drop-in,5,Y,Council
+VS01539,C0497,2026-05-26,Central,Food parcel,2,N,Council
+VS00200,C0062,2026-01-27,Eastside,Advice session,2,Y,GP / clinic
+VS01352,C0430,2026-09-12,West End,Food parcel,3,Y,Word of mouth
+VS01464,C0470,2026-12-28,Central,Clothing bank,3,N,Word of mouth
+VS00899,C0280,2026-11-05,Southgate,Food parcel,2,N,Council
+VS01241,C0393,2026-12-21,Eastside,Food parcel,3,N,School
+VS00583,C0181,2026-06-16,North Library,Drop-in,6,Y,School
+VS00137,C0039,2026-03-16,Southgate,Advice session,1,Y,Word of mouth
+VS00017,C0003,2026-08-19,West End,Benefits check,6,N,Self
+VS00132,C0035,2026-08-15,Eastside,Clothing bank,5,N,GP / clinic
+VS00018,C0003,2026-08-27,West End,Advice session,6,N,Self
+VS00889,C0279,2026-07-30,Eastside,Clothing bank,5,N,Self
+VS00396,C0120,2026-03-24,West End,Clothing bank,1,Y,GP / clinic
+VS00539,C0165,2026-06-11,West End,Food parcel,6,N,Council
+VS01476,C0477,2026-09-18,Southgate,Advice session,1,N,Self
+VS00115,C0033,2026-05-08,West End,Advice session,6,N,School
+VS01027,C0327,2026-06-10,Southgate,Food parcel,4,N,Self
+VS00881,C0277,2026-08-06,West End,Advice session,2,N,Council
+VS01216,C0382,2026-04-23,West End,Benefits check,1,N,GP / clinic
+VS01613,C0526,2026-09-12,Southgate,Clothing bank,5,Y,Council
+VS00687,C0212,2026-02-22,Southgate,Advice session,5,Y,Word of mouth
+VS01583,C0511,2026-08-18,West End,Drop-in,2,Y,Self
+VS00527,C0161,2026-10-24,North Library,Clothing bank,2,N,Council
+VS00370,C0113,2026-07-03,Eastside,Benefits check,4,Y,School
+VS00850,C0269,2026-11-19,West End,Drop-in,1,N,Word of mouth
+VS00603,C0186,2026-09-18,West End,Drop-in,2,Y,Word of mouth
+VS01675,C0540,2026-08-07,Central,Drop-in,3,Y,Self
+VS00373,C0114,2026-07-07,West End,Benefits check,5,N,Council
+VS00696,C0215,2026-11-02,Central,Clothing bank,1,N,Partner charity
+VS00276,C0090,2026-05-01,North Library,Food parcel,2,Y,Partner charity
+VS00756,C0239,2026-12-31,Central,Drop-in,1,N,GP / clinic
+VS00666,C0205,2026-01-14,Southgate,Food parcel,6,Y,Partner charity
+VS00205,C0064,2026-10-14,Central,Clothing bank,2,Y,Partner charity
+VS01445,C0465,2026-11-08,Eastside,Advice session,4,N,Council
+VS01108,C0354,2026-11-07,Central,Clothing bank,3,N,Partner charity
+VS00886,C0277,2026-12-07,West End,Benefits check,2,N,Council
+VS00225,C0073,2026-11-12,Central,Advice session,3,N,Council
+VS01510,C0489,2026-06-16,North Library,Drop-in,5,N,Council
+VS00964,C0305,2026-07-02,Central,Advice session,2,N,Word of mouth
+VS01600,C0519,2026-09-02,Central,Drop-in,3,Y,Self
+VS01623,C0527,2026-12-11,North Library,Clothing bank,3,N,Partner charity
+VS00057,C0019,2026-06-27,West End,Clothing bank,3,N,Word of mouth
+VS01449,C0466,2026-05-20,North Library,Clothing bank,1,N,GP / clinic
+VS01067,C0342,2026-04-29,Eastside,Clothing bank,1,Y,GP / clinic
+VS01434,C0460,2026-12-07,Central,Food parcel,3,N,Self
+VS00333,C0100,2026-03-07,Eastside,Food parcel,6,Y,Council
+VS00949,C0300,2026-04-11,Central,Drop-in,2,Y,Partner charity
+VS00714,C0224,2026-08-22,West End,Food parcel,3,Y,School
+VS01631,C0531,2026-08-12,West End,Drop-in,5,N,Partner charity
+VS01551,C0502,2026-09-05,Southgate,Food parcel,3,Y,Word of mouth
+VS01126,C0361,2026-08-12,North Library,Food parcel,3,N,Council
+VS00368,C0112,2026-10-15,Eastside,Drop-in,2,N,GP / clinic
+VS00148,C0041,2026-09-26,West End,Food parcel,2,Y,Word of mouth
+VS00209,C0067,2026-05-08,Central,Drop-in,6,Y,School
+VS00229,C0075,2026-07-15,Southgate,Drop-in,5,N,School
+VS01146,C0369,2026-08-15,North Library,Benefits check,4,Y,Word of mouth
+VS01530,C0493,2026-09-02,North Library,Clothing bank,1,Y,Word of mouth
+VS00910,C0286,2026-08-14,North Library,Clothing bank,3,N,GP / clinic
+VS00188,C0056,2026-03-18,West End,Drop-in,4,Y,Partner charity
+VS00662,C0204,2026-10-02,Southgate,Food parcel,2,N,Council
+VS01386,C0445,2026-07-18,North Library,Benefits check,2,Y,GP / clinic
+VS00693,C0214,2026-04-08,Eastside,Food parcel,5,Y,Council
+VS00793,C0252,2026-02-15,Eastside,Advice session,3,Y,School
+VS01250,C0396,2026-03-02,Southgate,Food parcel,2,N,Partner charity
+VS00648,C0199,2026-05-14,Southgate,Drop-in,1,N,Partner charity
+VS00716,C0225,2026-04-09,Southgate,Drop-in,1,Y,Self
+VS01270,C0400,2026-10-21,Eastside,Advice session,3,N,GP / clinic
+VS01339,C0424,2026-11-20,Eastside,Benefits check,2,N,School
+VS00813,C0261,2026-09-21,Southgate,Advice session,1,N,Council
+VS01573,C0507,2026-04-02,Central,Advice session,5,N,Self
+VS00492,C0150,2026-02-04,Eastside,Benefits check,1,Y,Partner charity
+VS00353,C0108,2026-04-02,Eastside,Food parcel,3,N,Word of mouth
+VS00274,C0089,2026-07-22,Southgate,Benefits check,1,N,GP / clinic
+VS00738,C0234,2026-04-11,North Library,Clothing bank,4,N,Partner charity
+VS01272,C0400,2026-12-07,Eastside,Clothing bank,3,N,GP / clinic
+VS01008,C0321,2026-08-12,West End,Advice session,1,Y,Word of mouth
+VS00230,C0076,2026-08-14,West End,Clothing bank,5,Y,Self
+VS00656,C0201,2026-10-31,Southgate,Clothing bank,2,N,Council
+VS00753,C0239,2026-10-08,Central,Food parcel,1,N,GP / clinic
+VS00360,C0109,2026-02-07,Central,Benefits check,4,N,GP / clinic
+VS00032,C0008,2026-09-21,Southgate,Clothing bank,3,N,Partner charity
+VS00634,C0195,2026-05-12,Eastside,Drop-in,2,Y,Council
+VS00860,C0273,2026-05-22,North Library,Clothing bank,1,N,Word of mouth
+VS00241,C0080,2026-09-05,Central,Advice session,1,N,Word of mouth
+VS01051,C0337,2026-06-04,Eastside,Advice session,5,N,Self
+VS00812,C0261,2026-09-13,Southgate,Benefits check,1,Y,Council
+VS00130,C0035,2026-06-28,Eastside,Clothing bank,5,N,GP / clinic
+VS00125,C0035,2026-01-20,Eastside,Drop-in,5,Y,GP / clinic
+VS01095,C0353,2026-06-07,Central,Drop-in,1,N,GP / clinic
+VS01351,C0429,2026-04-14,Central,Drop-in,6,Y,School
+VS00169,C0046,2026-10-20,North Library,Clothing bank,6,N,Word of mouth
+VS01191,C0379,2026-10-02,Southgate,Drop-in,3,N,Word of mouth
+VS00685,C0211,2026-11-03,Southgate,Benefits check,5,N,Word of mouth
+VS01199,C0380,2026-08-14,West End,Food parcel,3,N,School
+VS01632,C0531,2026-09-08,West End,Advice session,5,N,Partner charity
+VS00171,C0047,2026-11-22,Central,Drop-in,4,N,Council
+VS00930,C0291,2026-06-30,Central,Drop-in,2,N,School
+VS00164,C0044,2026-12-04,North Library,Drop-in,2,N,Council
+VS00272,C0089,2026-06-02,Southgate,Benefits check,1,N,GP / clinic
+VS00515,C0157,2026-07-11,West End,Advice session,3,N,GP / clinic
+VS00506,C0154,2026-10-26,Eastside,Drop-in,2,N,Council
+VS01668,C0539,2026-03-16,North Library,Advice session,1,Y,Partner charity
+VS01111,C0356,2026-04-29,Southgate,Drop-in,2,Y,GP / clinic
+VS00211,C0067,2026-07-21,Central,Clothing bank,6,N,School
+VS01467,C0471,2026-10-22,Southgate,Food parcel,2,N,Council
+VS00921,C0289,2026-06-23,Central,Benefits check,5,N,Word of mouth
+VS00686,C0211,2026-12-09,Southgate,Food parcel,5,N,Word of mouth
+VS00298,C0094,2026-08-20,North Library,Food parcel,1,N,School
+VS00775,C0247,2026-11-27,Eastside,Drop-in,6,N,Council
+VS00984,C0311,2026-04-20,West End,Clothing bank,6,Y,Self
+VS00726,C0229,2026-04-28,Eastside,Clothing bank,2,N,Council
+VS01385,C0444,2026-08-06,North Library,Benefits check,1,N,Self
+VS00757,C0240,2026-08-23,North Library,Benefits check,5,Y,Word of mouth
+VS01038,C0331,2026-02-23,Southgate,Clothing bank,2,Y,Partner charity
+VS00074,C0023,2026-07-15,Southgate,Benefits check,3,N,School
+VS00794,C0252,2026-03-18,Eastside,Clothing bank,3,N,School
+VS00728,C0230,2026-02-12,Southgate,Clothing bank,1,Y,Self
+VS00369,C0112,2026-11-10,Eastside,Drop-in,2,N,GP / clinic
+VS00507,C0154,2026-12-10,Eastside,Clothing bank,2,N,Council
+VS00076,C0023,2026-10-01,Southgate,Advice session,3,N,School
+VS00433,C0133,2026-08-25,Eastside,Clothing bank,1,N,School
+VS00065,C0021,2026-12-19,Central,Benefits check,4,N,GP / clinic
+VS00172,C0048,2026-06-16,West End,Drop-in,4,Y,Word of mouth
+VS00772,C0247,2026-08-14,Eastside,Food parcel,6,N,Council
+VS00295,C0094,2026-06-12,North Library,Clothing bank,1,N,School
+VS00778,C0248,2026-07-18,Eastside,Advice session,5,N,GP / clinic
+VS00041,C0015,2026-06-09,West End,Drop-in,6,Y,Word of mouth
+VS00094,C0026,2026-11-17,North Library,Benefits check,5,N,Partner charity
+VS01312,C0414,2026-10-26,Central,Benefits check,1,N,Self
+VS00564,C0173,2026-11-19,Eastside,Drop-in,3,N,GP / clinic
+VS00269,C0087,2026-08-18,West End,Advice session,5,N,GP / clinic
+VS01130,C0361,2026-11-08,North Library,Drop-in,3,N,Council
+VS00552,C0170,2026-09-16,Eastside,Clothing bank,4,Y,School
+VS00098,C0029,2026-08-01,Eastside,Clothing bank,4,Y,Self
+VS00007,C0001,2026-12-08,West End,Advice session,2,N,Self
+VS01701,C0544,2026-10-30,North Library,Food parcel,2,N,Self
+VS01557,C0503,2026-02-03,Southgate,Benefits check,2,N,Council
+VS00542,C0165,2026-08-24,West End,Clothing bank,6,N,Council
+VS01587,C0513,2026-10-12,North Library,Food parcel,3,Y,School
+VS01673,C0539,2026-08-15,North Library,Benefits check,1,N,Partner charity
+VS01706,C0546,2026-08-06,West End,Drop-in,1,Y,School
+VS00142,C0040,2026-03-30,Southgate,Benefits check,5,Y,School
+VS00323,C0098,2026-05-17,Eastside,Drop-in,3,Y,School
+VS01367,C0436,2026-09-30,Southgate,Drop-in,2,N,School
+VS00900,C0280,2026-12-09,Southgate,Clothing bank,2,N,Council
+VS00589,C0183,2026-02-15,North Library,Benefits check,1,Y,Partner charity
+VS01511,C0489,2026-07-29,North Library,Food parcel,5,N,Council
+VS00096,C0027,2026-01-11,Southgate,Food parcel,1,Y,GP / clinic
+VS00100,C0029,2026-10-03,Eastside,Clothing bank,4,N,Self
+VS00633,C0194,2026-09-29,Southgate,Drop-in,2,N,Council
+VS01328,C0422,2026-06-03,Southgate,Benefits check,4,N,School
+VS01732,C0555,2026-06-22,Central,Drop-in,1,N,Partner charity
+VS00952,C0301,2026-05-06,North Library,Food parcel,2,Y,Self
+VS00553,C0170,2026-10-01,Eastside,Drop-in,4,N,School
+VS00260,C0084,2026-09-08,Eastside,Drop-in,5,N,Partner charity
+VS00551,C0169,2026-06-25,West End,Clothing bank,6,Y,Word of mouth
+VS00978,C0307,2026-06-22,West End,Clothing bank,1,Y,Self
+VS00075,C0023,2026-08-29,Southgate,Benefits check,3,N,School
+VS01344,C0426,2026-02-22,North Library,Clothing bank,1,N,School
+VS01394,C0449,2026-02-19,Eastside,Drop-in,3,N,Word of mouth
+VS00832,C0265,2026-10-15,Central,Benefits check,1,N,Council
+VS01477,C0478,2026-06-22,West End,Benefits check,2,Y,School
+VS00672,C0208,2026-01-21,Central,Food parcel,1,Y,GP / clinic
+VS01303,C0413,2026-06-02,North Library,Drop-in,4,N,Word of mouth
+VS01165,C0376,2026-09-26,Southgate,Benefits check,3,N,Self
+VS00922,C0289,2026-07-28,Central,Food parcel,5,N,Word of mouth
+VS01080,C0346,2026-09-04,Eastside,Drop-in,5,N,Word of mouth
+VS00457,C0138,2026-05-30,Central,Clothing bank,2,N,Self
+VS00313,C0095,2026-11-30,Central,Advice session,1,N,Word of mouth
+VS00578,C0180,2026-08-31,Eastside,Advice session,1,N,School
+VS00599,C0184,2026-02-20,Central,Drop-in,6,Y,GP / clinic
+VS01708,C0547,2026-11-07,North Library,Food parcel,5,N,School
+VS00472,C0141,2026-04-28,Central,Benefits check,6,N,School
+VS00956,C0304,2026-08-06,Southgate,Food parcel,6,Y,School
+VS01045,C0333,2026-05-26,Central,Advice session,2,N,Self
+VS01402,C0452,2026-07-03,North Library,Advice session,1,Y,School
+VS00024,C0006,2026-05-22,West End,Clothing bank,6,Y,Self
+VS00845,C0267,2026-03-07,Eastside,Food parcel,3,Y,Self
+VS00596,C0183,2026-08-29,North Library,Benefits check,1,N,Partner charity
+VS00829,C0265,2026-07-12,Central,Advice session,1,N,Council
+VS01569,C0506,2026-04-17,Central,Benefits check,1,Y,School
+VS00566,C0174,2026-10-05,West End,Clothing bank,4,Y,Word of mouth
+VS01139,C0367,2026-08-31,Southgate,Drop-in,4,N,School
+VS01672,C0539,2026-07-23,North Library,Drop-in,1,N,Partner charity
+VS00824,C0264,2026-06-26,Eastside,Food parcel,2,N,School
+VS00008,C0002,2026-08-23,Central,Food parcel,4,Y,School
+VS00874,C0277,2026-02-12,West End,Food parcel,2,Y,Council
+VS00820,C0263,2026-09-10,Southgate,Drop-in,2,N,GP / clinic
+VS00405,C0125,2026-07-22,North Library,Clothing bank,5,N,Word of mouth
+VS01400,C0451,2026-04-28,North Library,Clothing bank,6,Y,Word of mouth
+VS00722,C0228,2026-05-16,West End,Drop-in,5,N,Self
+VS01565,C0504,2026-04-02,Central,Clothing bank,5,Y,Word of mouth
+VS00448,C0135,2026-05-23,North Library,Food parcel,4,N,Word of mouth
+VS01444,C0465,2026-10-29,Eastside,Advice session,4,N,Council
+VS00828,C0265,2026-06-13,Central,Benefits check,1,N,Council
+VS00779,C0249,2026-07-07,Eastside,Advice session,1,Y,GP / clinic
+VS00408,C0126,2026-10-04,Central,Food parcel,2,N,Word of mouth
+VS01636,C0533,2026-04-16,North Library,Clothing bank,5,N,GP / clinic
+VS00365,C0111,2026-07-03,Eastside,Advice session,1,Y,Word of mouth
+VS00031,C0008,2026-08-23,Southgate,Clothing bank,3,N,Partner charity
+VS00761,C0243,2026-07-10,West End,Benefits check,5,Y,Partner charity
+VS00817,C0262,2026-07-01,West End,Advice session,3,N,Self
+VS00362,C0110,2026-05-29,West End,Food parcel,2,N,GP / clinic
+VS01071,C0344,2026-08-01,Eastside,Benefits check,6,N,Council
+VS00311,C0095,2026-10-17,Central,Drop-in,1,N,Word of mouth
+VS01122,C0361,2026-05-25,North Library,Advice session,3,N,Council
+VS00590,C0183,2026-03-30,North Library,Drop-in,1,N,Partner charity
+VS00385,C0117,2026-06-24,West End,Clothing bank,5,N,Council
+VS00220,C0071,2026-08-30,Eastside,Food parcel,3,N,Partner charity
+VS01643,C0535,2026-05-02,Eastside,Food parcel,3,N,Council
+VS00477,C0143,2026-08-02,West End,Clothing bank,2,N,Partner charity
+VS01542,C0499,2026-07-02,North Library,Clothing bank,2,Y,School
+VS01710,C0549,2026-10-03,Southgate,Food parcel,3,Y,Word of mouth
+VS00304,C0095,2026-06-02,Central,Clothing bank,1,N,Word of mouth
+VS01725,C0553,2026-05-05,Central,Food parcel,1,N,School
+VS00371,C0113,2026-07-13,Eastside,Clothing bank,4,N,School
+VS00567,C0175,2026-09-06,Eastside,Drop-in,3,Y,GP / clinic
+VS00183,C0054,2026-02-19,West End,Drop-in,2,N,GP / clinic
+VS00679,C0209,2026-04-27,Southgate,Clothing bank,6,N,Council
+VS01253,C0396,2026-04-30,Southgate,Clothing bank,2,N,Partner charity
+VS00675,C0209,2026-01-29,Southgate,Clothing bank,6,N,Council
+VS01686,C0542,2026-02-12,Southgate,Drop-in,2,Y,Partner charity
+VS01229,C0389,2026-09-11,North Library,Advice session,3,Y,Council
+VS01143,C0368,2026-06-04,North Library,Benefits check,3,N,GP / clinic
+VS01378,C0441,2026-05-21,Eastside,Drop-in,1,N,Word of mouth
+VS01317,C0416,2026-04-02,West End,Drop-in,4,Y,School
+VS01144,C0368,2026-06-20,North Library,Advice session,3,N,GP / clinic
+VS00810,C0260,2026-05-27,West End,Advice session,1,Y,Partner charity
+VS01531,C0493,2026-10-01,North Library,Benefits check,1,N,Word of mouth
+VS01137,C0366,2026-08-21,Central,Advice session,1,N,Council
+VS00411,C0128,2026-05-15,North Library,Food parcel,4,N,Self
+VS01503,C0488,2026-10-18,Eastside,Benefits check,3,Y,Partner charity
+VS01206,C0381,2026-04-14,Southgate,Clothing bank,2,N,GP / clinic
+VS00236,C0079,2026-09-10,Central,Benefits check,1,N,Partner charity
+VS00979,C0307,2026-07-27,West End,Drop-in,1,N,Self
+VS00016,C0003,2026-08-08,West End,Advice session,6,N,Self
+VS01258,C0397,2026-06-21,Southgate,Advice session,2,N,School
+VS01014,C0323,2026-08-13,North Library,Clothing bank,3,N,GP / clinic
+VS01685,C0541,2026-05-03,Southgate,Food parcel,4,N,Council
+VS01347,C0426,2026-04-28,North Library,Food parcel,1,N,School
+VS00834,C0265,2026-11-09,Central,Clothing bank,1,N,Council
+VS01280,C0405,2026-05-12,North Library,Clothing bank,6,Y,Partner charity
+VS00500,C0152,2026-11-05,Eastside,Drop-in,4,N,GP / clinic
+VS01136,C0366,2026-08-07,Central,Benefits check,1,Y,Council
+VS00302,C0095,2026-04-08,Central,Clothing bank,1,N,Word of mouth
+VS00420,C0129,2026-06-11,Southgate,Clothing bank,1,N,Word of mouth
+VS01222,C0386,2026-08-25,Central,Drop-in,2,Y,Self
+VS00463,C0138,2026-11-09,Central,Benefits check,2,N,Self
+VS00741,C0235,2026-01-30,Southgate,Drop-in,3,Y,Self
+VS00305,C0095,2026-06-15,Central,Clothing bank,1,N,Word of mouth
+VS01348,C0426,2026-05-10,North Library,Drop-in,1,N,School
+VS01274,C0401,2026-07-23,Southgate,Clothing bank,3,N,Word of mouth
+VS01628,C0530,2026-02-12,Southgate,Food parcel,6,N,Self
+VS00469,C0141,2026-02-05,Central,Benefits check,6,Y,School
+VS01330,C0423,2026-01-24,Central,Food parcel,1,N,Council
+VS00851,C0269,2026-11-29,West End,Food parcel,1,N,Word of mouth
+VS00082,C0024,2026-07-14,Southgate,Drop-in,2,N,Word of mouth
+VS01715,C0551,2026-07-07,North Library,Advice session,3,N,School
+VS01533,C0494,2026-09-26,Southgate,Clothing bank,3,Y,Partner charity
+VS01203,C0380,2026-11-14,West End,Drop-in,3,N,School
+VS01657,C0537,2026-08-26,West End,Benefits check,3,N,Council
+VS00514,C0157,2026-06-06,West End,Clothing bank,3,N,GP / clinic
+VS00684,C0211,2026-09-29,Southgate,Clothing bank,5,Y,Word of mouth
+VS00482,C0145,2026-09-30,Central,Drop-in,6,Y,GP / clinic
+VS00316,C0096,2026-07-13,West End,Drop-in,1,N,School
+VS00870,C0275,2026-09-24,Eastside,Drop-in,1,N,Council
+VS01300,C0412,2026-05-01,Southgate,Food parcel,3,N,Partner charity
+VS00053,C0018,2026-10-14,Southgate,Benefits check,3,N,Word of mouth
+VS01404,C0452,2026-08-08,North Library,Food parcel,1,N,School
+VS00413,C0128,2026-07-10,North Library,Clothing bank,4,N,Self
+VS01275,C0402,2026-04-16,North Library,Benefits check,2,Y,Self
+VS00226,C0073,2026-12-03,Central,Advice session,3,N,Council
+VS01133,C0363,2026-07-16,Eastside,Clothing bank,4,N,GP / clinic
+VS00134,C0036,2026-04-15,West End,Drop-in,5,Y,Partner charity
+VS00252,C0082,2026-08-10,Southgate,Drop-in,1,N,School
+VS00421,C0129,2026-07-13,Southgate,Clothing bank,1,N,Word of mouth
+VS00641,C0198,2026-06-30,Central,Advice session,2,N,Council
+VS00254,C0082,2026-11-06,Southgate,Advice session,1,N,School
+VS00471,C0141,2026-04-07,Central,Food parcel,6,N,School
+VS00123,C0034,2026-04-21,North Library,Benefits check,6,Y,Word of mouth
+VS01568,C0505,2026-06-16,Eastside,Advice session,1,N,Council
+VS01245,C0395,2026-03-31,West End,Benefits check,4,Y,Self
+VS01559,C0503,2026-03-21,Southgate,Advice session,2,N,Council
+VS00374,C0114,2026-08-11,West End,Advice session,5,N,Council
+VS01212,C0381,2026-09-02,Southgate,Advice session,2,N,GP / clinic
+VS01345,C0426,2026-03-19,North Library,Clothing bank,1,N,School
+VS00538,C0165,2026-05-19,West End,Drop-in,6,N,Council
+VS00341,C0102,2026-03-10,West End,Benefits check,1,N,GP / clinic
+VS01251,C0396,2026-03-15,Southgate,Food parcel,2,N,Partner charity
+VS00175,C0049,2026-08-25,West End,Clothing bank,6,Y,Self
+VS00394,C0119,2026-03-07,Southgate,Benefits check,2,Y,Self
+VS01003,C0319,2026-07-05,West End,Food parcel,3,N,GP / clinic
+VS01421,C0458,2026-05-08,Southgate,Advice session,6,Y,School
+VS00415,C0128,2026-08-22,North Library,Clothing bank,4,N,Self
+VS00248,C0082,2026-04-27,Southgate,Drop-in,1,Y,School
+VS00840,C0266,2026-05-14,Central,Food parcel,3,N,School
+VS01571,C0507,2026-01-20,Central,Clothing bank,5,Y,Self
+VS01149,C0371,2026-08-13,North Library,Drop-in,5,Y,Partner charity
+VS01230,C0390,2026-05-18,Central,Advice session,2,Y,Word of mouth
+VS00419,C0129,2026-05-28,Southgate,Benefits check,1,N,Word of mouth
+VS00720,C0227,2026-10-20,Central,Clothing bank,5,N,Partner charity
+VS01024,C0327,2026-03-01,Southgate,Benefits check,4,N,Self
+VS01374,C0439,2026-11-03,Central,Drop-in,1,N,GP / clinic
+VS00818,C0262,2026-07-27,West End,Benefits check,3,N,Self
+VS01670,C0539,2026-05-26,North Library,Advice session,1,N,Partner charity
+VS01159,C0375,2026-04-04,Central,Advice session,1,N,Word of mouth
+VS01550,C0501,2026-04-15,Southgate,Clothing bank,1,N,Council
+VS01321,C0419,2026-05-28,North Library,Food parcel,5,Y,Self
+VS00456,C0138,2026-04-26,Central,Benefits check,2,N,Self
+VS01606,C0523,2026-06-09,Southgate,Benefits check,1,N,Word of mouth
+VS00387,C0117,2026-08-24,West End,Advice session,5,N,Council
+VS00904,C0282,2026-06-29,North Library,Clothing bank,3,N,Council
+VS01555,C0502,2026-12-11,Southgate,Clothing bank,3,N,Word of mouth
+VS01155,C0373,2026-11-08,Eastside,Benefits check,3,N,Word of mouth
+VS00933,C0291,2026-08-09,Central,Food parcel,2,N,School
+VS01598,C0517,2026-12-28,West End,Drop-in,2,N,Word of mouth
+VS01011,C0322,2026-10-23,Central,Drop-in,3,Y,GP / clinic
+VS00417,C0129,2026-03-27,Southgate,Drop-in,1,N,Word of mouth
+VS00763,C0244,2026-04-07,North Library,Food parcel,3,Y,School
+VS00737,C0234,2026-03-14,North Library,Drop-in,4,N,Partner charity
+VS01648,C0535,2026-08-31,Eastside,Clothing bank,3,N,Council
+VS00766,C0247,2026-03-11,Eastside,Food parcel,6,Y,Council
+VS01406,C0452,2026-10-21,North Library,Advice session,1,N,School
+VS00439,C0134,2026-07-26,Central,Benefits check,2,N,GP / clinic
+VS00349,C0107,2026-07-30,West End,Food parcel,1,Y,GP / clinic
+VS01075,C0344,2026-11-10,Eastside,Drop-in,6,N,Council
+VS01194,C0380,2026-04-05,West End,Advice session,3,N,School
+VS00197,C0060,2026-07-03,North Library,Clothing bank,3,Y,Self
+VS00409,C0127,2026-03-03,West End,Clothing bank,1,Y,GP / clinic
+VS01459,C0469,2026-06-04,Southgate,Drop-in,6,Y,Partner charity
+VS01118,C0360,2026-10-14,Southgate,Clothing bank,2,N,Council
+VS00546,C0166,2026-11-17,North Library,Advice session,4,N,GP / clinic
+VS00288,C0094,2026-01-02,North Library,Food parcel,1,Y,School
+VS01447,C0466,2026-03-20,North Library,Clothing bank,1,N,GP / clinic
+VS00927,C0291,2026-04-27,Central,Clothing bank,2,N,School
+VS00088,C0024,2026-12-19,Southgate,Drop-in,2,N,Word of mouth
+VS00740,C0234,2026-05-05,North Library,Benefits check,4,N,Partner charity
+VS00985,C0311,2026-06-02,West End,Clothing bank,6,N,Self
+VS00139,C0039,2026-05-03,Southgate,Clothing bank,1,N,Word of mouth
+VS01453,C0466,2026-08-14,North Library,Clothing bank,1,N,GP / clinic
+VS01398,C0450,2026-09-05,Eastside,Food parcel,5,Y,Word of mouth
+VS01070,C0344,2026-07-06,Eastside,Clothing bank,6,Y,Council
+VS01499,C0486,2026-03-15,Central,Advice session,1,Y,Partner charity
+VS01231,C0390,2026-07-02,Central,Advice session,2,N,Word of mouth
+VS01684,C0541,2026-04-18,Southgate,Advice session,4,N,Council
+VS00121,C0033,2026-10-08,West End,Drop-in,6,N,School
+VS00256,C0083,2026-05-27,West End,Benefits check,1,Y,Self
+VS01688,C0542,2026-04-11,Southgate,Drop-in,2,N,Partner charity
+VS00309,C0095,2026-09-13,Central,Clothing bank,1,N,Word of mouth
+VS00470,C0141,2026-03-13,Central,Food parcel,6,N,School
+VS01515,C0490,2026-06-12,West End,Clothing bank,1,N,Self
+VS01127,C0361,2026-08-23,North Library,Advice session,3,N,Council
+VS00182,C0054,2026-01-24,West End,Benefits check,2,Y,GP / clinic
+VS01234,C0390,2026-09-20,Central,Clothing bank,2,N,Word of mouth
+VS01316,C0415,2026-05-13,West End,Drop-in,1,N,Self
+VS00516,C0157,2026-08-08,West End,Clothing bank,3,N,GP / clinic
+VS01362,C0435,2026-05-16,Central,Food parcel,1,Y,Self
+VS00857,C0273,2026-02-19,North Library,Advice session,1,N,Word of mouth
+VS01660,C0537,2026-11-06,West End,Benefits check,3,N,Council
+VS00678,C0209,2026-03-15,Southgate,Advice session,6,N,Council
+VS01454,C0466,2026-09-08,North Library,Food parcel,1,N,GP / clinic
+VS00604,C0186,2026-10-14,West End,Benefits check,2,N,Word of mouth
+VS00354,C0108,2026-04-09,Eastside,Food parcel,3,N,Word of mouth
+VS00425,C0131,2026-02-23,West End,Drop-in,3,Y,School
+VS00338,C0101,2026-07-23,West End,Drop-in,6,N,School
+VS01105,C0354,2026-09-14,Central,Benefits check,3,N,Partner charity
+VS00085,C0024,2026-10-01,Southgate,Drop-in,2,N,Word of mouth
+VS01468,C0472,2026-02-18,Central,Benefits check,2,Y,Self
+VS01163,C0376,2026-08-02,Southgate,Drop-in,3,N,Self
+VS01592,C0514,2026-02-23,Southgate,Drop-in,2,N,GP / clinic
+VS00630,C0194,2026-06-30,Southgate,Benefits check,2,Y,Council
+VS00936,C0291,2026-10-18,Central,Benefits check,2,N,School
+VS01474,C0476,2026-07-24,Southgate,Drop-in,6,N,Council
+VS01482,C0479,2026-02-22,West End,Food parcel,2,N,School
+VS01442,C0465,2026-09-07,Eastside,Advice session,4,Y,Council
+VS00617,C0189,2026-12-10,Central,Advice session,1,N,School
+VS01391,C0447,2026-04-05,Central,Benefits check,3,N,GP / clinic
+VS01718,C0551,2026-09-11,North Library,Benefits check,3,N,School
+VS00284,C0092,2026-12-19,Southgate,Food parcel,5,N,School
+VS00346,C0105,2026-03-02,North Library,Food parcel,3,Y,Self
+VS01171,C0377,2026-09-07,Southgate,Advice session,3,N,School
+VS01363,C0435,2026-06-18,Central,Advice session,1,N,Self
+VS01637,C0533,2026-05-17,North Library,Advice session,5,N,GP / clinic
+VS01336,C0424,2026-09-12,Eastside,Clothing bank,2,N,School
+VS00012,C0003,2026-05-18,West End,Food parcel,6,N,Self
+VS01603,C0522,2026-04-05,West End,Clothing bank,2,Y,Council
+VS00133,C0035,2026-09-14,Eastside,Advice session,5,N,GP / clinic
+VS00113,C0033,2026-03-18,West End,Benefits check,6,N,School
+VS00319,C0096,2026-09-25,West End,Food parcel,1,N,School
+VS01735,C0555,2026-08-29,Central,Drop-in,1,N,Partner charity
+VS00184,C0054,2026-03-23,West End,Drop-in,2,N,GP / clinic
+VS00783,C0250,2026-07-31,North Library,Food parcel,3,N,GP / clinic
+VS01580,C0509,2026-09-01,West End,Clothing bank,1,N,Self
+VS01054,C0339,2026-02-01,Central,Advice session,3,N,Partner charity
+VS01674,C0539,2026-09-21,North Library,Food parcel,1,N,Partner charity
+VS01528,C0492,2026-07-19,North Library,Food parcel,1,N,Word of mouth
+VS00826,C0265,2026-04-04,Central,Benefits check,1,N,Council
+VS00073,C0023,2026-06-19,Southgate,Advice session,3,N,School
+VS00941,C0294,2026-07-22,Central,Food parcel,3,N,School
+VS01341,C0425,2026-10-22,Central,Food parcel,3,Y,Self
+VS01728,C0554,2026-02-18,Central,Benefits check,2,N,Council
+VS01446,C0466,2026-02-23,North Library,Food parcel,1,Y,GP / clinic
+VS00001,C0001,2026-06-22,West End,Clothing bank,2,Y,Self
+VS01396,C0449,2026-04-29,Eastside,Advice session,3,N,Word of mouth
+VS00907,C0285,2026-10-04,Central,Advice session,1,Y,GP / clinic
+VS00173,C0048,2026-07-14,West End,Benefits check,4,N,Word of mouth
+VS01268,C0400,2026-08-30,Eastside,Drop-in,3,N,GP / clinic
+VS01298,C0411,2026-08-17,Southgate,Food parcel,2,Y,Self
+VS00299,C0094,2026-09-30,North Library,Benefits check,1,N,School
+VS01006,C0320,2026-08-31,Eastside,Drop-in,1,N,Self
+VS00332,C0099,2026-06-03,West End,Clothing bank,5,Y,Council
+VS00461,C0138,2026-09-09,Central,Drop-in,2,N,Self
+VS01496,C0484,2026-06-01,North Library,Drop-in,1,Y,Council
+VS01074,C0344,2026-10-12,Eastside,Clothing bank,6,N,Council
+VS01180,C0378,2026-05-30,Central,Clothing bank,5,N,GP / clinic
+VS00867,C0275,2026-07-22,Eastside,Drop-in,1,N,Council
+VS01645,C0535,2026-06-26,Eastside,Drop-in,3,N,Council
+VS01441,C0464,2026-07-08,West End,Clothing bank,6,Y,School
+VS01371,C0437,2026-02-04,Central,Drop-in,3,N,Self
+VS01681,C0541,2026-02-19,Southgate,Benefits check,4,Y,Council
+VS00902,C0281,2026-05-14,Eastside,Drop-in,4,N,Partner charity
+VS00526,C0161,2026-10-01,North Library,Advice session,2,Y,Council
+VS01436,C0461,2026-11-18,Southgate,Clothing bank,5,N,School
+VS00239,C0080,2026-07-17,Central,Clothing bank,1,N,Word of mouth
+VS00217,C0071,2026-06-30,Eastside,Advice session,3,Y,Partner charity
+VS00839,C0266,2026-04-25,Central,Advice session,3,N,School
+VS00541,C0165,2026-07-29,West End,Clothing bank,6,N,Council
+VS01438,C0462,2026-05-11,Southgate,Drop-in,4,N,Council
+VS00030,C0008,2026-08-07,Southgate,Clothing bank,3,Y,Partner charity
+VS00174,C0048,2026-07-22,West End,Clothing bank,4,N,Word of mouth
+VS00207,C0065,2026-07-06,Eastside,Drop-in,4,Y,Council
+VS00191,C0058,2026-08-05,North Library,Clothing bank,2,Y,Council
+VS01630,C0531,2026-07-27,West End,Benefits check,5,Y,Partner charity
+VS00732,C0232,2026-12-14,North Library,Benefits check,2,N,Partner charity
+VS01572,C0507,2026-02-28,Central,Food parcel,5,N,Self
+VS00610,C0189,2026-06-25,Central,Food parcel,1,N,School
+VS00574,C0178,2026-09-13,Central,Food parcel,2,N,Partner charity
+VS00796,C0253,2026-07-25,Central,Clothing bank,2,N,School
+VS00185,C0054,2026-04-17,West End,Drop-in,2,N,GP / clinic
+VS01690,C0542,2026-06-17,Southgate,Food parcel,2,N,Partner charity
+VS00277,C0090,2026-05-31,North Library,Food parcel,2,N,Partner charity
+VS00050,C0018,2026-06-18,Southgate,Clothing bank,3,N,Word of mouth
+VS01158,C0375,2026-02-27,Central,Advice session,1,N,Word of mouth
+VS00635,C0195,2026-05-29,Eastside,Clothing bank,2,N,Council
+VS00286,C0093,2026-02-01,Central,Clothing bank,6,N,GP / clinic
+VS01193,C0380,2026-03-22,West End,Clothing bank,3,Y,School
+VS00691,C0213,2026-02-26,Eastside,Drop-in,4,Y,Self
+VS01470,C0474,2026-02-27,Eastside,Advice session,2,Y,Partner charity
+VS01501,C0486,2026-05-09,Central,Benefits check,1,N,Partner charity
+VS00247,C0081,2026-02-16,Central,Clothing bank,3,N,School
+VS00682,C0210,2026-04-22,Southgate,Benefits check,1,N,Partner charity
+VS01089,C0351,2026-10-02,Eastside,Advice session,2,Y,Word of mouth
+VS00554,C0170,2026-10-21,Eastside,Benefits check,4,N,School
+VS00602,C0185,2026-09-16,Southgate,Clothing bank,4,N,Partner charity
+VS01124,C0361,2026-07-08,North Library,Clothing bank,3,N,Council
+VS00193,C0058,2026-10-10,North Library,Drop-in,2,N,Council
+VS01106,C0354,2026-09-24,Central,Benefits check,3,N,Partner charity
+VS00989,C0313,2026-04-14,Eastside,Benefits check,2,N,School
+VS00325,C0098,2026-07-23,Eastside,Food parcel,3,N,School
+VS01233,C0390,2026-08-25,Central,Advice session,2,N,Word of mouth
+VS00036,C0012,2026-10-13,Eastside,Food parcel,2,Y,Word of mouth
+VS01058,C0339,2026-05-28,Central,Drop-in,3,N,Partner charity
+VS00233,C0078,2026-09-01,West End,Food parcel,6,N,Word of mouth
+VS00990,C0313,2026-04-23,Eastside,Clothing bank,2,N,School
+VS00901,C0281,2026-04-20,Eastside,Advice session,4,Y,Partner charity
+VS00392,C0118,2026-10-28,Southgate,Benefits check,2,Y,School
+VS01494,C0482,2026-11-16,Central,Food parcel,6,N,Word of mouth
+VS01393,C0449,2026-01-12,Eastside,Benefits check,3,Y,Word of mouth
+VS01287,C0408,2026-03-27,Central,Benefits check,3,N,Partner charity
+VS01692,C0542,2026-08-11,Southgate,Food parcel,2,N,Partner charity
+VS00124,C0034,2026-05-07,North Library,Drop-in,6,N,Word of mouth
+VS00099,C0029,2026-09-12,Eastside,Food parcel,4,N,Self
+VS00780,C0250,2026-04-30,North Library,Food parcel,3,Y,GP / clinic
+VS00702,C0217,2026-08-26,Eastside,Food parcel,3,Y,Word of mouth
+VS00799,C0254,2026-07-06,Central,Clothing bank,1,N,Word of mouth
+VS01350,C0428,2026-07-09,Eastside,Drop-in,6,Y,GP / clinic
+VS01293,C0409,2026-09-27,West End,Benefits check,4,N,Partner charity
+VS00987,C0312,2026-09-30,North Library,Benefits check,2,Y,Partner charity
+VS01689,C0542,2026-05-18,Southgate,Food parcel,2,N,Partner charity
+VS00347,C0106,2026-09-01,West End,Drop-in,3,Y,GP / clinic
+VS01044,C0333,2026-05-09,Central,Benefits check,2,N,Self
+VS00104,C0030,2026-01-23,North Library,Benefits check,6,Y,Word of mouth
+VS01661,C0537,2026-11-20,West End,Food parcel,3,N,Council
+VS01488,C0480,2026-10-27,Eastside,Benefits check,3,Y,Word of mouth
+VS00651,C0200,2026-10-22,Central,Benefits check,1,Y,School
+VS00033,C0009,2026-07-19,Eastside,Drop-in,3,Y,School
+VS00318,C0096,2026-09-16,West End,Advice session,1,N,School
+VS01377,C0441,2026-05-05,Eastside,Drop-in,1,Y,Word of mouth
+VS01578,C0508,2026-02-09,Central,Food parcel,2,N,School
+VS00334,C0100,2026-04-14,Eastside,Clothing bank,6,N,Council
+VS00038,C0012,2026-12-30,Eastside,Advice session,2,N,Word of mouth
+VS01524,C0490,2026-12-28,West End,Clothing bank,1,N,Self
+VS00509,C0155,2026-08-02,Southgate,Food parcel,4,Y,Council
+VS01265,C0399,2026-11-12,Southgate,Advice session,2,N,Council
+VS00570,C0177,2026-01-13,Southgate,Drop-in,1,Y,Self
+VS01677,C0540,2026-09-16,Central,Food parcel,3,N,Self
+VS01694,C0543,2026-08-31,Eastside,Clothing bank,2,Y,GP / clinic
+VS01711,C0549,2026-10-28,Southgate,Drop-in,3,N,Word of mouth
+VS00280,C0091,2026-03-09,Southgate,Benefits check,3,N,Word of mouth
+VS01026,C0327,2026-05-09,Southgate,Benefits check,4,N,Self
+VS01117,C0360,2026-09-04,Southgate,Advice session,2,N,Council
+VS01161,C0376,2026-06-14,Southgate,Benefits check,3,Y,Self
+VS00403,C0124,2026-07-20,Central,Clothing bank,6,Y,Partner charity
+VS01267,C0400,2026-07-28,Eastside,Clothing bank,3,N,GP / clinic
+VS00754,C0239,2026-11-07,Central,Drop-in,1,N,GP / clinic
+VS00079,C0023,2026-11-28,Southgate,Advice session,3,N,School
+VS01294,C0409,2026-10-13,West End,Advice session,4,N,Partner charity
+VS01534,C0494,2026-10-14,Southgate,Drop-in,3,N,Partner charity
+VS00892,C0279,2026-10-24,Eastside,Advice session,5,N,Self
+VS01255,C0396,2026-07-06,Southgate,Clothing bank,2,N,Partner charity
+VS00791,C0251,2026-12-02,Southgate,Advice session,1,N,Word of mouth
+VS00228,C0075,2026-06-30,Southgate,Benefits check,5,Y,School
+VS01186,C0378,2026-10-19,Central,Clothing bank,5,N,GP / clinic
+VS01505,C0488,2026-12-20,Eastside,Advice session,3,N,Partner charity
+VS00476,C0143,2026-07-05,West End,Benefits check,2,Y,Partner charity
+VS00458,C0138,2026-06-09,Central,Advice session,2,N,Self
+VS00976,C0306,2026-11-24,Southgate,Drop-in,1,N,GP / clinic
+VS00146,C0040,2026-07-22,Southgate,Clothing bank,5,N,School
+VS01376,C0440,2026-07-10,Southgate,Benefits check,1,Y,GP / clinic
+VS00534,C0163,2026-12-22,Southgate,Food parcel,2,N,School
+VS00165,C0045,2026-06-19,Southgate,Advice session,5,Y,Word of mouth
+VS00443,C0134,2026-10-17,Central,Food parcel,2,N,GP / clinic
+VS01420,C0457,2026-11-30,West End,Benefits check,3,N,Partner charity
+VS00158,C0043,2026-10-06,Central,Food parcel,2,N,GP / clinic
+VS01666,C0538,2026-12-14,Central,Food parcel,4,N,Partner charity
+VS00437,C0134,2026-06-04,Central,Drop-in,2,N,GP / clinic
+VS01277,C0403,2026-07-15,Central,Food parcel,3,Y,School
+VS00301,C0095,2026-03-30,Central,Benefits check,1,N,Word of mouth
+VS01346,C0426,2026-04-20,North Library,Drop-in,1,N,School
+VS00619,C0190,2026-06-30,West End,Advice session,4,N,Partner charity
+VS00481,C0144,2026-03-28,Eastside,Drop-in,2,Y,Council
+VS00601,C0185,2026-08-11,Southgate,Food parcel,4,N,Partner charity
+VS01121,C0361,2026-05-12,North Library,Clothing bank,3,Y,Council
+VS01113,C0357,2026-10-12,West End,Clothing bank,1,N,Word of mouth
+VS00759,C0241,2026-03-03,Eastside,Advice session,2,Y,Word of mouth
+VS00643,C0198,2026-08-26,Central,Drop-in,2,N,Council
+VS00453,C0138,2026-01-22,Central,Clothing bank,2,Y,Self
+VS00192,C0058,2026-09-03,North Library,Benefits check,2,N,Council
+VS00045,C0016,2026-12-11,Southgate,Drop-in,1,N,Council
+VS01709,C0548,2026-07-11,Southgate,Advice session,3,Y,GP / clinic
+VS01647,C0535,2026-07-30,Eastside,Food parcel,3,N,Council
+VS00067,C0022,2026-09-07,Eastside,Benefits check,1,N,Word of mouth
+VS00222,C0071,2026-10-24,Eastside,Clothing bank,3,N,Partner charity
+VS00848,C0269,2026-10-09,West End,Benefits check,1,N,Word of mouth
+VS00694,C0215,2026-09-17,Central,Drop-in,1,Y,Partner charity
+VS01596,C0517,2026-10-22,West End,Clothing bank,2,N,Word of mouth
+VS00513,C0157,2026-05-21,West End,Drop-in,3,Y,GP / clinic
+VS00587,C0182,2026-04-12,Eastside,Food parcel,2,N,GP / clinic
+VS01522,C0490,2026-11-12,West End,Clothing bank,1,N,Self
+VS00264,C0086,2026-09-25,West End,Drop-in,1,N,Partner charity
+VS01466,C0471,2026-09-22,Southgate,Drop-in,2,N,Council
+VS00312,C0095,2026-11-08,Central,Benefits check,1,N,Word of mouth
+VS01190,C0379,2026-08-31,Southgate,Food parcel,3,Y,Word of mouth
+VS00932,C0291,2026-07-19,Central,Drop-in,2,N,School
+VS00523,C0159,2026-11-01,Southgate,Drop-in,2,N,Partner charity
+VS00946,C0298,2026-10-25,West End,Advice session,5,Y,Word of mouth
+VS01492,C0482,2026-10-13,Central,Drop-in,6,Y,Word of mouth
+VS00021,C0005,2026-05-23,Central,Benefits check,1,Y,Self
+VS00896,C0280,2026-08-21,Southgate,Advice session,2,N,Council
+VS00285,C0093,2026-01-20,Central,Food parcel,6,Y,GP / clinic
+VS00916,C0288,2026-06-12,Southgate,Food parcel,2,Y,Word of mouth
+VS00072,C0023,2026-06-02,Southgate,Advice session,3,N,School
+VS00273,C0089,2026-06-11,Southgate,Benefits check,1,N,GP / clinic
+VS00069,C0022,2026-11-25,Eastside,Benefits check,1,N,Word of mouth
+VS01687,C0542,2026-02-28,Southgate,Food parcel,2,N,Partner charity
+VS01174,C0377,2026-11-22,Southgate,Advice session,3,N,School
+VS01610,C0524,2026-11-04,Eastside,Food parcel,2,N,Word of mouth
+VS01189,C0378,2026-12-13,Central,Food parcel,5,N,GP / clinic
+VS00894,C0279,2026-12-15,Eastside,Benefits check,5,N,Self
+VS00187,C0055,2026-04-30,West End,Advice session,3,Y,Word of mouth
+VS01671,C0539,2026-07-02,North Library,Clothing bank,1,N,Partner charity
+VS00039,C0013,2026-10-09,Eastside,Benefits check,2,Y,GP / clinic
+VS00447,C0135,2026-04-19,North Library,Food parcel,4,N,Word of mouth
+VS00161,C0044,2026-08-22,North Library,Food parcel,2,N,Council
+VS00444,C0134,2026-11-12,Central,Drop-in,2,N,GP / clinic
+VS01205,C0381,2026-03-26,Southgate,Drop-in,2,Y,GP / clinic
+VS00883,C0277,2026-09-02,West End,Clothing bank,2,N,Council
+VS00697,C0215,2026-12-04,Central,Drop-in,1,N,Partner charity
+VS01156,C0374,2026-05-15,North Library,Benefits check,1,Y,Council
+VS00863,C0275,2026-04-01,Eastside,Benefits check,1,Y,Council
+VS01443,C0465,2026-10-09,Eastside,Food parcel,4,N,Council
+VS01232,C0390,2026-08-03,Central,Clothing bank,2,N,Word of mouth
+VS00557,C0172,2026-11-02,Central,Advice session,4,N,Council
+VS01629,C0530,2026-02-19,Southgate,Advice session,6,N,Self
+VS00563,C0173,2026-11-11,Eastside,Benefits check,3,N,GP / clinic
+VS00282,C0092,2026-11-19,Southgate,Clothing bank,5,N,School
+VS00070,C0023,2026-04-13,Southgate,Drop-in,3,Y,School
+VS01370,C0437,2026-01-07,Central,Advice session,3,Y,Self
+VS00357,C0108,2026-05-18,Eastside,Food parcel,3,N,Word of mouth
+VS00646,C0199,2026-02-23,Southgate,Advice session,1,N,Partner charity
+VS00837,C0266,2026-03-01,Central,Drop-in,3,N,School
+VS00721,C0228,2026-04-10,West End,Benefits check,5,Y,Self
+VS01090,C0351,2026-11-15,Eastside,Clothing bank,2,N,Word of mouth
+VS01164,C0376,2026-08-17,Southgate,Drop-in,3,N,Self
+VS01518,C0490,2026-09-08,West End,Clothing bank,1,N,Self
+VS00451,C0136,2026-07-06,Central,Clothing bank,3,N,Self
+VS01576,C0508,2026-01-01,Central,Clothing bank,2,Y,School
+VS01659,C0537,2026-10-04,West End,Food parcel,3,N,Council
+VS01202,C0380,2026-10-18,West End,Clothing bank,3,N,School
+VS00110,C0032,2026-12-30,Eastside,Advice session,1,N,Word of mouth
+VS00665,C0204,2026-12-08,Southgate,Food parcel,2,N,Council
+VS00973,C0306,2026-09-12,Southgate,Clothing bank,1,N,GP / clinic
+VS00594,C0183,2026-06-28,North Library,Benefits check,1,N,Partner charity
+VS01654,C0537,2026-05-28,West End,Food parcel,3,Y,Council
+VS00705,C0218,2026-07-15,West End,Drop-in,1,N,Self
+VS00452,C0137,2026-08-27,Southgate,Food parcel,3,Y,Self
+VS01342,C0425,2026-12-05,Central,Food parcel,3,N,Self
+VS00707,C0219,2026-07-03,Eastside,Clothing bank,6,Y,GP / clinic
+VS01680,C0540,2026-12-24,Central,Food parcel,3,N,Self
+VS00923,C0290,2026-10-10,West End,Clothing bank,5,Y,GP / clinic
+VS00152,C0043,2026-06-12,Central,Drop-in,2,N,GP / clinic
+VS01256,C0397,2026-04-11,Southgate,Drop-in,2,Y,School
+VS00785,C0251,2026-06-25,Southgate,Drop-in,1,N,Word of mouth
+VS00795,C0253,2026-07-06,Central,Food parcel,2,Y,School
+VS01484,C0479,2026-03-20,West End,Advice session,2,N,School
+VS00002,C0001,2026-07-24,West End,Clothing bank,2,N,Self
+VS01707,C0547,2026-10-23,North Library,Food parcel,5,Y,School
+VS00745,C0235,2026-04-28,Southgate,Benefits check,3,N,Self
+VS01246,C0395,2026-04-18,West End,Drop-in,4,N,Self
+VS01207,C0381,2026-05-02,Southgate,Benefits check,2,N,GP / clinic
+VS00843,C0266,2026-07-10,Central,Benefits check,3,N,School
+VS01723,C0553,2026-03-04,Central,Advice session,1,Y,School
+VS00106,C0031,2026-05-06,Southgate,Clothing bank,3,N,GP / clinic
+VS01395,C0449,2026-03-29,Eastside,Advice session,3,N,Word of mouth
+VS00809,C0259,2026-01-30,Southgate,Food parcel,6,Y,Self
+VS00710,C0221,2026-01-19,Southgate,Benefits check,2,N,GP / clinic
+VS00118,C0033,2026-07-07,West End,Benefits check,6,N,School
+VS00014,C0003,2026-07-03,West End,Drop-in,6,N,Self
+VS00505,C0154,2026-10-19,Eastside,Advice session,2,N,Council
+VS01601,C0520,2026-08-14,Central,Clothing bank,2,Y,GP / clinic
+VS01428,C0458,2026-11-17,Southgate,Drop-in,6,N,School
+VS00307,C0095,2026-07-31,Central,Advice session,1,N,Word of mouth
+VS00568,C0176,2026-05-13,West End,Clothing bank,2,Y,GP / clinic
+VS01401,C0451,2026-06-11,North Library,Advice session,6,N,Word of mouth
+VS00937,C0292,2026-04-24,Southgate,Clothing bank,5,Y,Council
+VS00149,C0042,2026-03-03,Eastside,Clothing bank,3,Y,School
+VS00162,C0044,2026-09-27,North Library,Drop-in,2,N,Council
+VS00600,C0185,2026-07-27,Southgate,Clothing bank,4,Y,Partner charity
+VS01392,C0448,2026-07-21,Eastside,Food parcel,4,Y,Council
+VS00790,C0251,2026-10-25,Southgate,Food parcel,1,N,Word of mouth
+VS00735,C0233,2026-06-17,North Library,Drop-in,2,N,School
+VS00037,C0012,2026-11-17,Eastside,Drop-in,2,N,Word of mouth
+VS01365,C0435,2026-08-09,Central,Advice session,1,N,Self
+VS01521,C0490,2026-10-25,West End,Clothing bank,1,N,Self
+VS00912,C0286,2026-10-02,North Library,Benefits check,3,N,GP / clinic
+VS00680,C0209,2026-05-24,Southgate,Drop-in,6,N,Council
+VS01734,C0555,2026-08-17,Central,Drop-in,1,N,Partner charity
+VS00645,C0199,2026-01-19,Southgate,Benefits check,1,Y,Partner charity
+VS00849,C0269,2026-10-29,West End,Drop-in,1,N,Word of mouth
+VS01050,C0337,2026-05-03,Eastside,Drop-in,5,Y,Self
+VS01485,C0479,2026-05-02,West End,Advice session,2,N,School
+VS00908,C0286,2026-06-04,North Library,Clothing bank,3,Y,GP / clinic
+VS01301,C0413,2026-05-02,North Library,Clothing bank,4,Y,Word of mouth
+VS00875,C0277,2026-02-19,West End,Advice session,2,N,Council
+VS00888,C0279,2026-07-15,Eastside,Advice session,5,Y,Self
+VS00114,C0033,2026-04-02,West End,Drop-in,6,N,School
+VS01483,C0479,2026-03-07,West End,Benefits check,2,N,School
+VS01612,C0525,2026-10-07,North Library,Advice session,6,Y,Word of mouth
+VS00767,C0247,2026-03-25,Eastside,Drop-in,6,N,Council
+VS01238,C0392,2026-02-15,Central,Food parcel,3,Y,School
+VS01226,C0387,2026-07-06,Eastside,Drop-in,2,N,Self
+VS00690,C0212,2026-05-24,Southgate,Drop-in,5,N,Word of mouth
+VS00625,C0191,2026-02-15,Central,Drop-in,4,N,GP / clinic
+VS01704,C0544,2026-12-08,North Library,Clothing bank,2,N,Self
+VS00087,C0024,2026-12-02,Southgate,Clothing bank,2,N,Word of mouth
+VS01264,C0399,2026-10-02,Southgate,Benefits check,2,Y,Council
+VS01236,C0390,2026-11-30,Central,Advice session,2,N,Word of mouth
+VS01536,C0496,2026-04-02,West End,Drop-in,2,Y,Self
+VS00240,C0080,2026-07-27,Central,Food parcel,1,N,Word of mouth
+VS00107,C0032,2026-10-05,Eastside,Benefits check,1,Y,Word of mouth
+VS00948,C0299,2026-09-17,Southgate,Drop-in,3,Y,Council
+VS00231,C0077,2026-09-14,Central,Clothing bank,1,Y,Partner charity
+VS00330,C0098,2026-12-05,Eastside,Benefits check,3,N,School
+VS01532,C0493,2026-10-10,North Library,Clothing bank,1,N,Word of mouth
+VS01508,C0489,2026-04-20,North Library,Benefits check,5,N,Council
+VS01099,C0353,2026-08-14,Central,Advice session,1,N,GP / clinic
+VS01076,C0344,2026-12-18,Eastside,Benefits check,6,N,Council
+VS00593,C0183,2026-06-13,North Library,Clothing bank,1,N,Partner charity
+VS00647,C0199,2026-03-31,Southgate,Food parcel,1,N,Partner charity
+VS01182,C0378,2026-07-30,Central,Drop-in,5,N,GP / clinic
+VS01034,C0329,2026-03-16,Eastside,Advice session,1,Y,Council
+VS00145,C0040,2026-06-28,Southgate,Benefits check,5,N,School
+VS00195,C0059,2026-03-27,Eastside,Clothing bank,6,Y,GP / clinic
+VS00884,C0277,2026-10-02,West End,Clothing bank,2,N,Council
+VS00296,C0094,2026-07-20,North Library,Advice session,1,N,School
+VS00879,C0277,2026-07-07,West End,Drop-in,2,N,Council
+VS00320,C0096,2026-10-20,West End,Clothing bank,1,N,School
+VS00789,C0251,2026-09-23,Southgate,Drop-in,1,N,Word of mouth
+VS00359,C0109,2026-01-01,Central,Advice session,4,Y,GP / clinic
+VS01093,C0353,2026-04-16,Central,Food parcel,1,N,GP / clinic
+VS00544,C0166,2026-09-24,North Library,Benefits check,4,Y,GP / clinic
+VS00582,C0180,2026-12-23,Eastside,Advice session,1,N,School
+VS01554,C0502,2026-11-23,Southgate,Food parcel,3,N,Word of mouth
+VS01472,C0475,2026-07-15,West End,Advice session,1,N,School
+VS01658,C0537,2026-09-05,West End,Food parcel,3,N,Council
+VS00363,C0110,2026-07-09,West End,Food parcel,2,N,GP / clinic
+VS01289,C0409,2026-06-04,West End,Benefits check,4,N,Partner charity
+VS01181,C0378,2026-07-08,Central,Food parcel,5,N,GP / clinic
+VS00103,C0029,2026-12-03,Eastside,Drop-in,4,N,Self
+VS00519,C0157,2026-10-17,West End,Advice session,3,N,GP / clinic
+VS00006,C0001,2026-11-30,West End,Drop-in,2,N,Self
+VS01405,C0452,2026-09-16,North Library,Advice session,1,N,School
+VS01489,C0481,2026-07-17,Central,Advice session,4,Y,School
+VS01249,C0396,2026-02-05,Southgate,Drop-in,2,N,Partner charity
+VS00153,C0043,2026-07-12,Central,Clothing bank,2,N,GP / clinic
+VS00364,C0110,2026-07-20,West End,Clothing bank,2,N,GP / clinic
+VS00968,C0305,2026-10-28,Central,Clothing bank,2,N,Word of mouth
+VS00406,C0126,2026-08-31,Central,Benefits check,2,Y,Word of mouth
+VS00086,C0024,2026-10-29,Southgate,Clothing bank,2,N,Word of mouth
+VS00939,C0294,2026-04-28,Central,Clothing bank,3,Y,School
+VS00510,C0155,2026-09-05,Southgate,Food parcel,4,N,Council
+VS01746,C0558,2026-06-07,Central,Advice session,2,Y,Partner charity
+VS01380,C0441,2026-07-17,Eastside,Food parcel,1,N,Word of mouth
+VS00537,C0165,2026-04-07,West End,Food parcel,6,Y,Council
+VS01237,C0391,2026-01-13,North Library,Clothing bank,6,Y,Self
+VS00724,C0228,2026-07-16,West End,Drop-in,5,N,Self
+VS00972,C0306,2026-08-28,Southgate,Food parcel,1,N,GP / clinic
+VS01292,C0409,2026-09-14,West End,Drop-in,4,N,Partner charity
+VS00382,C0117,2026-04-26,West End,Advice session,5,Y,Council
+VS00462,C0138,2026-09-27,Central,Benefits check,2,N,Self
+VS01036,C0329,2026-05-14,Eastside,Advice session,1,N,Council
+VS00488,C0148,2026-11-16,West End,Clothing bank,3,N,Self
+VS00501,C0152,2026-12-07,Eastside,Drop-in,4,N,GP / clinic
+VS01138,C0367,2026-08-08,Southgate,Drop-in,4,Y,School
+VS00170,C0047,2026-10-21,Central,Food parcel,4,Y,Council
+VS00265,C0086,2026-10-06,West End,Drop-in,1,N,Partner charity
+VS00223,C0072,2026-10-26,Southgate,Benefits check,1,Y,Council
+VS00314,C0096,2026-05-28,West End,Clothing bank,1,Y,School
+VS00642,C0198,2026-07-30,Central,Food parcel,2,N,Council
+VS00438,C0134,2026-06-22,Central,Clothing bank,2,N,GP / clinic
+VS01552,C0502,2026-09-26,Southgate,Benefits check,3,N,Word of mouth
+VS01546,C0500,2026-12-11,Eastside,Drop-in,2,N,Council
+VS00981,C0308,2026-09-29,West End,Clothing bank,4,N,Council
+VS01021,C0325,2026-12-12,West End,Drop-in,6,N,Council
+VS01540,C0497,2026-06-29,Central,Benefits check,2,N,Council
+VS00959,C0305,2026-02-03,Central,Food parcel,2,Y,Word of mouth
+VS01223,C0386,2026-09-05,Central,Advice session,2,N,Self
+VS01107,C0354,2026-10-06,Central,Advice session,3,N,Partner charity
+VS00940,C0294,2026-06-07,Central,Food parcel,3,N,School
+VS01357,C0432,2026-03-01,Central,Clothing bank,1,Y,GP / clinic
+VS01439,C0463,2026-01-31,Central,Food parcel,3,Y,Partner charity
+VS00882,C0277,2026-08-17,West End,Advice session,2,N,Council
+VS01625,C0528,2026-02-27,Southgate,Benefits check,6,N,School
+VS00497,C0152,2026-08-08,Eastside,Advice session,4,N,GP / clinic
+VS00339,C0101,2026-08-24,West End,Advice session,6,N,School
+VS00404,C0125,2026-06-14,North Library,Advice session,5,Y,Word of mouth
+VS01039,C0332,2026-07-24,West End,Food parcel,4,Y,Self
+VS00055,C0018,2026-12-11,Southgate,Benefits check,3,N,Word of mouth
+VS00929,C0291,2026-06-21,Central,Food parcel,2,N,School
+VS00270,C0088,2026-09-22,West End,Clothing bank,2,Y,Self
+VS01523,C0490,2026-11-26,West End,Benefits check,1,N,Self
+VS00271,C0089,2026-05-01,Southgate,Clothing bank,1,Y,GP / clinic
+VS01717,C0551,2026-09-02,North Library,Food parcel,3,N,School
+VS00464,C0138,2026-11-28,Central,Drop-in,2,N,Self
+VS01712,C0550,2026-04-01,Central,Benefits check,5,Y,Partner charity
+VS01052,C0338,2026-05-30,West End,Advice session,5,Y,Council
+VS00355,C0108,2026-04-21,Eastside,Drop-in,3,N,Word of mouth
+VS00558,C0173,2026-06-16,Eastside,Food parcel,3,Y,GP / clinic
+VS01437,C0462,2026-04-03,Southgate,Clothing bank,4,Y,Council
+VS01397,C0449,2026-06-01,Eastside,Clothing bank,3,N,Word of mouth
+VS00671,C0207,2026-08-23,North Library,Benefits check,1,Y,Word of mouth
+VS00661,C0204,2026-09-13,Southgate,Clothing bank,2,Y,Council
+VS00676,C0209,2026-02-11,Southgate,Food parcel,6,N,Council
+VS01597,C0517,2026-11-14,West End,Food parcel,2,N,Word of mouth
+VS01081,C0346,2026-10-09,Eastside,Drop-in,5,N,Word of mouth
+VS01698,C0544,2026-09-18,North Library,Food parcel,2,N,Self
+VS00227,C0074,2026-06-11,Central,Benefits check,1,Y,GP / clinic
+VS01030,C0327,2026-10-04,Southgate,Drop-in,4,N,Self
+VS01035,C0329,2026-04-27,Eastside,Clothing bank,1,N,Council
+VS01333,C0423,2026-04-25,Central,Benefits check,1,N,Council
+VS00561,C0173,2026-09-14,Eastside,Food parcel,3,N,GP / clinic
+VS01679,C0540,2026-11-21,Central,Drop-in,3,N,Self
+VS00440,C0134,2026-09-09,Central,Food parcel,2,N,GP / clinic
+VS01738,C0555,2026-10-29,Central,Advice session,1,N,Partner charity
+VS00792,C0251,2026-12-25,Southgate,Food parcel,1,N,Word of mouth
+VS01469,C0473,2026-01-23,Southgate,Drop-in,2,Y,School
+VS00688,C0212,2026-03-05,Southgate,Clothing bank,5,N,Word of mouth
+VS00258,C0083,2026-07-10,West End,Food parcel,1,N,Self
+VS01611,C0524,2026-12-09,Eastside,Clothing bank,2,N,Word of mouth
+VS00196,C0059,2026-04-24,Eastside,Clothing bank,6,N,GP / clinic
+VS01427,C0458,2026-10-09,Southgate,Clothing bank,6,N,School
+VS01389,C0446,2026-03-28,West End,Clothing bank,2,N,Council
+VS00871,C0275,2026-11-05,Eastside,Clothing bank,1,N,Council
+VS01667,C0538,2026-12-28,Central,Food parcel,4,N,Partner charity
+VS00576,C0179,2026-08-04,Eastside,Clothing bank,4,Y,Council
+VS01493,C0482,2026-10-28,Central,Benefits check,6,N,Word of mouth
+VS01638,C0534,2026-04-08,Southgate,Food parcel,3,Y,GP / clinic
+VS01096,C0353,2026-06-18,Central,Benefits check,1,N,GP / clinic
+VS00821,C0264,2026-03-06,Eastside,Food parcel,2,Y,School
+VS00446,C0135,2026-04-03,North Library,Advice session,4,Y,Word of mouth
+VS00742,C0235,2026-03-11,Southgate,Clothing bank,3,N,Self
+VS00278,C0090,2026-07-12,North Library,Clothing bank,2,N,Partner charity
+VS00595,C0183,2026-07-23,North Library,Drop-in,1,N,Partner charity
+VS00022,C0005,2026-06-02,Central,Clothing bank,1,N,Self
+VS00292,C0094,2026-04-21,North Library,Drop-in,1,N,School
+VS00052,C0018,2026-09-10,Southgate,Benefits check,3,N,Word of mouth
+VS01604,C0523,2026-04-14,Southgate,Clothing bank,1,Y,Word of mouth
+VS00815,C0262,2026-05-08,West End,Advice session,3,Y,Self
+VS00491,C0149,2026-08-15,Southgate,Advice session,3,N,School
+VS00329,C0098,2026-10-24,Eastside,Benefits check,3,N,School
+VS00573,C0178,2026-07-31,Central,Advice session,2,N,Partner charity
+VS01641,C0535,2026-03-26,Eastside,Benefits check,3,Y,Council
+VS00159,C0044,2026-07-14,North Library,Advice session,2,Y,Council
+VS01577,C0508,2026-02-02,Central,Clothing bank,2,N,School
+VS00367,C0112,2026-09-24,Eastside,Advice session,2,N,GP / clinic
+VS01664,C0538,2026-10-29,Central,Clothing bank,4,N,Partner charity
+VS01282,C0406,2026-04-13,Southgate,Clothing bank,1,Y,Word of mouth
+VS00621,C0190,2026-08-23,West End,Drop-in,4,N,Partner charity
+VS00961,C0305,2026-04-16,Central,Advice session,2,N,Word of mouth
+VS00584,C0181,2026-06-24,North Library,Benefits check,6,N,School
+VS01703,C0544,2026-11-25,North Library,Benefits check,2,N,Self
+VS00141,C0039,2026-06-04,Southgate,Benefits check,1,N,Word of mouth
+VS00179,C0051,2026-10-22,West End,Benefits check,4,N,School
+VS00847,C0269,2026-09-23,West End,Drop-in,1,Y,Word of mouth
+VS00823,C0264,2026-05-14,Eastside,Food parcel,2,N,School
+VS01563,C0503,2026-06-06,Southgate,Food parcel,2,N,Council
+VS01278,C0404,2026-03-15,Southgate,Clothing bank,5,Y,Partner charity
+VS01696,C0544,2026-07-31,North Library,Food parcel,2,N,Self
+VS01324,C0421,2026-05-25,North Library,Benefits check,1,Y,GP / clinic
+VS01527,C0492,2026-06-22,North Library,Clothing bank,1,N,Word of mouth
+VS00846,C0268,2026-02-14,Southgate,Clothing bank,1,Y,Word of mouth
+VS01558,C0503,2026-03-12,Southgate,Food parcel,2,N,Council
+VS01112,C0357,2026-09-01,West End,Benefits check,1,Y,Word of mouth
+VS00620,C0190,2026-08-06,West End,Advice session,4,N,Partner charity
+VS01079,C0346,2026-08-06,Eastside,Benefits check,5,Y,Word of mouth
+VS00331,C0098,2026-12-22,Eastside,Clothing bank,3,N,School
+VS00856,C0273,2026-02-01,North Library,Food parcel,1,Y,Word of mouth
+VS00487,C0148,2026-10-05,West End,Advice session,3,Y,Self
+VS00649,C0199,2026-06-26,Southgate,Drop-in,1,N,Partner charity
+VS00102,C0029,2026-10-31,Eastside,Food parcel,4,N,Self
+VS01656,C0537,2026-07-24,West End,Benefits check,3,N,Council
+VS01553,C0502,2026-10-16,Southgate,Advice session,3,N,Word of mouth
+VS01128,C0361,2026-09-18,North Library,Benefits check,3,N,Council
+VS00401,C0123,2026-02-08,Eastside,Benefits check,3,Y,Council
+VS00400,C0122,2026-05-11,Southgate,Advice session,6,Y,GP / clinic
+VS00478,C0143,2026-08-28,West End,Clothing bank,2,N,Partner charity
+VS01653,C0536,2026-04-13,Eastside,Drop-in,4,Y,Self
+VS01722,C0552,2026-08-28,Eastside,Food parcel,1,N,Word of mouth
+VS01581,C0510,2026-09-11,West End,Clothing bank,2,Y,Council
+VS01284,C0408,2026-01-18,Central,Food parcel,3,Y,Partner charity
+VS01349,C0427,2026-09-01,Eastside,Clothing bank,5,Y,Council
+VS00945,C0297,2026-08-09,Eastside,Food parcel,1,N,Partner charity
+VS00427,C0131,2026-04-13,West End,Food parcel,3,N,School
+VS00925,C0290,2026-11-30,West End,Clothing bank,5,N,GP / clinic
+VS00020,C0004,2026-07-18,West End,Advice session,2,Y,Self
+VS01185,C0378,2026-09-10,Central,Benefits check,5,N,GP / clinic
+VS00455,C0138,2026-03-12,Central,Advice session,2,N,Self
+VS00379,C0114,2026-12-12,West End,Clothing bank,5,N,Council
+VS01727,C0554,2026-01-17,Central,Clothing bank,2,N,Council
+VS00547,C0167,2026-01-17,Central,Drop-in,6,Y,School
+VS00639,C0197,2026-10-10,Central,Drop-in,1,N,Council
+VS01248,C0396,2026-01-21,Southgate,Advice session,2,N,Partner charity
+VS01512,C0489,2026-08-06,North Library,Clothing bank,5,N,Council
+VS01366,C0436,2026-08-23,Southgate,Drop-in,2,Y,School
+VS00289,C0094,2026-01-23,North Library,Drop-in,1,N,School
+VS01419,C0457,2026-11-04,West End,Benefits check,3,N,Partner charity
+VS01417,C0457,2026-08-26,West End,Benefits check,3,Y,Partner charity
+VS00995,C0315,2026-05-21,Central,Advice session,5,Y,GP / clinic
+VS00947,C0298,2026-12-09,West End,Benefits check,5,N,Word of mouth
+VS00872,C0275,2026-11-26,Eastside,Benefits check,1,N,Council
+VS00861,C0273,2026-06-06,North Library,Drop-in,1,N,Word of mouth
+VS00203,C0063,2026-09-28,Southgate,Clothing bank,5,N,Council
+VS00350,C0107,2026-09-13,West End,Advice session,1,N,GP / clinic
+VS00533,C0163,2026-11-11,Southgate,Advice session,2,N,School
+VS01699,C0544,2026-10-12,North Library,Clothing bank,2,N,Self
+VS00112,C0033,2026-02-08,West End,Food parcel,6,N,School
+VS01463,C0470,2026-11-24,Central,Benefits check,3,N,Word of mouth
+VS01720,C0551,2026-10-26,North Library,Benefits check,3,N,School
+VS00762,C0243,2026-08-09,West End,Food parcel,5,N,Partner charity
+VS01547,C0501,2026-02-22,Southgate,Clothing bank,1,Y,Council
+VS01622,C0527,2026-11-15,North Library,Food parcel,3,N,Partner charity
+VS00629,C0193,2026-08-29,West End,Food parcel,6,N,Partner charity
+VS00733,C0233,2026-04-22,North Library,Food parcel,2,Y,School
+VS00668,C0205,2026-03-13,Southgate,Clothing bank,6,N,Partner charity
+VS01078,C0345,2026-04-09,Southgate,Benefits check,4,Y,School
+VS00736,C0234,2026-03-05,North Library,Drop-in,4,Y,Partner charity
+VS00885,C0277,2026-10-24,West End,Advice session,2,N,Council
+VS00402,C0123,2026-03-10,Eastside,Food parcel,3,N,Council
+VS00315,C0096,2026-06-18,West End,Drop-in,1,N,School
+VS00176,C0050,2026-09-21,Southgate,Clothing bank,2,Y,GP / clinic
+VS01383,C0443,2026-03-11,Eastside,Drop-in,1,N,Partner charity
+VS01695,C0544,2026-07-22,North Library,Advice session,2,Y,Self
+VS00746,C0236,2026-09-29,Southgate,Benefits check,1,Y,Partner charity
+VS00597,C0183,2026-10-06,North Library,Benefits check,1,N,Partner charity
+VS01101,C0353,2026-09-25,Central,Advice session,1,N,GP / clinic
+VS01358,C0432,2026-04-15,Central,Clothing bank,1,N,GP / clinic
+VS01451,C0466,2026-06-29,North Library,Food parcel,1,N,GP / clinic
+VS00913,C0286,2026-11-16,North Library,Benefits check,3,N,GP / clinic
+VS01306,C0413,2026-08-13,North Library,Drop-in,4,N,Word of mouth
+VS00389,C0117,2026-10-15,West End,Drop-in,5,N,Council
+VS01259,C0397,2026-07-25,Southgate,Food parcel,2,N,School
+VS00536,C0164,2026-02-17,North Library,Clothing bank,1,N,GP / clinic
+VS01491,C0481,2026-09-07,Central,Advice session,4,N,School
+VS01047,C0335,2026-01-21,Southgate,Advice session,3,Y,School
+VS00101,C0029,2026-10-24,Eastside,Clothing bank,4,N,Self
+VS00974,C0306,2026-10-17,Southgate,Benefits check,1,N,GP / clinic
+VS00344,C0104,2026-03-12,Eastside,Drop-in,3,Y,Self
+VS00473,C0142,2026-06-22,Southgate,Clothing bank,3,Y,Partner charity
+VS00493,C0150,2026-02-25,Eastside,Advice session,1,N,Partner charity
+VS01221,C0385,2026-02-19,North Library,Benefits check,2,N,GP / clinic
+VS01741,C0556,2026-08-18,Central,Food parcel,3,Y,GP / clinic
+VS01354,C0431,2026-03-10,Southgate,Benefits check,3,Y,GP / clinic
+VS00708,C0220,2026-03-07,Eastside,Benefits check,3,Y,Self
+VS00522,C0159,2026-09-22,Southgate,Drop-in,2,Y,Partner charity
+VS01338,C0424,2026-11-07,Eastside,Food parcel,2,N,School
+VS00782,C0250,2026-06-27,North Library,Advice session,3,N,GP / clinic
+VS01702,C0544,2026-11-08,North Library,Clothing bank,2,N,Self
+VS01016,C0323,2026-10-31,North Library,Food parcel,3,N,GP / clinic
+VS00681,C0210,2026-03-19,Southgate,Food parcel,1,Y,Partner charity
+VS01086,C0349,2026-06-25,Central,Food parcel,1,N,School
+VS00499,C0152,2026-10-16,Eastside,Food parcel,4,N,GP / clinic
+VS00719,C0227,2026-09-26,Central,Food parcel,5,Y,Partner charity
+VS01100,C0353,2026-09-13,Central,Advice session,1,N,GP / clinic
+VS01497,C0485,2026-04-10,Eastside,Advice session,1,Y,Partner charity
+VS00202,C0063,2026-08-18,Southgate,Clothing bank,5,N,Council
+VS01665,C0538,2026-11-22,Central,Food parcel,4,N,Partner charity
+VS01733,C0555,2026-07-08,Central,Drop-in,1,N,Partner charity
+VS01325,C0422,2026-03-04,Southgate,Drop-in,4,Y,School
+VS00934,C0291,2026-09-11,Central,Food parcel,2,N,School
+VS00058,C0019,2026-08-05,West End,Benefits check,3,N,Word of mouth
+VS01480,C0478,2026-09-26,West End,Clothing bank,2,N,School
+VS00459,C0138,2026-07-18,Central,Clothing bank,2,N,Self
+VS00287,C0093,2026-03-01,Central,Drop-in,6,N,GP / clinic
+VS01662,C0538,2026-09-03,Central,Clothing bank,4,Y,Partner charity
+VS01676,C0540,2026-09-04,Central,Advice session,3,N,Self
+VS01175,C0377,2026-12-26,Southgate,Advice session,3,N,School
+VS00878,C0277,2026-06-17,West End,Advice session,2,N,Council
+VS00895,C0280,2026-07-29,Southgate,Drop-in,2,Y,Council
+VS00093,C0026,2026-10-24,North Library,Food parcel,5,N,Partner charity
+VS00154,C0043,2026-07-19,Central,Advice session,2,N,GP / clinic
+VS01263,C0398,2026-06-14,Southgate,Clothing bank,1,N,Word of mouth
+VS01310,C0414,2026-09-02,Central,Benefits check,1,N,Self
+VS00054,C0018,2026-11-17,Southgate,Benefits check,3,N,Word of mouth
+VS01129,C0361,2026-10-04,North Library,Clothing bank,3,N,Council
+VS00535,C0164,2026-01-22,North Library,Drop-in,1,Y,GP / clinic
+VS01271,C0400,2026-11-27,Eastside,Benefits check,3,N,GP / clinic
+VS00717,C0225,2026-05-24,Southgate,Food parcel,1,N,Self
+VS00560,C0173,2026-08-12,Eastside,Clothing bank,3,N,GP / clinic
+VS00147,C0040,2026-08-01,Southgate,Benefits check,5,N,School
+VS00967,C0305,2026-10-15,Central,Drop-in,2,N,Word of mouth
+VS00659,C0202,2026-09-11,West End,Clothing bank,2,N,Partner charity
+VS01579,C0509,2026-08-13,West End,Food parcel,1,Y,Self
+VS00377,C0114,2026-10-24,West End,Drop-in,5,N,Council
+VS01543,C0499,2026-08-12,North Library,Food parcel,2,N,School
+VS01279,C0404,2026-04-26,Southgate,Advice session,5,N,Partner charity
+VS01176,C0378,2026-02-24,Central,Food parcel,5,Y,GP / clinic
+VS00512,C0156,2026-08-28,Southgate,Benefits check,1,N,Partner charity
+VS00224,C0073,2026-10-22,Central,Drop-in,3,Y,Council
+VS00914,C0286,2026-11-29,North Library,Drop-in,3,N,GP / clinic
+VS01590,C0514,2026-01-25,Southgate,Food parcel,2,Y,GP / clinic
+VS01651,C0535,2026-12-07,Eastside,Drop-in,3,N,Council
+VS01740,C0555,2026-11-30,Central,Advice session,1,N,Partner charity
+VS01244,C0394,2026-09-05,West End,Advice session,2,N,GP / clinic
+VS00025,C0006,2026-06-20,West End,Clothing bank,6,N,Self
+VS01456,C0467,2026-05-08,West End,Clothing bank,3,N,Word of mouth
+VS01412,C0454,2026-09-18,Central,Benefits check,1,N,Council
+VS00436,C0134,2026-05-01,Central,Drop-in,2,N,GP / clinic
+VS00358,C0108,2026-06-04,Eastside,Food parcel,3,N,Word of mouth
+VS01290,C0409,2026-07-12,West End,Food parcel,4,N,Partner charity
+VS01730,C0555,2026-04-08,Central,Drop-in,1,Y,Partner charity
+VS00181,C0053,2026-08-03,Southgate,Drop-in,1,Y,Partner charity
+VS00571,C0178,2026-05-30,Central,Food parcel,2,Y,Partner charity
+VS00397,C0120,2026-04-19,West End,Drop-in,1,N,GP / clinic
+VS00838,C0266,2026-03-15,Central,Food parcel,3,N,School
+VS00291,C0094,2026-03-25,North Library,Drop-in,1,N,School
+VS00638,C0197,2026-09-02,Central,Benefits check,1,N,Council
+VS00297,C0094,2026-08-11,North Library,Drop-in,1,N,School
+VS01103,C0353,2026-11-09,Central,Clothing bank,1,N,GP / clinic
+VS00237,C0079,2026-09-25,Central,Benefits check,1,N,Partner charity
+VS00474,C0142,2026-07-23,Southgate,Food parcel,3,N,Partner charity
+VS00122,C0033,2026-11-03,West End,Drop-in,6,N,School
+VS00328,C0098,2026-09-20,Eastside,Food parcel,3,N,School
+VS01495,C0483,2026-08-29,Central,Advice session,6,Y,Word of mouth
+VS01731,C0555,2026-05-08,Central,Advice session,1,N,Partner charity
+VS00683,C0210,2026-05-05,Southgate,Drop-in,1,N,Partner charity
+VS00003,C0001,2026-08-13,West End,Advice session,2,N,Self
+VS01649,C0535,2026-10-11,Eastside,Drop-in,3,N,Council
+VS00279,C0091,2026-01-28,Southgate,Clothing bank,3,Y,Word of mouth
+VS00897,C0280,2026-09-16,Southgate,Benefits check,2,N,Council
+VS01319,C0417,2026-03-13,West End,Drop-in,3,Y,Word of mouth
+VS01013,C0323,2026-07-23,North Library,Food parcel,3,Y,GP / clinic
+VS01340,C0424,2026-12-26,Eastside,Clothing bank,2,N,School
+VS00918,C0289,2026-04-05,Central,Advice session,5,N,Word of mouth
+VS00752,C0239,2026-09-17,Central,Food parcel,1,Y,GP / clinic
+VS01085,C0349,2026-05-17,Central,Food parcel,1,Y,School
+VS01029,C0327,2026-09-05,Southgate,Food parcel,4,N,Self
+VS01364,C0435,2026-08-01,Central,Drop-in,1,N,Self
+VS00529,C0163,2026-07-22,Southgate,Benefits check,2,Y,School
+VS00969,C0305,2026-11-20,Central,Food parcel,2,N,Word of mouth
+VS00348,C0106,2026-10-08,West End,Food parcel,3,N,GP / clinic
+VS00869,C0275,2026-09-16,Eastside,Clothing bank,1,N,Council
+VS00434,C0134,2026-03-11,Central,Clothing bank,2,Y,GP / clinic
+VS01252,C0396,2026-03-28,Southgate,Benefits check,2,N,Partner charity
+VS01087,C0350,2026-01-13,North Library,Clothing bank,4,Y,Partner charity
+VS00479,C0143,2026-09-24,West End,Food parcel,2,N,Partner charity
+VS00611,C0189,2026-07-07,Central,Benefits check,1,N,School
+VS00768,C0247,2026-05-01,Eastside,Advice session,6,N,Council
+VS00340,C0102,2026-03-03,West End,Advice session,1,Y,GP / clinic
+VS00562,C0173,2026-10-11,Eastside,Drop-in,3,N,GP / clinic
+VS00890,C0279,2026-08-31,Eastside,Advice session,5,N,Self
+VS00027,C0007,2026-10-09,Southgate,Drop-in,2,Y,GP / clinic
+VS01526,C0492,2026-06-08,North Library,Clothing bank,1,Y,Word of mouth
+VS00498,C0152,2026-09-21,Eastside,Drop-in,4,N,GP / clinic
+VS01025,C0327,2026-04-04,Southgate,Benefits check,4,N,Self
+VS00428,C0132,2026-09-01,Southgate,Advice session,1,Y,School
+VS00189,C0056,2026-04-11,West End,Benefits check,4,N,Partner charity
+VS01700,C0544,2026-10-21,North Library,Clothing bank,2,N,Self
+VS01192,C0379,2026-10-10,Southgate,Clothing bank,3,N,Word of mouth
+VS00866,C0275,2026-07-08,Eastside,Drop-in,1,N,Council
+VS00216,C0070,2026-07-28,North Library,Benefits check,5,Y,Word of mouth
+VS00958,C0304,2026-10-13,Southgate,Clothing bank,6,N,School
+VS00442,C0134,2026-10-09,Central,Benefits check,2,N,GP / clinic
+VS00626,C0191,2026-03-11,Central,Clothing bank,4,N,GP / clinic
+VS00658,C0202,2026-08-18,West End,Advice session,2,Y,Partner charity
+VS01609,C0524,2026-10-08,Eastside,Food parcel,2,Y,Word of mouth
+VS01353,C0430,2026-09-24,West End,Clothing bank,3,N,Word of mouth
+VS00485,C0147,2026-03-05,West End,Advice session,1,Y,Council
+VS00614,C0189,2026-09-05,Central,Benefits check,1,N,School
+VS01570,C0506,2026-05-20,Central,Food parcel,1,N,School
+VS01094,C0353,2026-05-23,Central,Drop-in,1,N,GP / clinic
+VS00747,C0236,2026-10-25,Southgate,Advice session,1,N,Partner charity
+VS00043,C0016,2026-10-02,Southgate,Advice session,1,N,Council
+VS00381,C0116,2026-08-21,Eastside,Food parcel,5,Y,Word of mouth
+VS00992,C0313,2026-06-14,Eastside,Advice session,2,N,School
+VS00528,C0162,2026-06-22,Eastside,Benefits check,3,Y,GP / clinic
+VS00046,C0017,2026-07-27,North Library,Benefits check,2,Y,Council
+VS01414,C0455,2026-07-06,Central,Clothing bank,6,N,Self
+VS00431,C0133,2026-06-30,Eastside,Drop-in,1,N,School
+VS00083,C0024,2026-08-01,Southgate,Drop-in,2,N,Word of mouth
+VS01015,C0323,2026-09-19,North Library,Advice session,3,N,GP / clinic
+VS00275,C0089,2026-08-17,Southgate,Clothing bank,1,N,GP / clinic
+VS00977,C0306,2026-12-27,Southgate,Benefits check,1,N,GP / clinic
+VS00919,C0289,2026-05-07,Central,Food parcel,5,N,Word of mouth
+VS01507,C0489,2026-03-20,North Library,Advice session,5,N,Council
+VS01004,C0320,2026-07-31,Eastside,Clothing bank,1,Y,Self
+VS00627,C0192,2026-02-14,Eastside,Food parcel,2,Y,School
+VS01069,C0343,2026-04-10,North Library,Advice session,4,Y,School
+VS01749,C0560,2026-08-07,West End,Advice session,6,Y,GP / clinic
+VS00208,C0066,2026-04-10,West End,Food parcel,3,Y,School
+VS01225,C0387,2026-06-02,Eastside,Advice session,2,N,Self
+VS00071,C0023,2026-05-07,Southgate,Clothing bank,3,N,School
+VS01425,C0458,2026-08-29,Southgate,Food parcel,6,N,School
+VS01614,C0527,2026-04-24,North Library,Drop-in,3,Y,Partner charity
+VS01201,C0380,2026-09-27,West End,Food parcel,3,N,School
+VS01242,C0394,2026-06-22,West End,Drop-in,2,Y,GP / clinic
+VS00579,C0180,2026-09-29,Eastside,Drop-in,1,N,School
+VS01429,C0458,2026-12-06,Southgate,Drop-in,6,N,School
+VS01332,C0423,2026-03-23,Central,Benefits check,1,N,Council
+VS01431,C0460,2026-09-29,Central,Clothing bank,3,Y,Self
+VS00078,C0023,2026-11-03,Southgate,Benefits check,3,N,School
+VS00765,C0246,2026-06-08,Southgate,Benefits check,6,Y,Word of mouth
+VS00163,C0044,2026-10-31,North Library,Clothing bank,2,N,Council
+VS01388,C0446,2026-02-18,West End,Food parcel,2,Y,Council
+VS00664,C0204,2026-11-28,Southgate,Food parcel,2,N,Council
+VS01311,C0414,2026-10-07,Central,Clothing bank,1,N,Self
+VS00917,C0289,2026-03-24,Central,Benefits check,5,Y,Word of mouth
+VS01187,C0378,2026-11-24,Central,Clothing bank,5,N,GP / clinic
+VS00116,C0033,2026-06-12,West End,Food parcel,6,N,School
+VS01360,C0433,2026-10-01,Eastside,Advice session,2,Y,Word of mouth
+VS01714,C0551,2026-06-07,North Library,Benefits check,3,Y,School
+VS00581,C0180,2026-11-19,Eastside,Clothing bank,1,N,School
+VS00963,C0305,2026-06-12,Central,Advice session,2,N,Word of mouth
+VS01683,C0541,2026-04-07,Southgate,Drop-in,4,N,Council
+VS00266,C0086,2026-10-30,West End,Drop-in,1,N,Partner charity
+VS00833,C0265,2026-10-24,Central,Advice session,1,N,Council
+VS01196,C0380,2026-05-03,West End,Drop-in,3,N,School
+VS01627,C0530,2026-01-16,Southgate,Benefits check,6,Y,Self
+VS01033,C0328,2026-05-03,Central,Benefits check,2,Y,Partner charity
+VS00262,C0086,2026-08-07,West End,Advice session,1,Y,Partner charity
+VS00194,C0058,2026-11-20,North Library,Advice session,2,N,Council
+VS01737,C0555,2026-09-21,Central,Food parcel,1,N,Partner charity
+VS01135,C0365,2026-07-10,North Library,Benefits check,6,Y,GP / clinic
+VS00327,C0098,2026-09-02,Eastside,Benefits check,3,N,School
+VS01525,C0491,2026-03-20,West End,Clothing bank,2,Y,Council
+VS01538,C0497,2026-05-01,Central,Drop-in,2,Y,Council
+VS00893,C0279,2026-10-31,Eastside,Clothing bank,5,N,Self
+VS01326,C0422,2026-04-10,Southgate,Food parcel,4,N,School
+VS00120,C0033,2026-08-29,West End,Food parcel,6,N,School
+VS00859,C0273,2026-04-19,North Library,Benefits check,1,N,Word of mouth
+VS00390,C0117,2026-11-27,West End,Drop-in,5,N,Council
+VS00480,C0143,2026-10-12,West End,Advice session,2,N,Partner charity
+VS00361,C0110,2026-04-14,West End,Clothing bank,2,Y,GP / clinic
+VS01228,C0388,2026-04-20,Southgate,Benefits check,3,N,Word of mouth
+VS01473,C0476,2026-06-11,Southgate,Food parcel,6,Y,Council
+VS00653,C0201,2026-09-09,Southgate,Food parcel,2,Y,Council
+VS01125,C0361,2026-08-02,North Library,Food parcel,3,N,Council
+VS01626,C0529,2026-10-02,Eastside,Drop-in,3,Y,School
+VS00920,C0289,2026-05-15,Central,Drop-in,5,N,Word of mouth
+VS01307,C0413,2026-09-15,North Library,Clothing bank,4,N,Word of mouth
+VS00797,C0253,2026-08-05,Central,Clothing bank,2,N,School
+VS00398,C0121,2026-05-08,West End,Benefits check,6,Y,Partner charity
+VS00388,C0117,2026-09-17,West End,Benefits check,5,N,Council
+VS00880,C0277,2026-07-15,West End,Advice session,2,N,Council
+VS01053,C0339,2026-01-17,Central,Drop-in,3,Y,Partner charity
+VS01693,C0542,2026-09-13,Southgate,Benefits check,2,N,Partner charity
+VS00931,C0291,2026-07-12,Central,Benefits check,2,N,School
+VS01566,C0504,2026-05-13,Central,Benefits check,5,N,Word of mouth
+VS01356,C0431,2026-05-01,Southgate,Advice session,3,N,GP / clinic
+VS00955,C0303,2026-06-03,West End,Benefits check,4,Y,Self
+VS00814,C0261,2026-10-27,Southgate,Benefits check,1,N,Council
+VS00468,C0140,2026-04-25,West End,Benefits check,6,N,Self
+VS00199,C0061,2026-01-12,West End,Clothing bank,4,Y,Self
+VS00991,C0313,2026-05-24,Eastside,Advice session,2,N,School
+VS01713,C0550,2026-04-20,Central,Drop-in,5,N,Partner charity
+VS00802,C0255,2026-03-24,Central,Drop-in,2,N,School
+VS00495,C0152,2026-06-02,Eastside,Benefits check,4,Y,GP / clinic
+VS00496,C0152,2026-07-11,Eastside,Drop-in,4,N,GP / clinic
+VS01005,C0320,2026-08-12,Eastside,Clothing bank,1,N,Self
+VS00432,C0133,2026-08-12,Eastside,Drop-in,1,N,School
+VS00399,C0121,2026-06-05,West End,Advice session,6,N,Partner charity
+VS01669,C0539,2026-04-17,North Library,Food parcel,1,N,Partner charity
+VS00798,C0254,2026-06-10,Central,Food parcel,1,Y,Word of mouth
+VS00290,C0094,2026-03-03,North Library,Clothing bank,1,N,School
+VS01211,C0381,2026-08-24,Southgate,Advice session,2,N,GP / clinic
+VS00903,C0282,2026-06-09,North Library,Advice session,3,Y,Council
+VS01343,C0426,2026-01-08,North Library,Drop-in,1,Y,School
+VS01375,C0439,2026-12-07,Central,Benefits check,1,N,GP / clinic
+VS00873,C0276,2026-06-27,Southgate,Advice session,3,Y,Council
+VS00858,C0273,2026-03-21,North Library,Drop-in,1,N,Word of mouth
+VS00160,C0044,2026-08-13,North Library,Benefits check,2,N,Council
+VS00131,C0035,2026-07-14,Eastside,Food parcel,5,N,GP / clinic
+VS00213,C0068,2026-06-11,Eastside,Drop-in,1,N,Partner charity
+VS01721,C0552,2026-07-21,Eastside,Food parcel,1,Y,Word of mouth
+VS00713,C0223,2026-04-07,Southgate,Advice session,2,N,Word of mouth
+VS00585,C0182,2026-03-15,Eastside,Advice session,2,Y,GP / clinic
+VS00155,C0043,2026-07-28,Central,Clothing bank,2,N,GP / clinic
+VS01635,C0533,2026-04-08,North Library,Drop-in,5,Y,GP / clinic
+VS01110,C0355,2026-03-07,North Library,Drop-in,1,Y,School
+VS01184,C0378,2026-08-20,Central,Clothing bank,5,N,GP / clinic
+VS01678,C0540,2026-10-31,Central,Food parcel,3,N,Self

@@ -1,0 +1,49 @@
+campaign_id,campaign_name,campaign_type,send_date,segment,emails_sent,emails_delivered,unique_opens,unique_clicks,unsubscribes,gifts_attributed,revenue_attributed_usd
+EM001,Spring appeal,Appeal,2026-02-05,Active donors,4180,4089,1591,157,15,68,6126
+EM001,Spring appeal,Appeal,2026-02-05,Lapsed donors,6461,6258,1074,98,18,24,4265
+EM001,Spring appeal,Appeal,2026-02-05,Volunteers,1766,1702,901,75,5,9,932
+EM001,Spring appeal,Appeal,2026-02-05,Newsletter only,10977,10813,2192,257,9,28,2602
+EM002,Volunteer call-out,Engagement,2026-02-28,Active donors,4147,4087,1960,226,13,1,116
+EM002,Volunteer call-out,Engagement,2026-02-28,Lapsed donors,7173,6905,1583,114,19,0,0
+EM002,Volunteer call-out,Engagement,2026-02-28,Volunteers,1989,1916,1044,145,7,1,126
+EM002,Volunteer call-out,Engagement,2026-02-28,Newsletter only,11664,11354,2423,245,32,3,224
+EM003,Impact report Q1,Stewardship,2026-04-02,Active donors,4201,4103,2107,197,14,0,0
+EM003,Impact report Q1,Stewardship,2026-04-02,Lapsed donors,6967,6737,1283,111,13,1,81
+EM003,Impact report Q1,Stewardship,2026-04-02,Volunteers,1869,1828,999,141,3,3,427
+EM003,Impact report Q1,Stewardship,2026-04-02,Newsletter only,11560,11429,2969,316,43,5,688
+EM004,Gala save-the-date,Event,2026-04-30,Active donors,4008,3945,1786,164,10,3,335
+EM004,Gala save-the-date,Event,2026-04-30,Lapsed donors,6934,6870,1139,213,20,0,0
+EM004,Gala save-the-date,Event,2026-04-30,Volunteers,1996,1967,975,112,5,0,0
+EM004,Gala save-the-date,Event,2026-04-30,Newsletter only,11238,11123,2196,310,34,1,83
+EM005,Mid-year appeal,Appeal,2026-06-01,Active donors,4176,4099,1613,250,13,72,4935
+EM005,Mid-year appeal,Appeal,2026-06-01,Lapsed donors,6434,6195,1291,213,13,44,7152
+EM005,Mid-year appeal,Appeal,2026-06-01,Volunteers,1879,1841,855,160,2,29,5993
+EM005,Mid-year appeal,Appeal,2026-06-01,Newsletter only,12293,11889,2382,426,30,55,7035
+EM006,Summer programme update,Stewardship,2026-06-25,Active donors,4002,3860,1999,374,9,6,646
+EM006,Summer programme update,Stewardship,2026-06-25,Lapsed donors,6848,6611,1479,166,10,3,289
+EM006,Summer programme update,Stewardship,2026-06-25,Volunteers,2030,1966,1039,98,5,0,0
+EM006,Summer programme update,Stewardship,2026-06-25,Newsletter only,11137,10830,2209,264,40,7,751
+EM007,Back-to-school drive,Appeal,2026-07-29,Active donors,4000,3906,1660,227,15,73,14607
+EM007,Back-to-school drive,Appeal,2026-07-29,Lapsed donors,6511,6355,1148,164,12,25,2410
+EM007,Back-to-school drive,Appeal,2026-07-29,Volunteers,2047,2016,1107,88,6,13,1875
+EM007,Back-to-school drive,Appeal,2026-07-29,Newsletter only,12009,11644,2696,506,31,54,6181
+EM008,Volunteer thank-you,Stewardship,2026-08-25,Active donors,4521,4461,2209,312,6,8,676
+EM008,Volunteer thank-you,Stewardship,2026-08-25,Lapsed donors,7283,7198,1657,247,14,4,415
+EM008,Volunteer thank-you,Stewardship,2026-08-25,Volunteers,1973,1914,988,180,6,5,206
+EM008,Volunteer thank-you,Stewardship,2026-08-25,Newsletter only,11334,11163,3127,409,39,1,111
+EM009,Autumn newsletter,Newsletter,2026-09-23,Active donors,4238,4101,2054,202,11,4,289
+EM009,Autumn newsletter,Newsletter,2026-09-23,Lapsed donors,6550,6337,1267,220,18,3,277
+EM009,Autumn newsletter,Newsletter,2026-09-23,Volunteers,1818,1791,933,168,6,3,140
+EM009,Autumn newsletter,Newsletter,2026-09-23,Newsletter only,11108,10788,2486,192,29,3,242
+EM010,Giving Tuesday,Appeal,2026-10-22,Active donors,4016,3952,1845,347,13,78,11506
+EM010,Giving Tuesday,Appeal,2026-10-22,Lapsed donors,6998,6926,1180,131,10,29,5895
+EM010,Giving Tuesday,Appeal,2026-10-22,Volunteers,1775,1710,709,52,6,11,1767
+EM010,Giving Tuesday,Appeal,2026-10-22,Newsletter only,10743,10569,2234,392,20,59,12204
+EM011,Year-end appeal 1,Appeal,2026-11-17,Active donors,4457,4298,1827,234,9,76,9747
+EM011,Year-end appeal 1,Appeal,2026-11-17,Lapsed donors,6452,6381,1492,215,22,33,2787
+EM011,Year-end appeal 1,Appeal,2026-11-17,Volunteers,1941,1888,811,87,3,16,2555
+EM011,Year-end appeal 1,Appeal,2026-11-17,Newsletter only,11197,10835,2622,369,17,62,9307
+EM012,Year-end appeal 2,Appeal,2026-12-21,Active donors,4350,4237,1670,150,11,81,11531
+EM012,Year-end appeal 2,Appeal,2026-12-21,Lapsed donors,6690,6439,1327,176,17,25,3070
+EM012,Year-end appeal 2,Appeal,2026-12-21,Volunteers,1759,1721,859,100,6,13,1823
+EM012,Year-end appeal 2,Appeal,2026-12-21,Newsletter only,12124,11989,2820,433,37,55,6057

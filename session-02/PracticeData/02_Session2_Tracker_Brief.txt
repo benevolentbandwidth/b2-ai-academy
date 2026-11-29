@@ -1,0 +1,17 @@
+SESSION 2 — A USEFUL LITTLE GRANT TRACKER
+Fictional practice information only
+
+Who and why
+A small nonprofit development team wants a clearer way to find a known grant and see its status or missing information before a team meeting. The tracker is a learning prototype, not a grant recommendation engine.
+
+The source
+Use only the attached CSV: 20 fictional records, five fields (grant_id, funder, program, deadline, status). Preserve each ID and supplied value. G02 has no known deadline: its source says Not provided. Show that deadline as NOT PROVIDED — VERIFY; do not invent a date. Keep the source file unchanged.
+
+The useful job
+Create a private interactive tracker we can try in Claude. Show the records clearly. Let us search funder or program, filter by status, and Reset to all 20 records. Use visible labels, readable type, clear status words and usable keyboard controls. A simple matching-record count is helpful.
+
+How we will work
+First confirm you can read all 20 records and the five fields. Offer a short plan and ask up to two questions only if something essential is missing. Wait for our first build request. Once we try it, we may request visual, accessibility or small functional improvements. Keep the supplied facts and the core search, filter and Reset behaviour working as you change it.
+
+Boundaries
+This is a static snapshot for training. Use no real donor, beneficiary or staff information. Do not publish it, connect to live systems, invent missing facts or claim it is ready for operational use. Keep explanations brief and in everyday language.
