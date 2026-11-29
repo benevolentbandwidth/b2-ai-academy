@@ -1,8 +1,6 @@
 # B2 GenAI Academy for Nonprofits: Session Archive
 
-This archive holds the session materials for Benevolent Bandwidth's GenAI Academy for Nonprofits (Fall 2026). Everything here was copied from the shared Google Drive **B2 GenAI Academy for Nonprofits Session Resources**. Each `session-NN/` folder mirrors that session's `Session N Resources` folder in the drive.
-
-Gemini meeting notes are left out on purpose, because they contain attendee names and what participants said in the sessions. All donor, program and portfolio data in these folders is synthetic.
+This archive holds the session materials for Benevolent Bandwidth's GenAI Academy for Nonprofits (Fall 2026).
 
 ## Session 1: 2026-10-24
 
