@@ -5,8 +5,7 @@ These materials are for the live n8n demo in Session 4 of the GenAI Academy for 
 | File | What it is |
 |---|---|
 | `BF_Reserve_Steward.json` | The n8n workflow: 14 nodes, which are a form, an AI Agent with a model and 8 tools, an If node and 2 Pushover nodes. Import it into n8n. |
-| `BF_Reserve_Portfolio_Demo_b2b_20261114/` | The demo Google Sheet, exported as CSV. `Reserve.csv` has the 22 holdings and summary rows; `Needs_and_Policy.csv` holds the needs and rules. |
-| `agent_prompt.txt` | The prompt for the AI Agent node. |
+| `BF_Reserve_Portfolio_Demo_b2b_20261114/` | Starting data for the demo. `Reserve.csv` has the 22 holdings; `Needs_and_Policy.csv` holds the needs and rules. |
 | `Session4_Build_It_At_Home_Reserve_Steward_20261114.pdf` | Guide to building the demo yourself. |
 | `GenAI_Bootcamp_Session_04_Agentic_AI_n8n_20261114.pdf` | Session slides. |
 

@@ -38,5 +38,4 @@ Gemini meeting notes are left out on purpose, because they contain attendee name
 | [`Session4_Build_It_At_Home_Reserve_Steward_20261114.pdf`](session-04/Session4_Build_It_At_Home_Reserve_Steward_20261114.pdf) | Guide to building the demo yourself |
 | [`Session 4 Overview.md`](<session-04/Session 4 Overview.md>) | Overview of the demo: its files, setup order and goal |
 | [`BF_Reserve_Steward.json`](session-04/BF_Reserve_Steward.json) | The n8n workflow; import it into n8n |
-| [`agent_prompt.txt`](session-04/agent_prompt.txt) | Prompt for the AI Agent node |
-| [`BF_Reserve_Portfolio_Demo_b2b_20261114/`](session-04/BF_Reserve_Portfolio_Demo_b2b_20261114/) | The demo Google Sheet exported as CSV, one file per tab (`Reserve.csv`, `Needs_and_Policy.csv`) |
+| [`BF_Reserve_Portfolio_Demo_b2b_20261114/`](session-04/BF_Reserve_Portfolio_Demo_b2b_20261114/) | Starting data for the demo, one CSV per sheet tab (`Reserve.csv`, `Needs_and_Policy.csv`) |

@@ -1,7 +1,7 @@
 Type,Item,Detail,Amount (USD),Needed by,Status
-need,Summer Code 2027,48 scholarships x $250,"$12,000",2027-03-01,approved
-need,Study Lab,25 refurbished laptops,"$6,500",2027-01-15,approved
-need,Code Club,Spring field trip,"$1,800",2027-04-10,pending (not approved)
+need,Summer Code 2027,48 scholarships x $250,12000,2027-03-01,approved
+need,Study Lab,25 refurbished laptops,6500,2027-01-15,approved
+need,Code Club,Spring field trip,1800,2027-04-10,pending (not approved)
 policy,Target equity,50% of the reserve after cash is released,,,in force
 policy,Target fixed income,50% of the reserve after cash is released,,,in force
 policy,Tolerance band,Equity and fixed income each within 5 points of target,,,in force

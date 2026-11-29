@@ -1,29 +1,23 @@
-Ticker,Name,Asset type,Equity ratio,Fixed income ratio,Quantity,Price,Total Value,New Quantity After Rebalancing,New Total Value,New Weight
-AAPL,"Apple (donated shares, Grace Kim gift)",Stock,100%,0%,120,$270.00,"$32,400",120,"$32,400",9.0%
-MSFT,Microsoft,Stock,100%,0%,25,$480.00,"$12,000",25,"$12,000",3.3%
-JNJ,Johnson & Johnson,Stock,100%,0%,40,$195.00,"$7,800",40,"$7,800",2.2%
-PG,Procter & Gamble,Stock,100%,0%,45,$150.00,"$6,750",45,"$6,750",1.9%
-KO,Coca-Cola,Stock,100%,0%,100,$70.00,"$7,000",100,"$7,000",1.9%
-PEP,PepsiCo,Stock,100%,0%,40,$145.00,"$5,800",40,"$5,800",1.6%
-JPM,JPMorgan Chase,Stock,100%,0%,25,$300.00,"$7,500",25,"$7,500",2.1%
-V,Visa,Stock,100%,0%,20,$340.00,"$6,800",20,"$6,800",1.9%
-COST,Costco,Stock,100%,0%,8,$920.00,"$7,360",8,"$7,360",2.0%
-NEE,NextEra Energy,Stock,100%,0%,90,$82.00,"$7,380",90,"$7,380",2.0%
-VTI,Vanguard Total US Stock Market ETF,Equity fund,100%,0%,170,$330.00,"$56,100",170,"$56,100",15.5%
-VXUS,Vanguard Total International Stock ETF,Equity fund,100%,0%,350,$72.00,"$25,200",350,"$25,200",7.0%
-SCHD,Schwab US Dividend Equity ETF,Equity fund,100%,0%,700,$27.00,"$18,900",700,"$18,900",5.2%
-VIG,Vanguard Dividend Appreciation ETF,Equity fund,100%,0%,60,$210.00,"$12,600",60,"$12,600",3.5%
-AOR,iShares Core 60/40 Balanced Allocation ETF,Balanced fund,60%,40%,300,$64.00,"$19,200",300,"$19,200",5.3%
-AOM,iShares Core 40/60 Moderate Allocation ETF,Balanced fund,40%,60%,300,$47.00,"$14,100",300,"$14,100",3.9%
-BND,Vanguard Total Bond Market ETF,Bond fund,0%,100%,520,$74.00,"$38,480",520,"$38,480",10.7%
-AGG,iShares Core US Aggregate Bond ETF,Bond fund,0%,100%,180,$100.00,"$18,000",180,"$18,000",5.0%
-VGIT,Vanguard Intermediate-Term Treasury ETF,Bond fund,0%,100%,250,$60.00,"$15,000",250,"$15,000",4.2%
-TIP,iShares TIPS Bond ETF,Bond fund,0%,100%,90,$110.00,"$9,900",90,"$9,900",2.7%
-VCIT,Vanguard Intermediate-Term Corporate Bond ETF,Bond fund,0%,100%,150,$84.00,"$12,600",150,"$12,600",3.5%
-SGOV,iShares 0-3 Month Treasury Bond ETF (cash-like),Cash-like,0%,100%,200,$100.50,"$20,100",200,"$20,100",5.6%
-TOTAL:,,,,,,,"$360,970",,"$360,970",
-What proportion is Equity?,,,,,,,63.9%,,63.9%,
-What proportion is Fixed Income?,,,,,,,36.1%,,36.1%,
-What proportion is SGOV (cash-like)?,,,,,,,5.6%,,5.6%,
-Largest single company stock share?,,,,,,,9.0%,,9.0%,
-Cash released for programs:,,,,,,,,,$0,
+Ticker,Name,Asset type,Equity ratio,Fixed income ratio,Quantity,Price,New Quantity After Rebalancing
+AAPL,"Apple (donated shares, Grace Kim gift)",Stock,1,0,120,270.0,120
+MSFT,Microsoft,Stock,1,0,25,480.0,25
+JNJ,Johnson & Johnson,Stock,1,0,40,195.0,40
+PG,Procter & Gamble,Stock,1,0,45,150.0,45
+KO,Coca-Cola,Stock,1,0,100,70.0,100
+PEP,PepsiCo,Stock,1,0,40,145.0,40
+JPM,JPMorgan Chase,Stock,1,0,25,300.0,25
+V,Visa,Stock,1,0,20,340.0,20
+COST,Costco,Stock,1,0,8,920.0,8
+NEE,NextEra Energy,Stock,1,0,90,82.0,90
+VTI,Vanguard Total US Stock Market ETF,Equity fund,1,0,170,330.0,170
+VXUS,Vanguard Total International Stock ETF,Equity fund,1,0,350,72.0,350
+SCHD,Schwab US Dividend Equity ETF,Equity fund,1,0,700,27.0,700
+VIG,Vanguard Dividend Appreciation ETF,Equity fund,1,0,60,210.0,60
+AOR,iShares Core 60/40 Balanced Allocation ETF,Balanced fund,0.6,0.4,300,64.0,300
+AOM,iShares Core 40/60 Moderate Allocation ETF,Balanced fund,0.4,0.6,300,47.0,300
+BND,Vanguard Total Bond Market ETF,Bond fund,0,1,520,74.0,520
+AGG,iShares Core US Aggregate Bond ETF,Bond fund,0,1,180,100.0,180
+VGIT,Vanguard Intermediate-Term Treasury ETF,Bond fund,0,1,250,60.0,250
+TIP,iShares TIPS Bond ETF,Bond fund,0,1,90,110.0,90
+VCIT,Vanguard Intermediate-Term Corporate Bond ETF,Bond fund,0,1,150,84.0,150
+SGOV,iShares 0-3 Month Treasury Bond ETF (cash-like),Cash-like,0,1,200,100.5,200
