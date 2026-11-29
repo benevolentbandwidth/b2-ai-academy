@@ -17,8 +17,7 @@ Gemini meeting notes are left out on purpose, because they contain attendee name
 
 | File | What it is |
 |---|---|
-| `Session 2 Participant Slides.pptx` | Session slides. **Not in this archive yet.** The file is 21 MB, which is too large for the Drive connector to download. |
-| `Session 2 Learner Materials.zip` | Learner bundle. **Not in this archive yet**, for the same reason (22 MB). |
+| [`Session 2 Participant Slides.pptx`](<session-02/Session 2 Participant Slides.pptx>) | Session slides |
 | [`Session 2 Participant Workbook.pdf`](<session-02/Session 2 Participant Workbook.pdf>) / [`.docx`](<session-02/Session 2 Participant Workbook.docx>) | Participant workbook |
 | [`Session 2 Reference.html`](<session-02/Session 2 Reference.html>) | Reference page; open it in a browser |
 | [`PracticeData/`](session-02/PracticeData/) | Fictional grants CSV and the tracker brief |
