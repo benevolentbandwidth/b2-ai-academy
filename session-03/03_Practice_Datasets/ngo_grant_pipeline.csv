@@ -1,0 +1,129 @@
+application_id,funder_name,funder_type,program_area,submitted_date,decision_date,amount_requested_usd,amount_awarded_usd,stage,lead_staff
+GR0001,Ellery Charitable Trust,Foundation,Health Outreach,2026-05-25,,50000,,Under Review,S. Abara
+GR0002,State Dept of Human Services,Government,Digital Inclusion,2026-07-11,,35000,,Under Review,S. Abara
+GR0003,Northfield Trust,Foundation,Housing Support,2026-04-18,2026-06-07,120000,0,Declined,R. Okafor
+GR0004,Harbor Mutual Insurance,Corporate,Food Security,2026-09-29,2027-02-16,75000,0,Declined,S. Abara
+GR0005,Harbor Mutual Insurance,Corporate,Digital Inclusion,2026-11-26,2027-02-15,20000,20000,Awarded,T. Nakamura
+GR0006,Harbor Mutual Insurance,Corporate,Housing Support,2026-02-02,2026-07-09,120000,60000,Awarded,R. Okafor
+GR0007,Northfield Trust,Foundation,Health Outreach,2026-04-02,,15000,,Withdrawn,S. Abara
+GR0008,Cedar Point Foundation,Foundation,Youth Programs,2026-09-19,2026-11-04,15000,0,Declined,M. Lindqvist
+GR0009,Regional Health Authority,Government,Digital Inclusion,2026-11-09,2026-12-17,5000,5000,Awarded,R. Okafor
+GR0010,Regional Health Authority,Government,Health Outreach,2026-01-06,2026-02-07,15000,0,Declined,S. Abara
+GR0011,Linwood Retail Group,Corporate,Youth Programs,2026-03-01,2026-04-16,20000,10000,Awarded,T. Nakamura
+GR0012,Ellery Charitable Trust,Foundation,Youth Programs,2026-04-08,2026-09-11,120000,120000,Awarded,S. Abara
+GR0013,Ellery Charitable Trust,Foundation,Health Outreach,2026-07-09,2026-08-31,120000,0,Declined,T. Nakamura
+GR0014,Quayside Logistics,Corporate,Digital Inclusion,2026-01-13,2026-06-05,15000,0,Declined,M. Lindqvist
+GR0015,Northfield Trust,Foundation,Housing Support,2026-07-07,2026-10-06,35000,35000,Awarded,T. Nakamura
+GR0016,Harbor Mutual Insurance,Corporate,Food Security,2026-04-17,2026-06-12,7500,7500,Awarded,T. Nakamura
+GR0017,State Dept of Human Services,Government,Digital Inclusion,2026-10-10,2027-01-11,25000,25000,Awarded,T. Nakamura
+GR0018,State Dept of Human Services,Government,Health Outreach,2026-11-19,2027-03-11,7500,0,Declined,R. Okafor
+GR0019,Delacroix Family Fund,Foundation,Housing Support,2026-01-13,,75000,,Withdrawn,S. Abara
+GR0020,Cedar Point Foundation,Foundation,Digital Inclusion,2026-02-03,2026-06-03,120000,0,Declined,M. Lindqvist
+GR0021,Cedar Point Foundation,Foundation,Housing Support,2026-11-12,2027-02-20,35000,17500,Awarded,T. Nakamura
+GR0022,Linwood Retail Group,Corporate,Housing Support,2026-03-31,2026-08-27,75000,56250,Awarded,T. Nakamura
+GR0023,Quayside Logistics,Corporate,Food Security,2026-05-02,,5000,,Withdrawn,S. Abara
+GR0024,Northfield Trust,Foundation,Food Security,2026-01-07,2026-04-08,35000,26250,Awarded,T. Nakamura
+GR0025,Delacroix Family Fund,Foundation,Youth Programs,2026-08-12,,35000,,Under Review,R. Okafor
+GR0026,Regional Health Authority,Government,Food Security,2026-04-04,2026-07-29,5000,3000,Awarded,M. Lindqvist
+GR0027,Linwood Retail Group,Corporate,Digital Inclusion,2026-02-09,2026-03-20,5000,0,Declined,S. Abara
+GR0028,Regional Health Authority,Government,Youth Programs,2026-07-05,2026-10-30,5000,0,Declined,S. Abara
+GR0029,Northfield Trust,Foundation,Food Security,2026-06-13,2026-10-23,120000,0,Declined,T. Nakamura
+GR0030,City Community Grants,Government,Food Security,2026-01-14,,75000,,Under Review,T. Nakamura
+GR0031,Delacroix Family Fund,Foundation,Youth Programs,2026-05-04,2026-07-14,120000,120000,Awarded,R. Okafor
+GR0032,Regional Health Authority,Government,Youth Programs,2026-01-30,2026-06-15,25000,25000,Awarded,M. Lindqvist
+GR0033,State Dept of Human Services,Government,Food Security,2026-01-26,,15000,,Under Review,S. Abara
+GR0034,Ellery Charitable Trust,Foundation,Housing Support,2026-01-03,2026-03-04,50000,50000,Awarded,M. Lindqvist
+GR0035,Delacroix Family Fund,Foundation,Health Outreach,2026-04-06,,15000,,Under Review,T. Nakamura
+GR0036,City Community Grants,Government,Housing Support,2026-06-05,2026-10-11,7500,7500,Awarded,R. Okafor
+GR0037,Quayside Logistics,Corporate,Youth Programs,2026-05-10,2026-09-21,20000,0,Declined,M. Lindqvist
+GR0038,Linwood Retail Group,Corporate,Housing Support,2026-08-16,2026-10-03,75000,75000,Awarded,R. Okafor
+GR0039,Quayside Logistics,Corporate,Health Outreach,2026-05-07,2026-06-29,20000,0,Declined,M. Lindqvist
+GR0040,Harbor Mutual Insurance,Corporate,Health Outreach,2026-08-21,,50000,,Withdrawn,M. Lindqvist
+GR0041,Regional Health Authority,Government,Housing Support,2026-05-15,2026-06-27,75000,56250,Awarded,M. Lindqvist
+GR0042,State Dept of Human Services,Government,Food Security,2026-09-01,2026-11-02,20000,15000,Awarded,T. Nakamura
+GR0043,State Dept of Human Services,Government,Digital Inclusion,2026-07-26,2026-11-17,120000,120000,Awarded,M. Lindqvist
+GR0044,Regional Health Authority,Government,Digital Inclusion,2026-09-13,,5000,,Withdrawn,S. Abara
+GR0045,Regional Health Authority,Government,Digital Inclusion,2026-08-26,2026-11-17,20000,0,Declined,R. Okafor
+GR0046,Quayside Logistics,Corporate,Housing Support,2026-01-22,2026-05-28,15000,0,Declined,S. Abara
+GR0047,Delacroix Family Fund,Foundation,Health Outreach,2026-07-03,,120000,,Withdrawn,M. Lindqvist
+GR0048,Northfield Trust,Foundation,Youth Programs,2026-07-04,2026-10-25,120000,120000,Awarded,M. Lindqvist
+GR0049,State Dept of Human Services,Government,Youth Programs,2026-03-09,2026-05-06,10000,0,Declined,M. Lindqvist
+GR0050,Regional Health Authority,Government,Housing Support,2026-10-02,,20000,,Under Review,M. Lindqvist
+GR0051,City Community Grants,Government,Youth Programs,2026-06-20,,35000,,Under Review,S. Abara
+GR0052,Harbor Mutual Insurance,Corporate,Housing Support,2026-06-20,,7500,,Withdrawn,R. Okafor
+GR0053,Regional Health Authority,Government,Health Outreach,2026-01-21,2026-02-25,25000,25000,Awarded,R. Okafor
+GR0054,Cedar Point Foundation,Foundation,Digital Inclusion,2026-09-17,2027-01-11,7500,0,Declined,M. Lindqvist
+GR0055,City Community Grants,Government,Food Security,2026-07-12,2026-12-08,25000,0,Declined,M. Lindqvist
+GR0056,Northfield Trust,Foundation,Digital Inclusion,2026-05-25,2026-07-22,35000,35000,Awarded,R. Okafor
+GR0057,City Community Grants,Government,Food Security,2026-06-02,2026-10-11,50000,25000,Awarded,S. Abara
+GR0058,Harbor Mutual Insurance,Corporate,Food Security,2026-04-01,,35000,,Under Review,S. Abara
+GR0059,City Community Grants,Government,Youth Programs,2026-08-24,2026-10-05,15000,15000,Awarded,T. Nakamura
+GR0060,Harbor Mutual Insurance,Corporate,Housing Support,2026-03-06,2026-04-27,5000,0,Declined,R. Okafor
+GR0061,City Community Grants,Government,Food Security,2026-05-16,,20000,,Under Review,S. Abara
+GR0062,Regional Health Authority,Government,Food Security,2026-10-08,2026-12-22,20000,0,Declined,S. Abara
+GR0063,Quayside Logistics,Corporate,Housing Support,2026-04-20,,25000,,Under Review,M. Lindqvist
+GR0064,State Dept of Human Services,Government,Health Outreach,2026-08-28,2027-01-16,10000,0,Declined,T. Nakamura
+GR0065,Northfield Trust,Foundation,Youth Programs,2026-08-20,,75000,,Under Review,T. Nakamura
+GR0066,Regional Health Authority,Government,Housing Support,2026-01-30,,35000,,Under Review,M. Lindqvist
+GR0067,Regional Health Authority,Government,Housing Support,2026-07-12,2026-08-15,7500,0,Declined,M. Lindqvist
+GR0068,Regional Health Authority,Government,Health Outreach,2026-08-08,,120000,,Withdrawn,S. Abara
+GR0069,Cedar Point Foundation,Foundation,Digital Inclusion,2026-03-03,2026-07-23,75000,75000,Awarded,T. Nakamura
+GR0070,Linwood Retail Group,Corporate,Housing Support,2026-03-09,2026-04-13,25000,25000,Awarded,T. Nakamura
+GR0071,Harbor Mutual Insurance,Corporate,Digital Inclusion,2026-10-11,2026-12-20,7500,0,Declined,S. Abara
+GR0072,Northfield Trust,Foundation,Health Outreach,2026-08-17,2026-09-22,20000,0,Declined,R. Okafor
+GR0073,Harbor Mutual Insurance,Corporate,Food Security,2026-01-02,2026-01-28,5000,0,Declined,T. Nakamura
+GR0074,Regional Health Authority,Government,Health Outreach,2026-05-22,,50000,,Withdrawn,T. Nakamura
+GR0075,Ellery Charitable Trust,Foundation,Youth Programs,2026-10-30,2027-01-12,50000,0,Declined,M. Lindqvist
+GR0076,Cedar Point Foundation,Foundation,Digital Inclusion,2026-09-07,,50000,,Under Review,R. Okafor
+GR0077,State Dept of Human Services,Government,Youth Programs,2026-03-03,,25000,,Under Review,S. Abara
+GR0078,Linwood Retail Group,Corporate,Housing Support,2026-06-26,2026-09-19,20000,0,Declined,T. Nakamura
+GR0079,Delacroix Family Fund,Foundation,Food Security,2026-10-17,2026-12-30,50000,50000,Awarded,T. Nakamura
+GR0080,Cedar Point Foundation,Foundation,Food Security,2026-09-17,,15000,,Under Review,M. Lindqvist
+GR0081,Ellery Charitable Trust,Foundation,Housing Support,2026-05-14,2026-09-01,75000,0,Declined,R. Okafor
+GR0082,Ellery Charitable Trust,Foundation,Food Security,2026-11-04,2027-03-26,25000,25000,Awarded,R. Okafor
+GR0083,Ellery Charitable Trust,Foundation,Food Security,2026-11-22,2027-01-18,120000,120000,Awarded,M. Lindqvist
+GR0084,Northfield Trust,Foundation,Digital Inclusion,2026-10-15,,20000,,Under Review,T. Nakamura
+GR0085,City Community Grants,Government,Digital Inclusion,2026-11-03,,120000,,Under Review,T. Nakamura
+GR0086,State Dept of Human Services,Government,Youth Programs,2026-09-09,,15000,,Under Review,M. Lindqvist
+GR0087,Quayside Logistics,Corporate,Housing Support,2026-05-30,2026-09-24,25000,0,Declined,M. Lindqvist
+GR0088,City Community Grants,Government,Digital Inclusion,2026-03-15,2026-08-12,10000,6000,Awarded,S. Abara
+GR0089,Harbor Mutual Insurance,Corporate,Youth Programs,2026-09-07,2026-12-18,35000,35000,Awarded,T. Nakamura
+GR0090,Linwood Retail Group,Corporate,Youth Programs,2026-07-09,2026-08-22,35000,0,Declined,T. Nakamura
+GR0091,State Dept of Human Services,Government,Digital Inclusion,2026-09-08,2027-01-11,5000,0,Declined,S. Abara
+GR0092,Ellery Charitable Trust,Foundation,Digital Inclusion,2026-01-22,2026-03-31,50000,50000,Awarded,R. Okafor
+GR0093,State Dept of Human Services,Government,Youth Programs,2026-06-22,2026-08-10,25000,18750,Awarded,R. Okafor
+GR0094,Delacroix Family Fund,Foundation,Digital Inclusion,2026-10-25,2027-03-18,35000,0,Declined,R. Okafor
+GR0095,Cedar Point Foundation,Foundation,Youth Programs,2026-01-27,2026-05-30,120000,0,Declined,T. Nakamura
+GR0096,Cedar Point Foundation,Foundation,Health Outreach,2026-03-29,,7500,,Under Review,S. Abara
+GR0097,Ellery Charitable Trust,Foundation,Youth Programs,2026-05-17,,5000,,Under Review,R. Okafor
+GR0098,Ellery Charitable Trust,Foundation,Food Security,2026-10-10,2027-01-04,10000,10000,Awarded,S. Abara
+GR0099,Regional Health Authority,Government,Digital Inclusion,2026-11-24,2027-01-05,20000,0,Declined,R. Okafor
+GR0100,City Community Grants,Government,Housing Support,2026-08-21,,7500,,Withdrawn,M. Lindqvist
+GR0101,Harbor Mutual Insurance,Corporate,Digital Inclusion,2026-08-21,,120000,,Under Review,S. Abara
+GR0102,City Community Grants,Government,Food Security,2026-02-12,2026-07-10,5000,0,Declined,M. Lindqvist
+GR0103,Northfield Trust,Foundation,Housing Support,2026-02-19,2026-04-13,7500,0,Declined,R. Okafor
+GR0104,Northfield Trust,Foundation,Food Security,2026-04-09,2026-08-21,7500,0,Declined,S. Abara
+GR0105,Regional Health Authority,Government,Housing Support,2026-10-12,,25000,,Under Review,T. Nakamura
+GR0106,Cedar Point Foundation,Foundation,Health Outreach,2026-07-14,2026-11-24,50000,0,Declined,M. Lindqvist
+GR0107,Cedar Point Foundation,Foundation,Food Security,2026-09-01,,7500,,Under Review,S. Abara
+GR0108,State Dept of Human Services,Government,Digital Inclusion,2026-04-02,,20000,,Withdrawn,T. Nakamura
+GR0109,Ellery Charitable Trust,Foundation,Food Security,2026-08-02,2026-10-05,25000,0,Declined,M. Lindqvist
+GR0110,Harbor Mutual Insurance,Corporate,Youth Programs,2026-06-11,2026-10-09,10000,6000,Awarded,S. Abara
+GR0111,Cedar Point Foundation,Foundation,Food Security,2026-01-23,2026-04-12,15000,15000,Awarded,T. Nakamura
+GR0112,Harbor Mutual Insurance,Corporate,Youth Programs,2026-02-28,2026-04-11,7500,0,Declined,T. Nakamura
+GR0113,Ellery Charitable Trust,Foundation,Health Outreach,2026-07-12,,120000,,Under Review,T. Nakamura
+GR0114,Harbor Mutual Insurance,Corporate,Youth Programs,2026-04-20,2026-06-06,25000,0,Declined,M. Lindqvist
+GR0115,Ellery Charitable Trust,Foundation,Digital Inclusion,2026-01-03,2026-04-21,5000,3750,Awarded,M. Lindqvist
+GR0116,Regional Health Authority,Government,Food Security,2026-05-28,2026-07-01,5000,2500,Awarded,M. Lindqvist
+GR0117,Harbor Mutual Insurance,Corporate,Food Security,2026-03-23,,25000,,Under Review,R. Okafor
+GR0118,Delacroix Family Fund,Foundation,Youth Programs,2026-05-05,2026-07-15,35000,35000,Awarded,R. Okafor
+GR0119,State Dept of Human Services,Government,Digital Inclusion,2026-05-12,2026-06-21,20000,0,Declined,S. Abara
+GR0120,Harbor Mutual Insurance,Corporate,Food Security,2026-10-25,2026-11-24,15000,0,Declined,S. Abara
+GR0121,City Community Grants,Government,Housing Support,2026-01-04,2026-01-25,15000,0,Declined,T. Nakamura
+GR0122,Linwood Retail Group,Corporate,Digital Inclusion,2026-01-22,2026-04-15,75000,75000,Awarded,R. Okafor
+GR0123,Ellery Charitable Trust,Foundation,Health Outreach,2026-10-11,2026-12-11,35000,26250,Awarded,S. Abara
+GR0124,Linwood Retail Group,Corporate,Health Outreach,2026-08-18,,7500,,Under Review,T. Nakamura
+GR0125,Northfield Trust,Foundation,Housing Support,2026-06-22,2026-10-09,75000,0,Declined,M. Lindqvist
+GR0126,Northfield Trust,Foundation,Food Security,2026-11-13,,7500,,Withdrawn,S. Abara
+GR0127,Quayside Logistics,Corporate,Youth Programs,2026-08-29,2027-01-10,7500,0,Declined,R. Okafor
+GR0128,State Dept of Human Services,Government,Digital Inclusion,2026-07-29,,15000,,Under Review,T. Nakamura

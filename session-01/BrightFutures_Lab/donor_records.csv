@@ -1,0 +1,5 @@
+gift_id,donor_name,email,amount_usd,date_received,designation,first_gift,notes
+BF-2046,Marcus Lee,marcus.lee@example.org,100,2026-08-21,Tuesday Tutoring,no,
+BF-2047,Priya Nair,priya.nair@example.org,250,2026-08-25,General Fund,yes,
+BF-2048,Elena Rivera,elena.rivera@example.org,500,2026-08-28,Summer Code,yes,Prefers email
+BF-2049,Daniel Okafor,daniel.okafor@example.org,75,2026-09-02,Summer Code,no,

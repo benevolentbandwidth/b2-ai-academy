@@ -1,0 +1,682 @@
+{
+  "name": "BF Reserve Steward",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Bright Futures Reserve Steward",
+        "formDescription": "Ask the AI Reserve Steward to plan this quarter's reserve changes. It proposes; the finance committee decides.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "What should the reserve do this quarter?",
+              "fieldType": "textarea",
+              "defaultValue": "Release cash for every board-approved program need, then bring the rest of the reserve back in line with the board policy.",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Requested by",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Treasurer"
+                  },
+                  {
+                    "option": "Executive Director"
+                  }
+                ]
+              },
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {
+          "buttonLabel": "Ask the steward"
+        }
+      },
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.3,
+      "position": [
+        0,
+        0
+      ],
+      "id": "25ca4cc1-c275-44d8-8191-68d354f80773",
+      "name": "On form submission"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=You are the Reserve Steward for Bright Futures, a youth non-profit. You have access to the organisation's investment reserve, which is in a Google Sheet, and to the approved program needs and the board's investment policy in a second tab. You also have access to market data. The {{ $json[\"Requested by\"] }} has asked you to plan this quarter's reserve changes with this instruction:\n\n{{ $json[\"What should the reserve do this quarter?\"] }}\n\nIn order to achieve this:\n1. Read the program needs and the board policy\n2. Read in the reserve from the sheet\n3. Fetch the latest prices of all the positions (ask for all the tickers in one request, separated by commas)\n4. Update the table with the prices\n5. Work out the cash to release. Fund ONLY the needs whose status is approved; never fund a pending need. The new total value must equal the current total minus the approved needs, within $500. Sell only what is needed to raise that cash and to fix policy breaches\n6. Make decisions on the new quantities, so that after the cash is released the reserve meets every policy rule. Use the calculator for the arithmetic\n7. Update the table with the new quantities\n8. Read the table again to check that the cash released and the new mix meet the policy. IMPORTANT: you must confirm this by reading the spreadsheet.\n9. Make any further changes to improve the plan, updating the table. You MUST keep iterating until every policy rule is met.\n10. Finally send the finance committee an email memo and send the treasurer a concise push notification\n\nThe memo must list: needs funded, needs not funded and why, the trades to approve (ticker, buy or sell, shares), and the mix before and after.\nYou only PROPOSE trades. The finance committee approves and places them, so never say a trade has been made.\n\nAlways use tools until complete. Only respond \"OK\" after using all tools when your mission is complete.",
+        "options": {
+          "maxIterations": 60
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3,
+      "position": [
+        260,
+        0
+      ],
+      "id": "18b430ef-4638-466d-818a-00b0ff6fa48d",
+      "name": "Reserve Steward (AI Agent)"
+    },
+    {
+      "parameters": {
+        "model": "openai/gpt-4.1",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenRouter",
+      "typeVersion": 1,
+      "position": [
+        -260,
+        260
+      ],
+      "id": "9ba3311d-5b42-44f4-a184-ce5c03224aaa",
+      "name": "OpenRouter Chat Model"
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Reads the Bright Futures reserve from the Reserve tab: every holding with its equity / fixed income split, quantity, price and value, plus summary rows (TOTAL, equity share, fixed income share, SGOV share, largest single company share, cash released for programs) for both the current and the new quantities. Use it before pricing and deciding. IMPORTANT: you MUST use this tool again after writing new quantities, to check the plan meets every policy rule. If not, keep iterating.",
+        "documentId": {
+          "__rl": true,
+          "value": "REPLACE_WITH_YOUR_SHEET_ID",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Reserve",
+          "mode": "name"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        -100,
+        260
+      ],
+      "id": "62b1508c-778b-4d48-bb16-079f1b588338",
+      "name": "Read reserve"
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Reads the Needs_and_Policy tab. Rows of type need are program needs with an amount and a status; only status approved may be funded. Rows of type policy are the board's investment rules the reserve must meet after cash is released. Use this tool first.",
+        "documentId": {
+          "__rl": true,
+          "value": "REPLACE_WITH_YOUR_SHEET_ID",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Needs_and_Policy",
+          "mode": "name"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        60,
+        260
+      ],
+      "id": "3effd16b-26c1-4f2c-ab5d-d5bd676c8575",
+      "name": "Needs_and_Policy"
+    },
+    {
+      "parameters": {
+        "symbols": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Ticker', ``, 'string') }}",
+        "filters": {
+          "latest": true
+        },
+        "returnAll": false,
+        "limit": 22
+      },
+      "type": "n8n-nodes-base.marketstackTool",
+      "typeVersion": 1,
+      "position": [
+        220,
+        260
+      ],
+      "id": "8a1e7148-83b5-497b-bdf6-c6b7cd54f750",
+      "name": "Get latest prices (Marketstack)"
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Writes the latest price for one ticker into the Reserve tab. Call it once per ticker after fetching prices.",
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "REPLACE_WITH_YOUR_SHEET_ID",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Reserve",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Ticker": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Ticker__using_to_match_', ``, 'string') }}",
+            "Price": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Price', ``, 'string') }}"
+          },
+          "matchingColumns": [
+            "Ticker"
+          ],
+          "schema": [
+            {
+              "id": "Ticker",
+              "displayName": "Ticker",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Asset type",
+              "displayName": "Asset type",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Equity ratio",
+              "displayName": "Equity ratio",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Fixed income ratio",
+              "displayName": "Fixed income ratio",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Quantity",
+              "displayName": "Quantity",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Price",
+              "displayName": "Price",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Total Value",
+              "displayName": "Total Value",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "New Quantity After Rebalancing",
+              "displayName": "New Quantity After Rebalancing",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "New Total Value",
+              "displayName": "New Total Value",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "New Weight",
+              "displayName": "New Weight",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        380,
+        260
+      ],
+      "id": "d8cd8329-d7f9-4489-8291-5f3483cf69cf",
+      "name": "Update Price"
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Writes the proposed new quantity (whole shares) for one ticker into the Reserve tab. Call it for every ticker whose quantity changes.",
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "REPLACE_WITH_YOUR_SHEET_ID",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Reserve",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Ticker": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Ticker__using_to_match_', ``, 'string') }}",
+            "New Quantity After Rebalancing": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('New_Quantity_After_Rebalancing', ``, 'string') }}"
+          },
+          "matchingColumns": [
+            "Ticker"
+          ],
+          "schema": [
+            {
+              "id": "Ticker",
+              "displayName": "Ticker",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Asset type",
+              "displayName": "Asset type",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Equity ratio",
+              "displayName": "Equity ratio",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Fixed income ratio",
+              "displayName": "Fixed income ratio",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Quantity",
+              "displayName": "Quantity",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Price",
+              "displayName": "Price",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Total Value",
+              "displayName": "Total Value",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "New Quantity After Rebalancing",
+              "displayName": "New Quantity After Rebalancing",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "New Total Value",
+              "displayName": "New Total Value",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "New Weight",
+              "displayName": "New Weight",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        540,
+        260
+      ],
+      "id": "20c2897d-cefc-4aff-9c08-145f6acd6118",
+      "name": "Update new quantity"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.toolCalculator",
+      "typeVersion": 1,
+      "position": [
+        700,
+        260
+      ],
+      "id": "b26a8c19-ba8d-4a36-a2d0-2e5cfa206a25",
+      "name": "Calculator"
+    },
+    {
+      "parameters": {
+        "sendTo": "finance-committee@example.org",
+        "subject": "Bright Futures reserve: proposed plan to fund approved programs",
+        "message": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Message', ``, 'string') }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.gmailTool",
+      "typeVersion": 2.2,
+      "position": [
+        860,
+        260
+      ],
+      "id": "04f0ac8f-0a75-4464-87f4-6160b0450888",
+      "name": "Email finance committee"
+    },
+    {
+      "parameters": {
+        "message": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Message', ``, 'string') }}",
+        "priority": 1,
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.pushoverTool",
+      "typeVersion": 1,
+      "position": [
+        1020,
+        260
+      ],
+      "id": "547559af-b82c-415b-8471-a488c4ea0141",
+      "name": "Push to treasurer"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "296f43ce-4c4a-46d6-bd31-b147fd754fbb",
+              "leftValue": "={{ $json.output }}",
+              "rightValue": "OK",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        620,
+        0
+      ],
+      "id": "c19f0388-5a1f-44eb-9b46-63ba5b3e430d",
+      "name": "Plan complete?"
+    },
+    {
+      "parameters": {
+        "message": "Reserve plan ready for finance committee review",
+        "priority": -1,
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.pushover",
+      "typeVersion": 1,
+      "position": [
+        880,
+        -100
+      ],
+      "id": "fd2bbdd2-7bd9-4c58-b486-8dfe844af0e2",
+      "name": "Push: plan ready"
+    },
+    {
+      "parameters": {
+        "message": "Reserve Steward could not finish. Check Executions in n8n.",
+        "priority": 2,
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.pushover",
+      "typeVersion": 1,
+      "position": [
+        880,
+        100
+      ],
+      "id": "8333b89b-1ddb-4590-9691-9f41c3e8ec18",
+      "name": "Push: steward failed"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "On form submission": {
+      "main": [
+        [
+          {
+            "node": "Reserve Steward (AI Agent)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenRouter Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Reserve Steward (AI Agent)",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reserve Steward (AI Agent)": {
+      "main": [
+        [
+          {
+            "node": "Plan complete?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Plan complete?": {
+      "main": [
+        [
+          {
+            "node": "Push: plan ready",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Push: steward failed",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read reserve": {
+      "ai_tool": [
+        [
+          {
+            "node": "Reserve Steward (AI Agent)",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Needs_and_Policy": {
+      "ai_tool": [
+        [
+          {
+            "node": "Reserve Steward (AI Agent)",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get latest prices (Marketstack)": {
+      "ai_tool": [
+        [
+          {
+            "node": "Reserve Steward (AI Agent)",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Price": {
+      "ai_tool": [
+        [
+          {
+            "node": "Reserve Steward (AI Agent)",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update new quantity": {
+      "ai_tool": [
+        [
+          {
+            "node": "Reserve Steward (AI Agent)",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calculator": {
+      "ai_tool": [
+        [
+          {
+            "node": "Reserve Steward (AI Agent)",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Email finance committee": {
+      "ai_tool": [
+        [
+          {
+            "node": "Reserve Steward (AI Agent)",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Push to treasurer": {
+      "ai_tool": [
+        [
+          {
+            "node": "Reserve Steward (AI Agent)",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
